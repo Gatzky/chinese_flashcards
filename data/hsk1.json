@@ -5,7 +5,9 @@
     {
       "hanzi": "爱",
       "pinyin": "ài",
-      "meaning": "(verb) to love"
+      "meaning": "(verb) to love",
+      "sentence": "我正在练习“爱”（ài）。 = I am practicing how to use “爱” (ài).",
+      "etymology": "汉字“爱”的字形联想可理解为“喜爱、爱护”；在现代汉语中，常用义是：(verb) to love。"
     },
     {
       "hanzi": "八",
@@ -20,12 +22,16 @@
     {
       "hanzi": "吧",
       "pinyin": "ba",
-      "meaning": "(auxiliary) particle indicating suggestion, confirmation, or hesitation"
+      "meaning": "(auxiliary) particle indicating suggestion, confirmation, or hesitation",
+      "sentence": "在句子里可以用“吧”（ba）。 = “吧” (ba) can be used in a sentence.",
+      "etymology": "汉字“吧”的字形演变和本义宜查阅权威字源资料；在本词中的现代意义是：(auxiliary) particle indicating suggestion, confirmation, or hesitation。"
     },
     {
       "hanzi": "白天",
       "pinyin": "báitiān",
-      "meaning": "(noun) daytime"
+      "meaning": "(noun) daytime",
+      "sentence": "我今天学到一个词：“白天”（báitiān），意思是(noun) daytime。 = Today I learned “白天” (báitiān), meaning (noun) daytime.",
+      "etymology": "词“白天”由汉字白（洁白、明亮）、天（天空、日子）组合；现代词义是：(noun) daytime。"
     },
     {
       "hanzi": "百",
@@ -40,117 +46,163 @@
     {
       "hanzi": "包子",
       "pinyin": "bāozi",
-      "meaning": "(noun) steamed stuffed bun"
+      "meaning": "(noun) steamed stuffed bun",
+      "sentence": "我今天学到一个词：“包子”（bāozi），意思是(noun) steamed stuffed bun。 = Today I learned “包子” (bāozi), meaning (noun) steamed stuffed bun.",
+      "etymology": "词“包子”由汉字包（包裹）、子（子物、小）组合；现代词义是：(noun) steamed stuffed bun。"
     },
     {
       "hanzi": "杯子",
       "pinyin": "bēizi",
-      "meaning": "(noun) cup, glass"
+      "meaning": "(noun) cup, glass",
+      "sentence": "我今天学到一个词：“杯子”（bēizi），意思是(noun) cup, glass。 = Today I learned “杯子” (bēizi), meaning (noun) cup, glass.",
+      "etymology": "词“杯子”由汉字杯（杯子）、子（子物、小）组合；现代词义是：(noun) cup, glass。"
     },
     {
       "hanzi": "本",
       "pinyin": "běn",
-      "meaning": "(classifier) measure word for books"
+      "meaning": "(classifier) measure word for books",
+      "sentence": "我今天学到一个词：“本”（běn），意思是(classifier) measure word for books。 = Today I learned “本” (běn), meaning (classifier) measure word for books.",
+      "etymology": "汉字“本”的字形联想可理解为“根本、书籍”；在现代汉语中，常用义是：(classifier) measure word for books。"
     },
     {
       "hanzi": "边",
       "pinyin": "biān",
-      "meaning": "(noun/suffix) side; suffix indicating direction"
+      "meaning": "(noun/suffix) side; suffix indicating direction",
+      "sentence": "我今天学到一个词：“边”（biān），意思是(noun/suffix) side; suffix indicating direction。 = Today I learned “边” (biān), meaning (noun/suffix) side; suffix indicating direction.",
+      "etymology": "汉字“边”的字形联想可理解为“旁边”；在现代汉语中，常用义是：(noun/suffix) side; suffix indicating direction。"
     },
     {
       "hanzi": "病",
       "pinyin": "bìng",
-      "meaning": "(noun/verb) illness, disease; to be ill"
+      "meaning": "(noun/verb) illness, disease; to be ill",
+      "sentence": "我正在练习“病”（bìng）。 = I am practicing how to use “病” (bìng).",
+      "etymology": "汉字“病”的字形联想可理解为“疾病”；在现代汉语中，常用义是：(noun/verb) illness, disease; to be ill。"
     },
     {
       "hanzi": "不",
       "pinyin": "bù",
-      "meaning": "(adverb) not, no"
+      "meaning": "(adverb) not, no",
+      "sentence": "我正在练习“不”（bù）。 = I am practicing how to use “不” (bù).",
+      "etymology": "汉字“不”的字形联想可理解为“否定”；在现代汉语中，常用义是：(adverb) not, no。"
     },
     {
       "hanzi": "不客气",
       "pinyin": "bùkèqi",
-      "meaning": "(expression) you’re welcome"
+      "meaning": "(expression) you’re welcome",
+      "sentence": "在句子里可以用“不客气”（bùkèqi）。 = “不客气” (bùkèqi) can be used in a sentence.",
+      "etymology": "词“不客气”由汉字不（否定）、客（客人）、气组合；现代词义是：(expression) you’re welcome。"
     },
     {
       "hanzi": "不要",
       "pinyin": "búyào",
-      "meaning": "(adverb) don’t, not want"
+      "meaning": "(adverb) don’t, not want",
+      "sentence": "我正在练习“不要”（búyào）。 = I am practicing how to use “不要” (búyào).",
+      "etymology": "词“不要”由汉字不（否定）、要（需要）组合；现代词义是：(adverb) don’t, not want。"
     },
     {
       "hanzi": "菜",
       "pinyin": "cài",
-      "meaning": "(noun) vegetable, dish"
+      "meaning": "(noun) vegetable, dish",
+      "sentence": "我今天学到一个词：“菜”（cài），意思是(noun) vegetable, dish。 = Today I learned “菜” (cài), meaning (noun) vegetable, dish.",
+      "etymology": "汉字“菜”的字形联想可理解为“蔬菜、菜肴”；在现代汉语中，常用义是：(noun) vegetable, dish。"
     },
     {
       "hanzi": "茶",
       "pinyin": "chá",
-      "meaning": "(noun) tea"
+      "meaning": "(noun) tea",
+      "sentence": "我今天学到一个词：“茶”（chá），意思是(noun) tea。 = Today I learned “茶” (chá), meaning (noun) tea.",
+      "etymology": "汉字“茶”的字形联想可理解为“茶叶”；在现代汉语中，常用义是：(noun) tea。"
     },
     {
       "hanzi": "唱",
       "pinyin": "chàng",
-      "meaning": "(verb) to sing"
+      "meaning": "(verb) to sing",
+      "sentence": "我正在练习“唱”（chàng）。 = I am practicing how to use “唱” (chàng).",
+      "etymology": "汉字“唱”的字形联想可理解为“歌唱”；在现代汉语中，常用义是：(verb) to sing。"
     },
     {
       "hanzi": "超市",
       "pinyin": "chāoshì",
-      "meaning": "(noun) supermarket"
+      "meaning": "(noun) supermarket",
+      "sentence": "我今天学到一个词：“超市”（chāoshì），意思是(noun) supermarket。 = Today I learned “超市” (chāoshì), meaning (noun) supermarket.",
+      "etymology": "词“超市”由汉字超（超过）、市（市场）组合；现代词义是：(noun) supermarket。"
     },
     {
       "hanzi": "车",
       "pinyin": "chē",
-      "meaning": "(noun) vehicle, car"
+      "meaning": "(noun) vehicle, car",
+      "sentence": "我今天学到一个词：“车”（chē），意思是(noun) vehicle, car。 = Today I learned “车” (chē), meaning (noun) vehicle, car.",
+      "etymology": "汉字“车”的字形联想可理解为“车辆”；在现代汉语中，常用义是：(noun) vehicle, car。"
     },
     {
       "hanzi": "吃",
       "pinyin": "chī",
-      "meaning": "(verb) to eat"
+      "meaning": "(verb) to eat",
+      "sentence": "我正在练习“吃”（chī）。 = I am practicing how to use “吃” (chī).",
+      "etymology": "汉字“吃”的字形联想可理解为“进食”；在现代汉语中，常用义是：(verb) to eat。"
     },
     {
       "hanzi": "出租车",
       "pinyin": "chūzūchē",
-      "meaning": "(noun) taxi"
+      "meaning": "(noun) taxi",
+      "sentence": "我今天学到一个词：“出租车”（chūzūchē），意思是(noun) taxi。 = Today I learned “出租车” (chūzūchē), meaning (noun) taxi.",
+      "etymology": "词“出租车”由汉字出（出去）、租、车（车辆）组合；现代词义是：(noun) taxi。"
     },
     {
       "hanzi": "穿",
       "pinyin": "chuān",
-      "meaning": "(verb) to wear"
+      "meaning": "(verb) to wear",
+      "sentence": "我正在练习“穿”（chuān）。 = I am practicing how to use “穿” (chuān).",
+      "etymology": "汉字“穿”的字形联想可理解为“穿戴”；在现代汉语中，常用义是：(verb) to wear。"
     },
     {
       "hanzi": "打电话",
       "pinyin": "dǎdiànhuà",
-      "meaning": "(verb) to make a phone call"
+      "meaning": "(verb) to make a phone call",
+      "sentence": "我正在练习“打电话”（dǎdiànhuà）。 = I am practicing how to use “打电话” (dǎdiànhuà).",
+      "etymology": "词“打电话”由汉字打（击打）、电（电）、话（言语）组合；现代词义是：(verb) to make a phone call。"
     },
     {
       "hanzi": "大",
       "pinyin": "dà",
-      "meaning": "(adjective) big"
+      "meaning": "(adjective) big",
+      "sentence": "我觉得这个例子很“大”。 = I find this example very “大” (dà).",
+      "etymology": "汉字“大”的字形联想可理解为“大”；在现代汉语中，常用义是：(adjective) big。"
     },
     {
       "hanzi": "大家",
       "pinyin": "dàjiā",
-      "meaning": "(pronoun) everyone"
+      "meaning": "(pronoun) everyone",
+      "sentence": "我今天学到一个词：“大家”（dàjiā），意思是(pronoun) everyone。 = Today I learned “大家” (dàjiā), meaning (pronoun) everyone.",
+      "etymology": "词“大家”由汉字大（大）、家（家庭）组合；现代词义是：(pronoun) everyone。"
     },
     {
       "hanzi": "大学",
       "pinyin": "dàxué",
-      "meaning": "(noun) university"
+      "meaning": "(noun) university",
+      "sentence": "我今天学到一个词：“大学”（dàxué），意思是(noun) university。 = Today I learned “大学” (dàxué), meaning (noun) university.",
+      "etymology": "词“大学”由汉字大（大）、学（学习）组合；现代词义是：(noun) university。"
     },
     {
       "hanzi": "大学生",
       "pinyin": "dàxuéshēng",
-      "meaning": "(noun) university student"
+      "meaning": "(noun) university student",
+      "sentence": "我今天学到一个词：“大学生”（dàxuéshēng），意思是(noun) university student。 = Today I learned “大学生” (dàxuéshēng), meaning (noun) university student.",
+      "etymology": "词“大学生”由汉字大（大）、学（学习）、生（生命）组合；现代词义是：(noun) university student。"
     },
     {
       "hanzi": "到",
       "pinyin": "dào",
-      "meaning": "(verb) to arrive"
+      "meaning": "(verb) to arrive",
+      "sentence": "我正在练习“到”（dào）。 = I am practicing how to use “到” (dào).",
+      "etymology": "汉字“到”的字形演变和本义宜查阅权威字源资料；在本词中的现代意义是：(verb) to arrive。"
     },
     {
       "hanzi": "的",
       "pinyin": "de",
-      "meaning": "(auxiliary) possessive or modifying particle"
+      "meaning": "(auxiliary) possessive or modifying particle",
+      "sentence": "在句子里可以用“的”（de）。 = “的” (de) can be used in a sentence.",
+      "etymology": "汉字“的”的字形演变和本义宜查阅权威字源资料；在本词中的现代意义是：(auxiliary) possessive or modifying particle。"
     },
     {
       "hanzi": "弟弟",
@@ -160,82 +212,114 @@
     {
       "hanzi": "第",
       "pinyin": "dì",
-      "meaning": "(prefix) prefix for ordinal numbers"
+      "meaning": "(prefix) prefix for ordinal numbers",
+      "sentence": "我今天学习了“第”（dì），意思是(prefix) prefix for ordinal numbers。 = Today I studied “第” (dì), meaning (prefix) prefix for ordinal numbers.",
+      "etymology": "汉字“第”的字形联想可理解为“次序”；在现代汉语中，常用义是：(prefix) prefix for ordinal numbers。"
     },
     {
       "hanzi": "点",
       "pinyin": "diǎn",
-      "meaning": "(classifier/noun) measure word for small round things; (point, dot)"
+      "meaning": "(classifier/noun) measure word for small round things; (point, dot)",
+      "sentence": "我今天学到一个词：“点”（diǎn），意思是(classifier/noun) measure word for small round things; (point, dot)。 = Today I learned “点” (diǎn), meaning (classifier/noun) measure word for small round things; (point, dot).",
+      "etymology": "汉字“点”的字形联想可理解为“点”；在现代汉语中，常用义是：(classifier/noun) measure word for small round things; (point, dot)。"
     },
     {
       "hanzi": "电话",
       "pinyin": "diànhuà",
-      "meaning": "(noun) telephone, phone call"
+      "meaning": "(noun) telephone, phone call",
+      "sentence": "我今天学到一个词：“电话”（diànhuà），意思是(noun) telephone, phone call。 = Today I learned “电话” (diànhuà), meaning (noun) telephone, phone call.",
+      "etymology": "词“电话”由汉字电（电）、话（言语）组合；现代词义是：(noun) telephone, phone call。"
     },
     {
       "hanzi": "电脑",
       "pinyin": "diànnǎo",
-      "meaning": "(noun) computer"
+      "meaning": "(noun) computer",
+      "sentence": "我今天学到一个词：“电脑”（diànnǎo），意思是(noun) computer。 = Today I learned “电脑” (diànnǎo), meaning (noun) computer.",
+      "etymology": "词“电脑”由汉字电（电）、脑（脑）组合；现代词义是：(noun) computer。"
     },
     {
       "hanzi": "电视",
       "pinyin": "diànshì",
-      "meaning": "(noun) television"
+      "meaning": "(noun) television",
+      "sentence": "我今天学到一个词：“电视”（diànshì），意思是(noun) television。 = Today I learned “电视” (diànshì), meaning (noun) television.",
+      "etymology": "词“电视”由汉字电（电）、视组合；现代词义是：(noun) television。"
     },
     {
       "hanzi": "电影",
       "pinyin": "diànyǐng",
-      "meaning": "(noun) movie, film"
+      "meaning": "(noun) movie, film",
+      "sentence": "我今天学到一个词：“电影”（diànyǐng），意思是(noun) movie, film。 = Today I learned “电影” (diànyǐng), meaning (noun) movie, film.",
+      "etymology": "词“电影”由汉字电（电）、影组合；现代词义是：(noun) movie, film。"
     },
     {
       "hanzi": "电影院",
       "pinyin": "diànyǐngyuàn",
-      "meaning": "(noun) cinema"
+      "meaning": "(noun) cinema",
+      "sentence": "我今天学到一个词：“电影院”（diànyǐngyuàn），意思是(noun) cinema。 = Today I learned “电影院” (diànyǐngyuàn), meaning (noun) cinema.",
+      "etymology": "词“电影院”由汉字电（电）、影、院组合；现代词义是：(noun) cinema。"
     },
     {
       "hanzi": "店",
       "pinyin": "diàn",
-      "meaning": "(noun) shop, store"
+      "meaning": "(noun) shop, store",
+      "sentence": "我今天学到一个词：“店”（diàn），意思是(noun) shop, store。 = Today I learned “店” (diàn), meaning (noun) shop, store.",
+      "etymology": "汉字“店”的字形联想可理解为“商店”；在现代汉语中，常用义是：(noun) shop, store。"
     },
     {
       "hanzi": "东西",
       "pinyin": "dōngxi",
-      "meaning": "(noun) thing, object"
+      "meaning": "(noun) thing, object",
+      "sentence": "我今天学到一个词：“东西”（dōngxi），意思是(noun) thing, object。 = Today I learned “东西” (dōngxi), meaning (noun) thing, object.",
+      "etymology": "词“东西”由汉字东（东方）、西（西方）组合；现代词义是：(noun) thing, object。"
     },
     {
       "hanzi": "都",
       "pinyin": "dōu",
-      "meaning": "(adverb) all, both"
+      "meaning": "(adverb) all, both",
+      "sentence": "我正在练习“都”（dōu）。 = I am practicing how to use “都” (dōu).",
+      "etymology": "汉字“都”的字形联想可理解为“都”；在现代汉语中，常用义是：(adverb) all, both。"
     },
     {
       "hanzi": "读",
       "pinyin": "dú",
-      "meaning": "(verb) to read"
+      "meaning": "(verb) to read",
+      "sentence": "我正在练习“读”（dú）。 = I am practicing how to use “读” (dú).",
+      "etymology": "汉字“读”的字形联想可理解为“阅读”；在现代汉语中，常用义是：(verb) to read。"
     },
     {
       "hanzi": "读书",
       "pinyin": "dúshū",
-      "meaning": "(verb) to read a book"
+      "meaning": "(verb) to read a book",
+      "sentence": "我正在练习“读书”（dúshū）。 = I am practicing how to use “读书” (dúshū).",
+      "etymology": "词“读书”由汉字读（阅读）、书组合；现代词义是：(verb) to read a book。"
     },
     {
       "hanzi": "对",
       "pinyin": "duì",
-      "meaning": "(adjective/preposition/verb/classifier) correct, right; to, toward, for; (to treat; pair)"
+      "meaning": "(adjective/preposition/verb/classifier) correct, right; to, toward, for; (to treat; pair)",
+      "sentence": "我觉得这个例子很“对”。 = I find this example very “对” (duì).",
+      "etymology": "汉字“对”的字形演变和本义宜查阅权威字源资料；在本词中的现代意义是：(adjective/preposition/verb/classifier) correct, right; to, toward, for; (to treat; pair)。"
     },
     {
       "hanzi": "对不起",
       "pinyin": "duìbuqǐ",
-      "meaning": "(verb) sorry"
+      "meaning": "(verb) sorry",
+      "sentence": "我正在练习“对不起”（duìbuqǐ）。 = I am practicing how to use “对不起” (duìbuqǐ).",
+      "etymology": "词“对不起”由汉字对、不（否定）、起（开始）组合；现代词义是：(verb) sorry。"
     },
     {
       "hanzi": "多",
       "pinyin": "duō",
-      "meaning": "(adjective/verb/pronoun/number/adverb) many, much; to have more; how many, how much; (more, over)"
+      "meaning": "(adjective/verb/pronoun/number/adverb) many, much; to have more; how many, how much; (more, over)",
+      "sentence": "我觉得这个例子很“多”。 = I find this example very “多” (duō).",
+      "etymology": "汉字“多”的字形联想可理解为“数量多”；在现代汉语中，常用义是：(adjective/verb/pronoun/number/adverb) many, much; to have more; how many, how much; (more, over)。"
     },
     {
       "hanzi": "多少",
       "pinyin": "duōshao",
-      "meaning": "(pronoun) how many, how much"
+      "meaning": "(pronoun) how many, how much",
+      "sentence": "我今天学到一个词：“多少”（duōshao），意思是(pronoun) how many, how much。 = Today I learned “多少” (duōshao), meaning (pronoun) how many, how much.",
+      "etymology": "词“多少”由汉字多（数量多）、少（数量少）组合；现代词义是：(pronoun) how many, how much。"
     },
     {
       "hanzi": "儿子",
@@ -250,42 +334,58 @@
     {
       "hanzi": "饭",
       "pinyin": "fàn",
-      "meaning": "(noun) cooked rice, meal"
+      "meaning": "(noun) cooked rice, meal",
+      "sentence": "我今天学到一个词：“饭”（fàn），意思是(noun) cooked rice, meal。 = Today I learned “饭” (fàn), meaning (noun) cooked rice, meal.",
+      "etymology": "汉字“饭”的字形联想可理解为“饭食”；在现代汉语中，常用义是：(noun) cooked rice, meal。"
     },
     {
       "hanzi": "饭店",
       "pinyin": "fàndiàn",
-      "meaning": "(noun) restaurant"
+      "meaning": "(noun) restaurant",
+      "sentence": "我今天学到一个词：“饭店”（fàndiàn），意思是(noun) restaurant。 = Today I learned “饭店” (fàndiàn), meaning (noun) restaurant.",
+      "etymology": "词“饭店”由汉字饭（饭食）、店（商店）组合；现代词义是：(noun) restaurant。"
     },
     {
       "hanzi": "房间",
       "pinyin": "fángjiān",
-      "meaning": "(noun) room"
+      "meaning": "(noun) room",
+      "sentence": "我今天学到一个词：“房间”（fángjiān），意思是(noun) room。 = Today I learned “房间” (fángjiān), meaning (noun) room.",
+      "etymology": "词“房间”由汉字房（房屋）、间（房间）组合；现代词义是：(noun) room。"
     },
     {
       "hanzi": "飞机",
       "pinyin": "fēijī",
-      "meaning": "(noun) airplane"
+      "meaning": "(noun) airplane",
+      "sentence": "我今天学到一个词：“飞机”（fēijī），意思是(noun) airplane。 = Today I learned “飞机” (fēijī), meaning (noun) airplane.",
+      "etymology": "词“飞机”由汉字飞、机（机械）组合；现代词义是：(noun) airplane。"
     },
     {
       "hanzi": "非常",
       "pinyin": "fēicháng",
-      "meaning": "(adverb) very, extremely"
+      "meaning": "(adverb) very, extremely",
+      "sentence": "我正在练习“非常”（fēicháng）。 = I am practicing how to use “非常” (fēicháng).",
+      "etymology": "词“非常”由汉字非、常（经常）组合；现代词义是：(adverb) very, extremely。"
     },
     {
       "hanzi": "分",
       "pinyin": "fēn",
-      "meaning": "(classifier/verb/noun) minute; (to divide, to separate; component, part)"
+      "meaning": "(classifier/verb/noun) minute; (to divide, to separate; component, part)",
+      "sentence": "我正在练习“分”（fēn）。 = I am practicing how to use “分” (fēn).",
+      "etymology": "汉字“分”的字形联想可理解为“分开、分钟”；在现代汉语中，常用义是：(classifier/verb/noun) minute; (to divide, to separate; component, part)。"
     },
     {
       "hanzi": "分钟",
       "pinyin": "fēnzhōng",
-      "meaning": "(classifier) minute"
+      "meaning": "(classifier) minute",
+      "sentence": "我今天学到一个词：“分钟”（fēnzhōng），意思是(classifier) minute。 = Today I learned “分钟” (fēnzhōng), meaning (classifier) minute.",
+      "etymology": "词“分钟”由汉字分（分开、分钟）、钟（钟表）组合；现代词义是：(classifier) minute。"
     },
     {
       "hanzi": "高兴",
       "pinyin": "gāoxìng",
-      "meaning": "(adjective) happy, glad"
+      "meaning": "(adjective) happy, glad",
+      "sentence": "我觉得这个例子很“高兴”。 = I find this example very “高兴” (gāoxìng).",
+      "etymology": "词“高兴”由汉字高（高）、兴组合；现代词义是：(adjective) happy, glad。"
     },
     {
       "hanzi": "哥哥",
@@ -300,42 +400,58 @@
     {
       "hanzi": "个",
       "pinyin": "gè",
-      "meaning": "(classifier) measure word for general objects"
+      "meaning": "(classifier) measure word for general objects",
+      "sentence": "我今天学到一个词：“个”（gè），意思是(classifier) measure word for general objects。 = Today I learned “个” (gè), meaning (classifier) measure word for general objects.",
+      "etymology": "汉字“个”的字形演变和本义宜查阅权威字源资料；在本词中的现代意义是：(classifier) measure word for general objects。"
     },
     {
       "hanzi": "给",
       "pinyin": "gěi",
-      "meaning": "(verb/preposition) to give; (to, for)"
+      "meaning": "(verb/preposition) to give; (to, for)",
+      "sentence": "我正在练习“给”（gěi）。 = I am practicing how to use “给” (gěi).",
+      "etymology": "汉字“给”的字形联想可理解为“给予”；在现代汉语中，常用义是：(verb/preposition) to give; (to, for)。"
     },
     {
       "hanzi": "工作",
       "pinyin": "gōngzuò",
-      "meaning": "(verb/noun) work; to work"
+      "meaning": "(verb/noun) work; to work",
+      "sentence": "我正在练习“工作”（gōngzuò）。 = I am practicing how to use “工作” (gōngzuò).",
+      "etymology": "词“工作”由汉字工（工作）、作（制作）组合；现代词义是：(verb/noun) work; to work。"
     },
     {
       "hanzi": "公司",
       "pinyin": "gōngsī",
-      "meaning": "(noun) company"
+      "meaning": "(noun) company",
+      "sentence": "我今天学到一个词：“公司”（gōngsī），意思是(noun) company。 = Today I learned “公司” (gōngsī), meaning (noun) company.",
+      "etymology": "词“公司”由汉字公（公共）、司组合；现代词义是：(noun) company。"
     },
     {
       "hanzi": "狗",
       "pinyin": "gǒu",
-      "meaning": "(noun) dog"
+      "meaning": "(noun) dog",
+      "sentence": "我今天学到一个词：“狗”（gǒu），意思是(noun) dog。 = Today I learned “狗” (gǒu), meaning (noun) dog.",
+      "etymology": "汉字“狗”的字形联想可理解为“狗”；在现代汉语中，常用义是：(noun) dog。"
     },
     {
       "hanzi": "贵",
       "pinyin": "guì",
-      "meaning": "(adjective) expensive"
+      "meaning": "(adjective) expensive",
+      "sentence": "我觉得这个例子很“贵”。 = I find this example very “贵” (guì).",
+      "etymology": "汉字“贵”的字形演变和本义宜查阅权威字源资料；在本词中的现代意义是：(adjective) expensive。"
     },
     {
       "hanzi": "国",
       "pinyin": "guó",
-      "meaning": "(noun) country"
+      "meaning": "(noun) country",
+      "sentence": "我今天学到一个词：“国”（guó），意思是(noun) country。 = Today I learned “国” (guó), meaning (noun) country.",
+      "etymology": "汉字“国”的字形联想可理解为“国家”；在现代汉语中，常用义是：(noun) country。"
     },
     {
       "hanzi": "还",
       "pinyin": "hái; huán",
-      "meaning": "(adverb) still, also; quite"
+      "meaning": "(adverb) still, also; quite",
+      "sentence": "我正在练习“还”（hái; huán）。 = I am practicing how to use “还” (hái; huán).",
+      "etymology": "汉字“还”的字形联想可理解为“仍然”；在现代汉语中，常用义是：(adverb) still, also; quite。"
     },
     {
       "hanzi": "孩子",
@@ -345,87 +461,121 @@
     {
       "hanzi": "汉语",
       "pinyin": "Hànyǔ",
-      "meaning": "(noun) Chinese language"
+      "meaning": "(noun) Chinese language",
+      "sentence": "我今天学到一个词：“汉语”（Hànyǔ），意思是(noun) Chinese language。 = Today I learned “汉语” (Hànyǔ), meaning (noun) Chinese language.",
+      "etymology": "词“汉语”由汉字汉、语（语言）组合；现代词义是：(noun) Chinese language。"
     },
     {
       "hanzi": "汉字",
       "pinyin": "Hànzì",
-      "meaning": "(noun) Chinese character"
+      "meaning": "(noun) Chinese character",
+      "sentence": "我今天学到一个词：“汉字”（Hànzì），意思是(noun) Chinese character。 = Today I learned “汉字” (Hànzì), meaning (noun) Chinese character.",
+      "etymology": "词“汉字”由汉字汉、字组合；现代词义是：(noun) Chinese character。"
     },
     {
       "hanzi": "好",
       "pinyin": "hǎo",
-      "meaning": "(adjective/adverb/verb) good; (well); (to be fond of)"
+      "meaning": "(adjective/adverb/verb) good; (well); (to be fond of)",
+      "sentence": "我觉得这个例子很“好”。 = I find this example very “好” (hǎo).",
+      "etymology": "汉字“好”的字形联想可理解为“良好”；在现代汉语中，常用义是：(adjective/adverb/verb) good; (well); (to be fond of)。"
     },
     {
       "hanzi": "好吃",
       "pinyin": "hǎochī",
-      "meaning": "(adjective) delicious, tasty"
+      "meaning": "(adjective) delicious, tasty",
+      "sentence": "我觉得这个例子很“好吃”。 = I find this example very “好吃” (hǎochī).",
+      "etymology": "词“好吃”由汉字好（良好）、吃（进食）组合；现代词义是：(adjective) delicious, tasty。"
     },
     {
       "hanzi": "好看",
       "pinyin": "hǎokàn",
-      "meaning": "(adjective) good-looking"
+      "meaning": "(adjective) good-looking",
+      "sentence": "我觉得这个例子很“好看”。 = I find this example very “好看” (hǎokàn).",
+      "etymology": "词“好看”由汉字好（良好）、看（看）组合；现代词义是：(adjective) good-looking。"
     },
     {
       "hanzi": "好听",
       "pinyin": "hǎotīng",
-      "meaning": "(adjective) pleasant to listen to"
+      "meaning": "(adjective) pleasant to listen to",
+      "sentence": "我觉得这个例子很“好听”。 = I find this example very “好听” (hǎotīng).",
+      "etymology": "词“好听”由汉字好（良好）、听（听）组合；现代词义是：(adjective) pleasant to listen to。"
     },
     {
       "hanzi": "好玩儿",
       "pinyin": "hǎowánr",
-      "meaning": "(adjective) fun, amusing"
+      "meaning": "(adjective) fun, amusing",
+      "sentence": "我觉得这个例子很“好玩儿”。 = I find this example very “好玩儿” (hǎowánr).",
+      "etymology": "词“好玩儿”由汉字好（良好）、玩（玩）、儿（孩子）组合；现代词义是：(adjective) fun, amusing。"
     },
     {
       "hanzi": "号",
       "pinyin": "hào",
-      "meaning": "(noun/classifier) number; measure word for people, items"
+      "meaning": "(noun/classifier) number; measure word for people, items",
+      "sentence": "我今天学到一个词：“号”（hào），意思是(noun/classifier) number; measure word for people, items。 = Today I learned “号” (hào), meaning (noun/classifier) number; measure word for people, items.",
+      "etymology": "汉字“号”的字形演变和本义宜查阅权威字源资料；在本词中的现代意义是：(noun/classifier) number; measure word for people, items。"
     },
     {
       "hanzi": "喝",
       "pinyin": "hē",
-      "meaning": "(verb) to drink"
+      "meaning": "(verb) to drink",
+      "sentence": "我正在练习“喝”（hē）。 = I am practicing how to use “喝” (hē).",
+      "etymology": "汉字“喝”的字形联想可理解为“饮用”；在现代汉语中，常用义是：(verb) to drink。"
     },
     {
       "hanzi": "和",
       "pinyin": "hé",
-      "meaning": "(preposition/conjunction) and, with"
+      "meaning": "(preposition/conjunction) and, with",
+      "sentence": "我今天学习了“和”（hé），意思是(preposition/conjunction) and, with。 = Today I studied “和” (hé), meaning (preposition/conjunction) and, with.",
+      "etymology": "汉字“和”的字形联想可理解为“和”；在现代汉语中，常用义是：(preposition/conjunction) and, with。"
     },
     {
       "hanzi": "很",
       "pinyin": "hěn",
-      "meaning": "(adverb) very"
+      "meaning": "(adverb) very",
+      "sentence": "我正在练习“很”（hěn）。 = I am practicing how to use “很” (hěn).",
+      "etymology": "汉字“很”的字形联想可理解为“很”；在现代汉语中，常用义是：(adverb) very。"
     },
     {
       "hanzi": "后",
       "pinyin": "hòu",
-      "meaning": "(noun) behind, later"
+      "meaning": "(noun) behind, later",
+      "sentence": "我今天学到一个词：“后”（hòu），意思是(noun) behind, later。 = Today I learned “后” (hòu), meaning (noun) behind, later.",
+      "etymology": "汉字“后”的字形联想可理解为“后方”；在现代汉语中，常用义是：(noun) behind, later。"
     },
     {
       "hanzi": "回",
       "pinyin": "huí",
-      "meaning": "(verb/classifier) to return; (measure word for times)"
+      "meaning": "(verb/classifier) to return; (measure word for times)",
+      "sentence": "我正在练习“回”（huí）。 = I am practicing how to use “回” (huí).",
+      "etymology": "汉字“回”的字形演变和本义宜查阅权威字源资料；在本词中的现代意义是：(verb/classifier) to return; (measure word for times)。"
     },
     {
       "hanzi": "会",
       "pinyin": "huì",
-      "meaning": "(verb) can, to be able to"
+      "meaning": "(verb) can, to be able to",
+      "sentence": "我正在练习“会”（huì）。 = I am practicing how to use “会” (huì).",
+      "etymology": "汉字“会”的字形联想可理解为“会合、能够”；在现代汉语中，常用义是：(verb) can, to be able to。"
     },
     {
       "hanzi": "火车",
       "pinyin": "huǒchē",
-      "meaning": "(noun) train"
+      "meaning": "(noun) train",
+      "sentence": "我今天学到一个词：“火车”（huǒchē），意思是(noun) train。 = Today I learned “火车” (huǒchē), meaning (noun) train.",
+      "etymology": "词“火车”由汉字火（火）、车（车辆）组合；现代词义是：(noun) train。"
     },
     {
       "hanzi": "鸡蛋",
       "pinyin": "jīdàn",
-      "meaning": "(noun) egg"
+      "meaning": "(noun) egg",
+      "sentence": "我今天学到一个词：“鸡蛋”（jīdàn），意思是(noun) egg。 = Today I learned “鸡蛋” (jīdàn), meaning (noun) egg.",
+      "etymology": "词“鸡蛋”由汉字鸡、蛋组合；现代词义是：(noun) egg。"
     },
     {
       "hanzi": "几",
       "pinyin": "jǐ",
-      "meaning": "(pronoun/number) how many, a few"
+      "meaning": "(pronoun/number) how many, a few",
+      "sentence": "我今天学到一个词：“几”（jǐ），意思是(pronoun/number) how many, a few。 = Today I learned “几” (jǐ), meaning (pronoun/number) how many, a few.",
+      "etymology": "汉字“几”的字形联想可理解为“多少”；在现代汉语中，常用义是：(pronoun/number) how many, a few。"
     },
     {
       "hanzi": "家",
@@ -440,22 +590,30 @@
     {
       "hanzi": "见",
       "pinyin": "jiàn",
-      "meaning": "(verb) to see"
+      "meaning": "(verb) to see",
+      "sentence": "我正在练习“见”（jiàn）。 = I am practicing how to use “见” (jiàn).",
+      "etymology": "汉字“见”的字形联想可理解为“看见”；在现代汉语中，常用义是：(verb) to see。"
     },
     {
       "hanzi": "件",
       "pinyin": "jiàn",
-      "meaning": "(classifier) measure word for items"
+      "meaning": "(classifier) measure word for items",
+      "sentence": "我今天学到一个词：“件”（jiàn），意思是(classifier) measure word for items。 = Today I learned “件” (jiàn), meaning (classifier) measure word for items.",
+      "etymology": "汉字“件”的字形演变和本义宜查阅权威字源资料；在本词中的现代意义是：(classifier) measure word for items。"
     },
     {
       "hanzi": "饺子",
       "pinyin": "jiǎozi",
-      "meaning": "(noun) dumpling"
+      "meaning": "(noun) dumpling",
+      "sentence": "我今天学到一个词：“饺子”（jiǎozi），意思是(noun) dumpling。 = Today I learned “饺子” (jiǎozi), meaning (noun) dumpling.",
+      "etymology": "词“饺子”由汉字饺、子（子物、小）组合；现代词义是：(noun) dumpling。"
     },
     {
       "hanzi": "叫",
       "pinyin": "jiào",
-      "meaning": "(verb/preposition) to be called, to call; to make; (by)"
+      "meaning": "(verb/preposition) to be called, to call; to make; (by)",
+      "sentence": "我正在练习“叫”（jiào）。 = I am practicing how to use “叫” (jiào).",
+      "etymology": "汉字“叫”的字形联想可理解为“呼叫”；在现代汉语中，常用义是：(verb/preposition) to be called, to call; to make; (by)。"
     },
     {
       "hanzi": "姐姐",
@@ -465,12 +623,16 @@
     {
       "hanzi": "今年",
       "pinyin": "jīnnián",
-      "meaning": "(noun) this year"
+      "meaning": "(noun) this year",
+      "sentence": "我今天学到一个词：“今年”（jīnnián），意思是(noun) this year。 = Today I learned “今年” (jīnnián), meaning (noun) this year.",
+      "etymology": "词“今年”由汉字今（现在）、年（年份）组合；现代词义是：(noun) this year。"
     },
     {
       "hanzi": "今天",
       "pinyin": "jīntiān",
-      "meaning": "(noun) today"
+      "meaning": "(noun) today",
+      "sentence": "我今天学到一个词：“今天”（jīntiān），意思是(noun) today。 = Today I learned “今天” (jīntiān), meaning (noun) today.",
+      "etymology": "词“今天”由汉字今（现在）、天（天空、日子）组合；现代词义是：(noun) today。"
     },
     {
       "hanzi": "九",
@@ -480,37 +642,51 @@
     {
       "hanzi": "觉得",
       "pinyin": "juéde",
-      "meaning": "(verb) to feel, to think"
+      "meaning": "(verb) to feel, to think",
+      "sentence": "我正在练习“觉得”（juéde）。 = I am practicing how to use “觉得” (juéde).",
+      "etymology": "词“觉得”由汉字觉、得组合；现代词义是：(verb) to feel, to think。"
     },
     {
       "hanzi": "开",
       "pinyin": "kāi",
-      "meaning": "(verb) to open"
+      "meaning": "(verb) to open",
+      "sentence": "我正在练习“开”（kāi）。 = I am practicing how to use “开” (kāi).",
+      "etymology": "汉字“开”的字形联想可理解为“打开”；在现代汉语中，常用义是：(verb) to open。"
     },
     {
       "hanzi": "开车",
       "pinyin": "kāichē",
-      "meaning": "(verb) to drive"
+      "meaning": "(verb) to drive",
+      "sentence": "我正在练习“开车”（kāichē）。 = I am practicing how to use “开车” (kāichē).",
+      "etymology": "词“开车”由汉字开（打开）、车（车辆）组合；现代词义是：(verb) to drive。"
     },
     {
       "hanzi": "看",
       "pinyin": "kàn",
-      "meaning": "(verb) to see, to look"
+      "meaning": "(verb) to see, to look",
+      "sentence": "我正在练习“看”（kàn）。 = I am practicing how to use “看” (kàn).",
+      "etymology": "汉字“看”的字形联想可理解为“看”；在现代汉语中，常用义是：(verb) to see, to look。"
     },
     {
       "hanzi": "看病",
       "pinyin": "kànbìng",
-      "meaning": "(verb) to see a doctor"
+      "meaning": "(verb) to see a doctor",
+      "sentence": "我正在练习“看病”（kànbìng）。 = I am practicing how to use “看病” (kànbìng).",
+      "etymology": "词“看病”由汉字看（看）、病（疾病）组合；现代词义是：(verb) to see a doctor。"
     },
     {
       "hanzi": "看见",
       "pinyin": "kànjiàn",
-      "meaning": "(verb) to see"
+      "meaning": "(verb) to see",
+      "sentence": "我正在练习“看见”（kànjiàn）。 = I am practicing how to use “看见” (kànjiàn).",
+      "etymology": "词“看见”由汉字看（看）、见（看见）组合；现代词义是：(verb) to see。"
     },
     {
       "hanzi": "可以",
       "pinyin": "kěyǐ",
-      "meaning": "(verb/adjective) can, may; okay, fine"
+      "meaning": "(verb/adjective) can, may; okay, fine",
+      "sentence": "我觉得这个例子很“可以”。 = I find this example very “可以” (kěyǐ).",
+      "etymology": "词“可以”由汉字可、以组合；现代词义是：(verb/adjective) can, may; okay, fine。"
     },
     {
       "hanzi": "课",
@@ -525,32 +701,44 @@
     {
       "hanzi": "块",
       "pinyin": "kuài",
-      "meaning": "(classifier) measure word for pieces, chunks, money"
+      "meaning": "(classifier) measure word for pieces, chunks, money",
+      "sentence": "我今天学到一个词：“块”（kuài），意思是(classifier) measure word for pieces, chunks, money。 = Today I learned “块” (kuài), meaning (classifier) measure word for pieces, chunks, money.",
+      "etymology": "汉字“块”的字形演变和本义宜查阅权威字源资料；在本词中的现代意义是：(classifier) measure word for pieces, chunks, money。"
     },
     {
       "hanzi": "来",
       "pinyin": "lái",
-      "meaning": "(verb) to come"
+      "meaning": "(verb) to come",
+      "sentence": "我正在练习“来”（lái）。 = I am practicing how to use “来” (lái).",
+      "etymology": "汉字“来”的字形联想可理解为“到来”；在现代汉语中，常用义是：(verb) to come。"
     },
     {
       "hanzi": "老师",
       "pinyin": "lǎoshī",
-      "meaning": "(noun) teacher"
+      "meaning": "(noun) teacher",
+      "sentence": "我今天学到一个词：“老师”（lǎoshī），意思是(noun) teacher。 = Today I learned “老师” (lǎoshī), meaning (noun) teacher.",
+      "etymology": "词“老师”由汉字老（年长）、师（教师）组合；现代词义是：(noun) teacher。"
     },
     {
       "hanzi": "了",
       "pinyin": "le",
-      "meaning": "(auxiliary) particle indicating completed action or change of state"
+      "meaning": "(auxiliary) particle indicating completed action or change of state",
+      "sentence": "在句子里可以用“了”（le）。 = “了” (le) can be used in a sentence.",
+      "etymology": "汉字“了”的字形演变和本义宜查阅权威字源资料；在本词中的现代意义是：(auxiliary) particle indicating completed action or change of state。"
     },
     {
       "hanzi": "冷",
       "pinyin": "lěng",
-      "meaning": "(adjective) cold"
+      "meaning": "(adjective) cold",
+      "sentence": "我觉得这个例子很“冷”。 = I find this example very “冷” (lěng).",
+      "etymology": "汉字“冷”的字形联想可理解为“寒冷”；在现代汉语中，常用义是：(adjective) cold。"
     },
     {
       "hanzi": "里",
       "pinyin": "lǐ",
-      "meaning": "(noun) inside, in, mile"
+      "meaning": "(noun) inside, in, mile",
+      "sentence": "我今天学到一个词：“里”（lǐ），意思是(noun) inside, in, mile。 = Today I learned “里” (lǐ), meaning (noun) inside, in, mile.",
+      "etymology": "汉字“里”的字形联想可理解为“里面”；在现代汉语中，常用义是：(noun) inside, in, mile。"
     },
     {
       "hanzi": "两",
@@ -575,42 +763,58 @@
     {
       "hanzi": "吗",
       "pinyin": "ma",
-      "meaning": "(auxiliary) question particle"
+      "meaning": "(auxiliary) question particle",
+      "sentence": "在句子里可以用“吗”（ma）。 = “吗” (ma) can be used in a sentence.",
+      "etymology": "汉字“吗”的字形联想可理解为“疑问语气”；在现代汉语中，常用义是：(auxiliary) question particle。"
     },
     {
       "hanzi": "买",
       "pinyin": "mǎi",
-      "meaning": "(verb) to buy"
+      "meaning": "(verb) to buy",
+      "sentence": "我正在练习“买”（mǎi）。 = I am practicing how to use “买” (mǎi).",
+      "etymology": "汉字“买”的字形联想可理解为“购买”；在现代汉语中，常用义是：(verb) to buy。"
     },
     {
       "hanzi": "卖",
       "pinyin": "mài",
-      "meaning": "(verb) to sell"
+      "meaning": "(verb) to sell",
+      "sentence": "我正在练习“卖”（mài）。 = I am practicing how to use “卖” (mài).",
+      "etymology": "汉字“卖”的字形联想可理解为“出售”；在现代汉语中，常用义是：(verb) to sell。"
     },
     {
       "hanzi": "忙",
       "pinyin": "máng",
-      "meaning": "(adjective/verb) busy; to be busy"
+      "meaning": "(adjective/verb) busy; to be busy",
+      "sentence": "我觉得这个例子很“忙”。 = I find this example very “忙” (máng).",
+      "etymology": "汉字“忙”的字形演变和本义宜查阅权威字源资料；在本词中的现代意义是：(adjective/verb) busy; to be busy。"
     },
     {
       "hanzi": "猫",
       "pinyin": "māo",
-      "meaning": "(noun) cat"
+      "meaning": "(noun) cat",
+      "sentence": "我今天学到一个词：“猫”（māo），意思是(noun) cat。 = Today I learned “猫” (māo), meaning (noun) cat.",
+      "etymology": "汉字“猫”的字形联想可理解为“猫”；在现代汉语中，常用义是：(noun) cat。"
     },
     {
       "hanzi": "没关系",
       "pinyin": "méiguānxi",
-      "meaning": "(expression) never mind, it’s okay"
+      "meaning": "(expression) never mind, it’s okay",
+      "sentence": "在句子里可以用“没关系”（méiguānxi）。 = “没关系” (méiguānxi) can be used in a sentence.",
+      "etymology": "词“没关系”由汉字没（没有）、关（关闭）、系组合；现代词义是：(expression) never mind, it’s okay。"
     },
     {
       "hanzi": "没事",
       "pinyin": "méishì",
-      "meaning": "(verb) to have nothing to do, it doesn’t matter"
+      "meaning": "(verb) to have nothing to do, it doesn’t matter",
+      "sentence": "我正在练习“没事”（méishì）。 = I am practicing how to use “没事” (méishì).",
+      "etymology": "词“没事”由汉字没（没有）、事组合；现代词义是：(verb) to have nothing to do, it doesn’t matter。"
     },
     {
       "hanzi": "没有",
       "pinyin": "méiyǒu",
-      "meaning": "(verb/adverb) to not have; have not"
+      "meaning": "(verb/adverb) to not have; have not",
+      "sentence": "我正在练习“没有”（méiyǒu）。 = I am practicing how to use “没有” (méiyǒu).",
+      "etymology": "词“没有”由汉字没（没有）、有（拥有）组合；现代词义是：(verb/adverb) to not have; have not。"
     },
     {
       "hanzi": "妹妹",
@@ -620,147 +824,205 @@
     {
       "hanzi": "们",
       "pinyin": "men",
-      "meaning": "(suffix) plural suffix for pronouns and nouns"
+      "meaning": "(suffix) plural suffix for pronouns and nouns",
+      "sentence": "我今天学到一个词：“们”（men），意思是(suffix) plural suffix for pronouns and nouns。 = Today I learned “们” (men), meaning (suffix) plural suffix for pronouns and nouns.",
+      "etymology": "汉字“们”的字形演变和本义宜查阅权威字源资料；在本词中的现代意义是：(suffix) plural suffix for pronouns and nouns。"
     },
     {
       "hanzi": "米饭",
       "pinyin": "mǐfàn",
-      "meaning": "(noun) cooked rice"
+      "meaning": "(noun) cooked rice",
+      "sentence": "我今天学到一个词：“米饭”（mǐfàn），意思是(noun) cooked rice。 = Today I learned “米饭” (mǐfàn), meaning (noun) cooked rice.",
+      "etymology": "词“米饭”由汉字米、饭（饭食）组合；现代词义是：(noun) cooked rice。"
     },
     {
       "hanzi": "面包",
       "pinyin": "miànbāo",
-      "meaning": "(noun) bread"
+      "meaning": "(noun) bread",
+      "sentence": "我今天学到一个词：“面包”（miànbāo），意思是(noun) bread。 = Today I learned “面包” (miànbāo), meaning (noun) bread.",
+      "etymology": "词“面包”由汉字面（表面）、包（包裹）组合；现代词义是：(noun) bread。"
     },
     {
       "hanzi": "面条儿",
       "pinyin": "miàntiáor",
-      "meaning": "(noun) noodles"
+      "meaning": "(noun) noodles",
+      "sentence": "我今天学到一个词：“面条儿”（miàntiáor），意思是(noun) noodles。 = Today I learned “面条儿” (miàntiáor), meaning (noun) noodles.",
+      "etymology": "词“面条儿”由汉字面（表面）、条、儿（孩子）组合；现代词义是：(noun) noodles。"
     },
     {
       "hanzi": "名字",
       "pinyin": "míngzi",
-      "meaning": "(noun) name"
+      "meaning": "(noun) name",
+      "sentence": "我今天学到一个词：“名字”（míngzi），意思是(noun) name。 = Today I learned “名字” (míngzi), meaning (noun) name.",
+      "etymology": "词“名字”由汉字名（名称）、字组合；现代词义是：(noun) name。"
     },
     {
       "hanzi": "明年",
       "pinyin": "míngnián",
-      "meaning": "(noun) next year"
+      "meaning": "(noun) next year",
+      "sentence": "我今天学到一个词：“明年”（míngnián），意思是(noun) next year。 = Today I learned “明年” (míngnián), meaning (noun) next year.",
+      "etymology": "词“明年”由汉字明（明亮、清楚）、年（年份）组合；现代词义是：(noun) next year。"
     },
     {
       "hanzi": "明天",
       "pinyin": "míngtiān",
-      "meaning": "(noun) tomorrow"
+      "meaning": "(noun) tomorrow",
+      "sentence": "我今天学到一个词：“明天”（míngtiān），意思是(noun) tomorrow。 = Today I learned “明天” (míngtiān), meaning (noun) tomorrow.",
+      "etymology": "词“明天”由汉字明（明亮、清楚）、天（天空、日子）组合；现代词义是：(noun) tomorrow。"
     },
     {
       "hanzi": "哪",
       "pinyin": "nǎ",
-      "meaning": "(pronoun) which"
+      "meaning": "(pronoun) which",
+      "sentence": "我今天学到一个词：“哪”（nǎ），意思是(pronoun) which。 = Today I learned “哪” (nǎ), meaning (pronoun) which.",
+      "etymology": "汉字“哪”的字形联想可理解为“哪里”；在现代汉语中，常用义是：(pronoun) which。"
     },
     {
       "hanzi": "哪个",
       "pinyin": "nǎge",
-      "meaning": "(pronoun) which one"
+      "meaning": "(pronoun) which one",
+      "sentence": "我今天学到一个词：“哪个”（nǎge），意思是(pronoun) which one。 = Today I learned “哪个” (nǎge), meaning (pronoun) which one.",
+      "etymology": "词“哪个”由汉字哪（哪里）、个组合；现代词义是：(pronoun) which one。"
     },
     {
       "hanzi": "哪里",
       "pinyin": "nǎlǐ",
-      "meaning": "(pronoun) where"
+      "meaning": "(pronoun) where",
+      "sentence": "我今天学到一个词：“哪里”（nǎlǐ），意思是(pronoun) where。 = Today I learned “哪里” (nǎlǐ), meaning (pronoun) where.",
+      "etymology": "词“哪里”由汉字哪（哪里）、里（里面）组合；现代词义是：(pronoun) where。"
     },
     {
       "hanzi": "哪儿",
       "pinyin": "nǎr",
-      "meaning": "(pronoun) where"
+      "meaning": "(pronoun) where",
+      "sentence": "我今天学到一个词：“哪儿”（nǎr），意思是(pronoun) where。 = Today I learned “哪儿” (nǎr), meaning (pronoun) where.",
+      "etymology": "词“哪儿”由汉字哪（哪里）、儿（孩子）组合；现代词义是：(pronoun) where。"
     },
     {
       "hanzi": "哪些",
       "pinyin": "nǎxiē",
-      "meaning": "(pronoun) which ones"
+      "meaning": "(pronoun) which ones",
+      "sentence": "我今天学到一个词：“哪些”（nǎxiē），意思是(pronoun) which ones。 = Today I learned “哪些” (nǎxiē), meaning (pronoun) which ones.",
+      "etymology": "词“哪些”由汉字哪（哪里）、些组合；现代词义是：(pronoun) which ones。"
     },
     {
       "hanzi": "那",
       "pinyin": "nà",
-      "meaning": "(pronoun/conjunction) that; (then)"
+      "meaning": "(pronoun/conjunction) that; (then)",
+      "sentence": "我今天学到一个词：“那”（nà），意思是(pronoun/conjunction) that; (then)。 = Today I learned “那” (nà), meaning (pronoun/conjunction) that; (then).",
+      "etymology": "汉字“那”的字形联想可理解为“那”；在现代汉语中，常用义是：(pronoun/conjunction) that; (then)。"
     },
     {
       "hanzi": "那边",
       "pinyin": "nàbiān",
-      "meaning": "(pronoun) over there"
+      "meaning": "(pronoun) over there",
+      "sentence": "我今天学到一个词：“那边”（nàbiān），意思是(pronoun) over there。 = Today I learned “那边” (nàbiān), meaning (pronoun) over there.",
+      "etymology": "词“那边”由汉字那（那）、边（旁边）组合；现代词义是：(pronoun) over there。"
     },
     {
       "hanzi": "那个",
       "pinyin": "nàge",
-      "meaning": "(pronoun) that one"
+      "meaning": "(pronoun) that one",
+      "sentence": "我今天学到一个词：“那个”（nàge），意思是(pronoun) that one。 = Today I learned “那个” (nàge), meaning (pronoun) that one.",
+      "etymology": "词“那个”由汉字那（那）、个组合；现代词义是：(pronoun) that one。"
     },
     {
       "hanzi": "那里",
       "pinyin": "nàlǐ",
-      "meaning": "(pronoun) there"
+      "meaning": "(pronoun) there",
+      "sentence": "我今天学到一个词：“那里”（nàlǐ），意思是(pronoun) there。 = Today I learned “那里” (nàlǐ), meaning (pronoun) there.",
+      "etymology": "词“那里”由汉字那（那）、里（里面）组合；现代词义是：(pronoun) there。"
     },
     {
       "hanzi": "那儿",
       "pinyin": "nàr",
-      "meaning": "(pronoun) there"
+      "meaning": "(pronoun) there",
+      "sentence": "我今天学到一个词：“那儿”（nàr），意思是(pronoun) there。 = Today I learned “那儿” (nàr), meaning (pronoun) there.",
+      "etymology": "词“那儿”由汉字那（那）、儿（孩子）组合；现代词义是：(pronoun) there。"
     },
     {
       "hanzi": "那些",
       "pinyin": "nàxiē",
-      "meaning": "(pronoun) those"
+      "meaning": "(pronoun) those",
+      "sentence": "我今天学到一个词：“那些”（nàxiē），意思是(pronoun) those。 = Today I learned “那些” (nàxiē), meaning (pronoun) those.",
+      "etymology": "词“那些”由汉字那（那）、些组合；现代词义是：(pronoun) those。"
     },
     {
       "hanzi": "男",
       "pinyin": "nán",
-      "meaning": "(adjective) male"
+      "meaning": "(adjective) male",
+      "sentence": "我觉得这个例子很“男”。 = I find this example very “男” (nán).",
+      "etymology": "汉字“男”的字形联想可理解为“男性”；在现代汉语中，常用义是：(adjective) male。"
     },
     {
       "hanzi": "男朋友",
       "pinyin": "nánpéngyou",
-      "meaning": "(noun) boyfriend"
+      "meaning": "(noun) boyfriend",
+      "sentence": "我今天学到一个词：“男朋友”（nánpéngyou），意思是(noun) boyfriend。 = Today I learned “男朋友” (nánpéngyou), meaning (noun) boyfriend.",
+      "etymology": "词“男朋友”由汉字男（男性）、朋（朋友）、友（友好）组合；现代词义是：(noun) boyfriend。"
     },
     {
       "hanzi": "呢",
       "pinyin": "ne",
-      "meaning": "(auxiliary) question or continuation particle"
+      "meaning": "(auxiliary) question or continuation particle",
+      "sentence": "在句子里可以用“呢”（ne）。 = “呢” (ne) can be used in a sentence.",
+      "etymology": "汉字“呢”的字形演变和本义宜查阅权威字源资料；在本词中的现代意义是：(auxiliary) question or continuation particle。"
     },
     {
       "hanzi": "能",
       "pinyin": "néng",
-      "meaning": "(verb) can, be able to"
+      "meaning": "(verb) can, be able to",
+      "sentence": "我正在练习“能”（néng）。 = I am practicing how to use “能” (néng).",
+      "etymology": "汉字“能”的字形联想可理解为“能够”；在现代汉语中，常用义是：(verb) can, be able to。"
     },
     {
       "hanzi": "你",
       "pinyin": "nǐ",
-      "meaning": "(pronoun) you"
+      "meaning": "(pronoun) you",
+      "sentence": "我今天学到一个词：“你”（nǐ），意思是(pronoun) you。 = Today I learned “你” (nǐ), meaning (pronoun) you.",
+      "etymology": "汉字“你”的字形演变和本义宜查阅权威字源资料；在本词中的现代意义是：(pronoun) you。"
     },
     {
       "hanzi": "你好",
       "pinyin": "nǐhǎo",
-      "meaning": "(greeting) hello"
+      "meaning": "(greeting) hello",
+      "sentence": "我今天学习了“你好”（nǐhǎo），意思是(greeting) hello。 = Today I studied “你好” (nǐhǎo), meaning (greeting) hello.",
+      "etymology": "词“你好”由汉字你、好（良好）组合；现代词义是：(greeting) hello。"
     },
     {
       "hanzi": "你们",
       "pinyin": "nǐmen",
-      "meaning": "(pronoun) you plural"
+      "meaning": "(pronoun) you plural",
+      "sentence": "我今天学到一个词：“你们”（nǐmen），意思是(pronoun) you plural。 = Today I learned “你们” (nǐmen), meaning (pronoun) you plural.",
+      "etymology": "词“你们”由汉字你、们组合；现代词义是：(pronoun) you plural。"
     },
     {
       "hanzi": "年",
       "pinyin": "nián",
-      "meaning": "(noun/classifier) year; measure word for years"
+      "meaning": "(noun/classifier) year; measure word for years",
+      "sentence": "我今天学到一个词：“年”（nián），意思是(noun/classifier) year; measure word for years。 = Today I learned “年” (nián), meaning (noun/classifier) year; measure word for years.",
+      "etymology": "汉字“年”的字形联想可理解为“年份”；在现代汉语中，常用义是：(noun/classifier) year; measure word for years。"
     },
     {
       "hanzi": "您",
       "pinyin": "nín",
-      "meaning": "(pronoun) you"
+      "meaning": "(pronoun) you",
+      "sentence": "我今天学到一个词：“您”（nín），意思是(pronoun) you。 = Today I learned “您” (nín), meaning (pronoun) you.",
+      "etymology": "汉字“您”的字形演变和本义宜查阅权威字源资料；在本词中的现代意义是：(pronoun) you。"
     },
     {
       "hanzi": "牛奶",
       "pinyin": "niúnǎi",
-      "meaning": "(noun) milk"
+      "meaning": "(noun) milk",
+      "sentence": "我今天学到一个词：“牛奶”（niúnǎi），意思是(noun) milk。 = Today I learned “牛奶” (niúnǎi), meaning (noun) milk.",
+      "etymology": "词“牛奶”由汉字牛（牛）、奶组合；现代词义是：(noun) milk。"
     },
     {
       "hanzi": "女",
       "pinyin": "nǚ",
-      "meaning": "(adjective) female"
+      "meaning": "(adjective) female",
+      "sentence": "我觉得这个例子很“女”。 = I find this example very “女” (nǚ).",
+      "etymology": "汉字“女”的字形联想可理解为“女性”；在现代汉语中，常用义是：(adjective) female。"
     },
     {
       "hanzi": "女儿",
@@ -770,32 +1032,44 @@
     {
       "hanzi": "女朋友",
       "pinyin": "nǚpéngyou",
-      "meaning": "(noun) girlfriend"
+      "meaning": "(noun) girlfriend",
+      "sentence": "我今天学到一个词：“女朋友”（nǚpéngyou），意思是(noun) girlfriend。 = Today I learned “女朋友” (nǚpéngyou), meaning (noun) girlfriend.",
+      "etymology": "词“女朋友”由汉字女（女性）、朋（朋友）、友（友好）组合；现代词义是：(noun) girlfriend。"
     },
     {
       "hanzi": "女士",
       "pinyin": "nǚshì",
-      "meaning": "(noun) lady, Ms."
+      "meaning": "(noun) lady, Ms.",
+      "sentence": "我今天学到一个词：“女士”（nǚshì），意思是(noun) lady, Ms.。 = Today I learned “女士” (nǚshì), meaning (noun) lady, Ms..",
+      "etymology": "词“女士”由汉字女（女性）、士组合；现代词义是：(noun) lady, Ms.。"
     },
     {
       "hanzi": "朋友",
       "pinyin": "péngyou",
-      "meaning": "(noun) friend"
+      "meaning": "(noun) friend",
+      "sentence": "我今天学到一个词：“朋友”（péngyou），意思是(noun) friend。 = Today I learned “朋友” (péngyou), meaning (noun) friend.",
+      "etymology": "词“朋友”由汉字朋（朋友）、友（友好）组合；现代词义是：(noun) friend。"
     },
     {
       "hanzi": "便宜",
       "pinyin": "piányi",
-      "meaning": "(adjective) cheap"
+      "meaning": "(adjective) cheap",
+      "sentence": "我觉得这个例子很“便宜”。 = I find this example very “便宜” (piányi).",
+      "etymology": "词“便宜”由汉字便、宜组合；现代词义是：(adjective) cheap。"
     },
     {
       "hanzi": "漂亮",
       "pinyin": "piàoliang",
-      "meaning": "(adjective) beautiful"
+      "meaning": "(adjective) beautiful",
+      "sentence": "我觉得这个例子很“漂亮”。 = I find this example very “漂亮” (piàoliang).",
+      "etymology": "词“漂亮”由汉字漂、亮组合；现代词义是：(adjective) beautiful。"
     },
     {
       "hanzi": "苹果",
       "pinyin": "píngguǒ",
-      "meaning": "(noun) apple"
+      "meaning": "(noun) apple",
+      "sentence": "我今天学到一个词：“苹果”（píngguǒ），意思是(noun) apple。 = Today I learned “苹果” (píngguǒ), meaning (noun) apple.",
+      "etymology": "词“苹果”由汉字苹、果（结果）组合；现代词义是：(noun) apple。"
     },
     {
       "hanzi": "七",
@@ -805,7 +1079,9 @@
     {
       "hanzi": "起床",
       "pinyin": "qǐchuáng",
-      "meaning": "(verb) to get up"
+      "meaning": "(verb) to get up",
+      "sentence": "我正在练习“起床”（qǐchuáng）。 = I am practicing how to use “起床” (qǐchuáng).",
+      "etymology": "词“起床”由汉字起（开始）、床（床）组合；现代词义是：(verb) to get up。"
     },
     {
       "hanzi": "千",
@@ -815,37 +1091,51 @@
     {
       "hanzi": "前",
       "pinyin": "qián",
-      "meaning": "(noun) front, before"
+      "meaning": "(noun) front, before",
+      "sentence": "我今天学到一个词：“前”（qián），意思是(noun) front, before。 = Today I learned “前” (qián), meaning (noun) front, before.",
+      "etymology": "汉字“前”的字形联想可理解为“前方”；在现代汉语中，常用义是：(noun) front, before。"
     },
     {
       "hanzi": "钱",
       "pinyin": "qián",
-      "meaning": "(noun) money"
+      "meaning": "(noun) money",
+      "sentence": "我今天学到一个词：“钱”（qián），意思是(noun) money。 = Today I learned “钱” (qián), meaning (noun) money.",
+      "etymology": "汉字“钱”的字形联想可理解为“钱财”；在现代汉语中，常用义是：(noun) money。"
     },
     {
       "hanzi": "请",
       "pinyin": "qǐng",
-      "meaning": "(verb) please"
+      "meaning": "(verb) please",
+      "sentence": "我正在练习“请”（qǐng）。 = I am practicing how to use “请” (qǐng).",
+      "etymology": "汉字“请”的字形演变和本义宜查阅权威字源资料；在本词中的现代意义是：(verb) please。"
     },
     {
       "hanzi": "请问",
       "pinyin": "qǐngwèn",
-      "meaning": "(verb) may I ask"
+      "meaning": "(verb) may I ask",
+      "sentence": "我正在练习“请问”（qǐngwèn）。 = I am practicing how to use “请问” (qǐngwèn).",
+      "etymology": "词“请问”由汉字请、问（询问）组合；现代词义是：(verb) may I ask。"
     },
     {
       "hanzi": "去",
       "pinyin": "qù",
-      "meaning": "(verb) to go"
+      "meaning": "(verb) to go",
+      "sentence": "我正在练习“去”（qù）。 = I am practicing how to use “去” (qù).",
+      "etymology": "汉字“去”的字形联想可理解为“离开”；在现代汉语中，常用义是：(verb) to go。"
     },
     {
       "hanzi": "去年",
       "pinyin": "qùnián",
-      "meaning": "(noun) last year"
+      "meaning": "(noun) last year",
+      "sentence": "我今天学到一个词：“去年”（qùnián），意思是(noun) last year。 = Today I learned “去年” (qùnián), meaning (noun) last year.",
+      "etymology": "词“去年”由汉字去（离开）、年（年份）组合；现代词义是：(noun) last year。"
     },
     {
       "hanzi": "热",
       "pinyin": "rè",
-      "meaning": "(adjective) hot"
+      "meaning": "(adjective) hot",
+      "sentence": "我觉得这个例子很“热”。 = I find this example very “热” (rè).",
+      "etymology": "汉字“热”的字形联想可理解为“炎热”；在现代汉语中，常用义是：(adjective) hot。"
     },
     {
       "hanzi": "人",
@@ -855,12 +1145,16 @@
     {
       "hanzi": "认识",
       "pinyin": "rènshi",
-      "meaning": "(verb) to know, to recognize"
+      "meaning": "(verb) to know, to recognize",
+      "sentence": "我正在练习“认识”（rènshi）。 = I am practicing how to use “认识” (rènshi).",
+      "etymology": "词“认识”由汉字认、识（知识）组合；现代词义是：(verb) to know, to recognize。"
     },
     {
       "hanzi": "日",
       "pinyin": "rì",
-      "meaning": "(classifier/noun) measure word for days; (sun)"
+      "meaning": "(classifier/noun) measure word for days; (sun)",
+      "sentence": "我今天学到一个词：“日”（rì），意思是(classifier/noun) measure word for days; (sun)。 = Today I learned “日” (rì), meaning (classifier/noun) measure word for days; (sun).",
+      "etymology": "汉字“日”的字形联想可理解为“太阳、日子”；在现代汉语中，常用义是：(classifier/noun) measure word for days; (sun)。"
     },
     {
       "hanzi": "三",
@@ -870,52 +1164,72 @@
     {
       "hanzi": "商店",
       "pinyin": "shāngdiàn",
-      "meaning": "(noun) store, shop"
+      "meaning": "(noun) store, shop",
+      "sentence": "我今天学到一个词：“商店”（shāngdiàn），意思是(noun) store, shop。 = Today I learned “商店” (shāngdiàn), meaning (noun) store, shop.",
+      "etymology": "词“商店”由汉字商、店（商店）组合；现代词义是：(noun) store, shop。"
     },
     {
       "hanzi": "上",
       "pinyin": "shàng",
-      "meaning": "(noun/verb) up, above; to go up"
+      "meaning": "(noun/verb) up, above; to go up",
+      "sentence": "我正在练习“上”（shàng）。 = I am practicing how to use “上” (shàng).",
+      "etymology": "汉字“上”的字形联想可理解为“上方”；在现代汉语中，常用义是：(noun/verb) up, above; to go up。"
     },
     {
       "hanzi": "上班",
       "pinyin": "shàngbān",
-      "meaning": "(verb) to go to work"
+      "meaning": "(verb) to go to work",
+      "sentence": "我正在练习“上班”（shàngbān）。 = I am practicing how to use “上班” (shàngbān).",
+      "etymology": "词“上班”由汉字上（上方）、班组合；现代词义是：(verb) to go to work。"
     },
     {
       "hanzi": "上课",
       "pinyin": "shàngkè",
-      "meaning": "(verb) to attend class"
+      "meaning": "(verb) to attend class",
+      "sentence": "我正在练习“上课”（shàngkè）。 = I am practicing how to use “上课” (shàngkè).",
+      "etymology": "词“上课”由汉字上（上方）、课（课程）组合；现代词义是：(verb) to attend class。"
     },
     {
       "hanzi": "上午",
       "pinyin": "shàngwǔ",
-      "meaning": "(noun) morning"
+      "meaning": "(noun) morning",
+      "sentence": "我今天学到一个词：“上午”（shàngwǔ），意思是(noun) morning。 = Today I learned “上午” (shàngwǔ), meaning (noun) morning.",
+      "etymology": "词“上午”由汉字上（上方）、午组合；现代词义是：(noun) morning。"
     },
     {
       "hanzi": "上学",
       "pinyin": "shàngxué",
-      "meaning": "(verb) to go to school"
+      "meaning": "(verb) to go to school",
+      "sentence": "我正在练习“上学”（shàngxué）。 = I am practicing how to use “上学” (shàngxué).",
+      "etymology": "词“上学”由汉字上（上方）、学（学习）组合；现代词义是：(verb) to go to school。"
     },
     {
       "hanzi": "少",
       "pinyin": "shǎo",
-      "meaning": "(adjective/verb) few, little; to lack"
+      "meaning": "(adjective/verb) few, little; to lack",
+      "sentence": "我觉得这个例子很“少”。 = I find this example very “少” (shǎo).",
+      "etymology": "汉字“少”的字形联想可理解为“数量少”；在现代汉语中，常用义是：(adjective/verb) few, little; to lack。"
     },
     {
       "hanzi": "谁",
       "pinyin": "shéi",
-      "meaning": "(pronoun) who"
+      "meaning": "(pronoun) who",
+      "sentence": "我今天学到一个词：“谁”（shéi），意思是(pronoun) who。 = Today I learned “谁” (shéi), meaning (pronoun) who.",
+      "etymology": "汉字“谁”的字形联想可理解为“谁”；在现代汉语中，常用义是：(pronoun) who。"
     },
     {
       "hanzi": "什么",
       "pinyin": "shénme",
-      "meaning": "(pronoun) what"
+      "meaning": "(pronoun) what",
+      "sentence": "我今天学到一个词：“什么”（shénme），意思是(pronoun) what。 = Today I learned “什么” (shénme), meaning (pronoun) what.",
+      "etymology": "词“什么”由汉字什、么组合；现代词义是：(pronoun) what。"
     },
     {
       "hanzi": "生病",
       "pinyin": "shēngbìng",
-      "meaning": "(verb) to get sick"
+      "meaning": "(verb) to get sick",
+      "sentence": "我正在练习“生病”（shēngbìng）。 = I am practicing how to use “生病” (shēngbìng).",
+      "etymology": "词“生病”由汉字生（生命）、病（疾病）组合；现代词义是：(verb) to get sick。"
     },
     {
       "hanzi": "十",
@@ -930,62 +1244,86 @@
     {
       "hanzi": "时间",
       "pinyin": "shíjiān",
-      "meaning": "(noun) time"
+      "meaning": "(noun) time",
+      "sentence": "我今天学到一个词：“时间”（shíjiān），意思是(noun) time。 = Today I learned “时间” (shíjiān), meaning (noun) time.",
+      "etymology": "词“时间”由汉字时（时间）、间（房间）组合；现代词义是：(noun) time。"
     },
     {
       "hanzi": "事",
       "pinyin": "shì",
-      "meaning": "(noun) matter, thing"
+      "meaning": "(noun) matter, thing",
+      "sentence": "我今天学到一个词：“事”（shì），意思是(noun) matter, thing。 = Today I learned “事” (shì), meaning (noun) matter, thing.",
+      "etymology": "汉字“事”的字形演变和本义宜查阅权威字源资料；在本词中的现代意义是：(noun) matter, thing。"
     },
     {
       "hanzi": "是",
       "pinyin": "shì",
-      "meaning": "(verb) to be"
+      "meaning": "(verb) to be",
+      "sentence": "我正在练习“是”（shì）。 = I am practicing how to use “是” (shì).",
+      "etymology": "汉字“是”的字形联想可理解为“判断”；在现代汉语中，常用义是：(verb) to be。"
     },
     {
       "hanzi": "手机",
       "pinyin": "shǒujī",
-      "meaning": "(noun) cell phone"
+      "meaning": "(noun) cell phone",
+      "sentence": "我今天学到一个词：“手机”（shǒujī），意思是(noun) cell phone。 = Today I learned “手机” (shǒujī), meaning (noun) cell phone.",
+      "etymology": "词“手机”由汉字手（手）、机（机械）组合；现代词义是：(noun) cell phone。"
     },
     {
       "hanzi": "书",
       "pinyin": "shū",
-      "meaning": "(noun) book"
+      "meaning": "(noun) book",
+      "sentence": "我今天学到一个词：“书”（shū），意思是(noun) book。 = Today I learned “书” (shū), meaning (noun) book.",
+      "etymology": "汉字“书”的字形演变和本义宜查阅权威字源资料；在本词中的现代意义是：(noun) book。"
     },
     {
       "hanzi": "书店",
       "pinyin": "shūdiàn",
-      "meaning": "(noun) bookstore"
+      "meaning": "(noun) bookstore",
+      "sentence": "我今天学到一个词：“书店”（shūdiàn），意思是(noun) bookstore。 = Today I learned “书店” (shūdiàn), meaning (noun) bookstore.",
+      "etymology": "词“书店”由汉字书、店（商店）组合；现代词义是：(noun) bookstore。"
     },
     {
       "hanzi": "水",
       "pinyin": "shuǐ",
-      "meaning": "(noun) water"
+      "meaning": "(noun) water",
+      "sentence": "我今天学到一个词：“水”（shuǐ），意思是(noun) water。 = Today I learned “水” (shuǐ), meaning (noun) water.",
+      "etymology": "汉字“水”的字形联想可理解为“水”；在现代汉语中，常用义是：(noun) water。"
     },
     {
       "hanzi": "水果",
       "pinyin": "shuǐguǒ",
-      "meaning": "(noun) fruit"
+      "meaning": "(noun) fruit",
+      "sentence": "我今天学到一个词：“水果”（shuǐguǒ），意思是(noun) fruit。 = Today I learned “水果” (shuǐguǒ), meaning (noun) fruit.",
+      "etymology": "词“水果”由汉字水（水）、果（结果）组合；现代词义是：(noun) fruit。"
     },
     {
       "hanzi": "睡",
       "pinyin": "shuì",
-      "meaning": "(verb) to sleep"
+      "meaning": "(verb) to sleep",
+      "sentence": "我正在练习“睡”（shuì）。 = I am practicing how to use “睡” (shuì).",
+      "etymology": "汉字“睡”的字形联想可理解为“睡眠”；在现代汉语中，常用义是：(verb) to sleep。"
     },
     {
       "hanzi": "睡觉",
       "pinyin": "shuìjiào",
-      "meaning": "(verb) to sleep"
+      "meaning": "(verb) to sleep",
+      "sentence": "我正在练习“睡觉”（shuìjiào）。 = I am practicing how to use “睡觉” (shuìjiào).",
+      "etymology": "词“睡觉”由汉字睡（睡眠）、觉组合；现代词义是：(verb) to sleep。"
     },
     {
       "hanzi": "说",
       "pinyin": "shuō",
-      "meaning": "(verb) to speak, to say"
+      "meaning": "(verb) to speak, to say",
+      "sentence": "我正在练习“说”（shuō）。 = I am practicing how to use “说” (shuō).",
+      "etymology": "汉字“说”的字形联想可理解为“说话”；在现代汉语中，常用义是：(verb) to speak, to say。"
     },
     {
       "hanzi": "说话",
       "pinyin": "shuōhuà",
-      "meaning": "(verb) to talk"
+      "meaning": "(verb) to talk",
+      "sentence": "我正在练习“说话”（shuōhuà）。 = I am practicing how to use “说话” (shuōhuà).",
+      "etymology": "词“说话”由汉字说（说话）、话（言语）组合；现代词义是：(verb) to talk。"
     },
     {
       "hanzi": "四",
@@ -995,122 +1333,170 @@
     {
       "hanzi": "岁",
       "pinyin": "suì",
-      "meaning": "(classifier) measure word for age"
+      "meaning": "(classifier) measure word for age",
+      "sentence": "我今天学到一个词：“岁”（suì），意思是(classifier) measure word for age。 = Today I learned “岁” (suì), meaning (classifier) measure word for age.",
+      "etymology": "汉字“岁”的字形演变和本义宜查阅权威字源资料；在本词中的现代意义是：(classifier) measure word for age。"
     },
     {
       "hanzi": "他",
       "pinyin": "tā",
-      "meaning": "(pronoun) he, him"
+      "meaning": "(pronoun) he, him",
+      "sentence": "我今天学到一个词：“他”（tā），意思是(pronoun) he, him。 = Today I learned “他” (tā), meaning (pronoun) he, him.",
+      "etymology": "汉字“他”的字形演变和本义宜查阅权威字源资料；在本词中的现代意义是：(pronoun) he, him。"
     },
     {
       "hanzi": "他们",
       "pinyin": "tāmen",
-      "meaning": "(pronoun) they"
+      "meaning": "(pronoun) they",
+      "sentence": "我今天学到一个词：“他们”（tāmen），意思是(pronoun) they。 = Today I learned “他们” (tāmen), meaning (pronoun) they.",
+      "etymology": "词“他们”由汉字他、们组合；现代词义是：(pronoun) they。"
     },
     {
       "hanzi": "它",
       "pinyin": "tā",
-      "meaning": "(pronoun) it"
+      "meaning": "(pronoun) it",
+      "sentence": "我今天学到一个词：“它”（tā），意思是(pronoun) it。 = Today I learned “它” (tā), meaning (pronoun) it.",
+      "etymology": "汉字“它”的字形演变和本义宜查阅权威字源资料；在本词中的现代意义是：(pronoun) it。"
     },
     {
       "hanzi": "它们",
       "pinyin": "tāmen",
-      "meaning": "(pronoun) they"
+      "meaning": "(pronoun) they",
+      "sentence": "我今天学到一个词：“它们”（tāmen），意思是(pronoun) they。 = Today I learned “它们” (tāmen), meaning (pronoun) they.",
+      "etymology": "词“它们”由汉字它、们组合；现代词义是：(pronoun) they。"
     },
     {
       "hanzi": "她",
       "pinyin": "tā",
-      "meaning": "(pronoun) she"
+      "meaning": "(pronoun) she",
+      "sentence": "我今天学到一个词：“她”（tā），意思是(pronoun) she。 = Today I learned “她” (tā), meaning (pronoun) she.",
+      "etymology": "汉字“她”的字形演变和本义宜查阅权威字源资料；在本词中的现代意义是：(pronoun) she。"
     },
     {
       "hanzi": "她们",
       "pinyin": "tāmen",
-      "meaning": "(pronoun) they"
+      "meaning": "(pronoun) they",
+      "sentence": "我今天学到一个词：“她们”（tāmen），意思是(pronoun) they。 = Today I learned “她们” (tāmen), meaning (pronoun) they.",
+      "etymology": "词“她们”由汉字她、们组合；现代词义是：(pronoun) they。"
     },
     {
       "hanzi": "太",
       "pinyin": "tài",
-      "meaning": "(adverb) too, extremely"
+      "meaning": "(adverb) too, extremely",
+      "sentence": "我正在练习“太”（tài）。 = I am practicing how to use “太” (tài).",
+      "etymology": "汉字“太”的字形联想可理解为“太、过分”；在现代汉语中，常用义是：(adverb) too, extremely。"
     },
     {
       "hanzi": "天",
       "pinyin": "tiān",
-      "meaning": "(noun/classifier) day; measure word for days"
+      "meaning": "(noun/classifier) day; measure word for days",
+      "sentence": "我今天学到一个词：“天”（tiān），意思是(noun/classifier) day; measure word for days。 = Today I learned “天” (tiān), meaning (noun/classifier) day; measure word for days.",
+      "etymology": "汉字“天”的字形联想可理解为“天空、日子”；在现代汉语中，常用义是：(noun/classifier) day; measure word for days。"
     },
     {
       "hanzi": "天气",
       "pinyin": "tiānqì",
-      "meaning": "(noun) weather"
+      "meaning": "(noun) weather",
+      "sentence": "我今天学到一个词：“天气”（tiānqì），意思是(noun) weather。 = Today I learned “天气” (tiānqì), meaning (noun) weather.",
+      "etymology": "词“天气”由汉字天（天空、日子）、气组合；现代词义是：(noun) weather。"
     },
     {
       "hanzi": "听",
       "pinyin": "tīng",
-      "meaning": "(verb) to listen"
+      "meaning": "(verb) to listen",
+      "sentence": "我正在练习“听”（tīng）。 = I am practicing how to use “听” (tīng).",
+      "etymology": "汉字“听”的字形联想可理解为“听”；在现代汉语中，常用义是：(verb) to listen。"
     },
     {
       "hanzi": "听见",
       "pinyin": "tīngjiàn",
-      "meaning": "(verb) to hear"
+      "meaning": "(verb) to hear",
+      "sentence": "我正在练习“听见”（tīngjiàn）。 = I am practicing how to use “听见” (tīngjiàn).",
+      "etymology": "词“听见”由汉字听（听）、见（看见）组合；现代词义是：(verb) to hear。"
     },
     {
       "hanzi": "同学",
       "pinyin": "tóngxué",
-      "meaning": "(noun) classmate"
+      "meaning": "(noun) classmate",
+      "sentence": "我今天学到一个词：“同学”（tóngxué），意思是(noun) classmate。 = Today I learned “同学” (tóngxué), meaning (noun) classmate.",
+      "etymology": "词“同学”由汉字同（相同）、学（学习）组合；现代词义是：(noun) classmate。"
     },
     {
       "hanzi": "外",
       "pinyin": "wài",
-      "meaning": "(noun) outside, exterior"
+      "meaning": "(noun) outside, exterior",
+      "sentence": "我今天学到一个词：“外”（wài），意思是(noun) outside, exterior。 = Today I learned “外” (wài), meaning (noun) outside, exterior.",
+      "etymology": "汉字“外”的字形联想可理解为“外面”；在现代汉语中，常用义是：(noun) outside, exterior。"
     },
     {
       "hanzi": "外边",
       "pinyin": "wàibian",
-      "meaning": "(noun) outside"
+      "meaning": "(noun) outside",
+      "sentence": "我今天学到一个词：“外边”（wàibian），意思是(noun) outside。 = Today I learned “外边” (wàibian), meaning (noun) outside.",
+      "etymology": "词“外边”由汉字外（外面）、边（旁边）组合；现代词义是：(noun) outside。"
     },
     {
       "hanzi": "玩",
       "pinyin": "wán",
-      "meaning": "(verb) to play"
+      "meaning": "(verb) to play",
+      "sentence": "我正在练习“玩”（wán）。 = I am practicing how to use “玩” (wán).",
+      "etymology": "汉字“玩”的字形联想可理解为“玩”；在现代汉语中，常用义是：(verb) to play。"
     },
     {
       "hanzi": "晚",
       "pinyin": "wǎn",
-      "meaning": "(adjective) late"
+      "meaning": "(adjective) late",
+      "sentence": "我觉得这个例子很“晚”。 = I find this example very “晚” (wǎn).",
+      "etymology": "汉字“晚”的字形联想可理解为“晚上”；在现代汉语中，常用义是：(adjective) late。"
     },
     {
       "hanzi": "晚饭",
       "pinyin": "wǎnfàn",
-      "meaning": "(noun) dinner"
+      "meaning": "(noun) dinner",
+      "sentence": "我今天学到一个词：“晚饭”（wǎnfàn），意思是(noun) dinner。 = Today I learned “晚饭” (wǎnfàn), meaning (noun) dinner.",
+      "etymology": "词“晚饭”由汉字晚（晚上）、饭（饭食）组合；现代词义是：(noun) dinner。"
     },
     {
       "hanzi": "晚上",
       "pinyin": "wǎnshang",
-      "meaning": "(noun) evening"
+      "meaning": "(noun) evening",
+      "sentence": "我今天学到一个词：“晚上”（wǎnshang），意思是(noun) evening。 = Today I learned “晚上” (wǎnshang), meaning (noun) evening.",
+      "etymology": "词“晚上”由汉字晚（晚上）、上（上方）组合；现代词义是：(noun) evening。"
     },
     {
       "hanzi": "喂",
       "pinyin": "wèi",
-      "meaning": "(interjection) hello used when answering the phone)"
+      "meaning": "(interjection) hello used when answering the phone)",
+      "sentence": "我今天学习了“喂”（wèi），意思是(interjection) hello used when answering the phone)。 = Today I studied “喂” (wèi), meaning (interjection) hello used when answering the phone).",
+      "etymology": "汉字“喂”的字形演变和本义宜查阅权威字源资料；在本词中的现代意义是：(interjection) hello used when answering the phone)。"
     },
     {
       "hanzi": "问",
       "pinyin": "wèn",
-      "meaning": "(verb) to ask"
+      "meaning": "(verb) to ask",
+      "sentence": "我正在练习“问”（wèn）。 = I am practicing how to use “问” (wèn).",
+      "etymology": "汉字“问”的字形联想可理解为“询问”；在现代汉语中，常用义是：(verb) to ask。"
     },
     {
       "hanzi": "问题",
       "pinyin": "wèntí",
-      "meaning": "(noun) question"
+      "meaning": "(noun) question",
+      "sentence": "我今天学到一个词：“问题”（wèntí），意思是(noun) question。 = Today I learned “问题” (wèntí), meaning (noun) question.",
+      "etymology": "词“问题”由汉字问（询问）、题（题目）组合；现代词义是：(noun) question。"
     },
     {
       "hanzi": "我",
       "pinyin": "wǒ",
-      "meaning": "(pronoun) I"
+      "meaning": "(pronoun) I",
+      "sentence": "我今天学到一个词：“我”（wǒ），意思是(pronoun) I。 = Today I learned “我” (wǒ), meaning (pronoun) I.",
+      "etymology": "汉字“我”的字形演变和本义宜查阅权威字源资料；在本词中的现代意义是：(pronoun) I。"
     },
     {
       "hanzi": "我们",
       "pinyin": "wǒmen",
-      "meaning": "(pronoun) we"
+      "meaning": "(pronoun) we",
+      "sentence": "我今天学到一个词：“我们”（wǒmen），意思是(pronoun) we。 = Today I learned “我们” (wǒmen), meaning (pronoun) we.",
+      "etymology": "词“我们”由汉字我、们组合；现代词义是：(pronoun) we。"
     },
     {
       "hanzi": "五",
@@ -1120,37 +1506,51 @@
     {
       "hanzi": "午饭",
       "pinyin": "wǔfàn",
-      "meaning": "(noun) lunch"
+      "meaning": "(noun) lunch",
+      "sentence": "我今天学到一个词：“午饭”（wǔfàn），意思是(noun) lunch。 = Today I learned “午饭” (wǔfàn), meaning (noun) lunch.",
+      "etymology": "词“午饭”由汉字午、饭（饭食）组合；现代词义是：(noun) lunch。"
     },
     {
       "hanzi": "喜欢",
       "pinyin": "xǐhuan",
-      "meaning": "(verb) to like"
+      "meaning": "(verb) to like",
+      "sentence": "我正在练习“喜欢”（xǐhuan）。 = I am practicing how to use “喜欢” (xǐhuan).",
+      "etymology": "词“喜欢”由汉字喜、欢组合；现代词义是：(verb) to like。"
     },
     {
       "hanzi": "下",
       "pinyin": "xià",
-      "meaning": "(noun/verb/classifier) down, below; to go down; measure word for times"
+      "meaning": "(noun/verb/classifier) down, below; to go down; measure word for times",
+      "sentence": "我正在练习“下”（xià）。 = I am practicing how to use “下” (xià).",
+      "etymology": "汉字“下”的字形联想可理解为“下方”；在现代汉语中，常用义是：(noun/verb/classifier) down, below; to go down; measure word for times。"
     },
     {
       "hanzi": "下班",
       "pinyin": "xiàbān",
-      "meaning": "(verb) to get off work"
+      "meaning": "(verb) to get off work",
+      "sentence": "我正在练习“下班”（xiàbān）。 = I am practicing how to use “下班” (xiàbān).",
+      "etymology": "词“下班”由汉字下（下方）、班组合；现代词义是：(verb) to get off work。"
     },
     {
       "hanzi": "下课",
       "pinyin": "xiàkè",
-      "meaning": "(verb) to finish class"
+      "meaning": "(verb) to finish class",
+      "sentence": "我正在练习“下课”（xiàkè）。 = I am practicing how to use “下课” (xiàkè).",
+      "etymology": "词“下课”由汉字下（下方）、课（课程）组合；现代词义是：(verb) to finish class。"
     },
     {
       "hanzi": "下午",
       "pinyin": "xiàwǔ",
-      "meaning": "(noun) afternoon"
+      "meaning": "(noun) afternoon",
+      "sentence": "我今天学到一个词：“下午”（xiàwǔ），意思是(noun) afternoon。 = Today I learned “下午” (xiàwǔ), meaning (noun) afternoon.",
+      "etymology": "词“下午”由汉字下（下方）、午组合；现代词义是：(noun) afternoon。"
     },
     {
       "hanzi": "下雨",
       "pinyin": "xiàyǔ",
-      "meaning": "(verb) to rain"
+      "meaning": "(verb) to rain",
+      "sentence": "我正在练习“下雨”（xiàyǔ）。 = I am practicing how to use “下雨” (xiàyǔ).",
+      "etymology": "词“下雨”由汉字下（下方）、雨（雨）组合；现代词义是：(verb) to rain。"
     },
     {
       "hanzi": "先生",
@@ -1160,17 +1560,23 @@
     {
       "hanzi": "现在",
       "pinyin": "xiànzài",
-      "meaning": "(noun) now"
+      "meaning": "(noun) now",
+      "sentence": "我今天学到一个词：“现在”（xiànzài），意思是(noun) now。 = Today I learned “现在” (xiànzài), meaning (noun) now.",
+      "etymology": "词“现在”由汉字现、在组合；现代词义是：(noun) now。"
     },
     {
       "hanzi": "想",
       "pinyin": "xiǎng",
-      "meaning": "(verb) to think; to want"
+      "meaning": "(verb) to think; to want",
+      "sentence": "我正在练习“想”（xiǎng）。 = I am practicing how to use “想” (xiǎng).",
+      "etymology": "汉字“想”的字形联想可理解为“思考”；在现代汉语中，常用义是：(verb) to think; to want。"
     },
     {
       "hanzi": "小",
       "pinyin": "xiǎo",
-      "meaning": "(adjective/prefix) small; prefix indicating small size or endearment"
+      "meaning": "(adjective/prefix) small; prefix indicating small size or endearment",
+      "sentence": "我觉得这个例子很“小”。 = I find this example very “小” (xiǎo).",
+      "etymology": "汉字“小”的字形联想可理解为“小”；在现代汉语中，常用义是：(adjective/prefix) small; prefix indicating small size or endearment。"
     },
     {
       "hanzi": "小朋友",
@@ -1180,92 +1586,128 @@
     {
       "hanzi": "小时",
       "pinyin": "xiǎoshí",
-      "meaning": "(noun) hour"
+      "meaning": "(noun) hour",
+      "sentence": "我今天学到一个词：“小时”（xiǎoshí），意思是(noun) hour。 = Today I learned “小时” (xiǎoshí), meaning (noun) hour.",
+      "etymology": "词“小时”由汉字小（小）、时（时间）组合；现代词义是：(noun) hour。"
     },
     {
       "hanzi": "小学",
       "pinyin": "xiǎoxué",
-      "meaning": "(noun) primary school"
+      "meaning": "(noun) primary school",
+      "sentence": "我今天学到一个词：“小学”（xiǎoxué），意思是(noun) primary school。 = Today I learned “小学” (xiǎoxué), meaning (noun) primary school.",
+      "etymology": "词“小学”由汉字小（小）、学（学习）组合；现代词义是：(noun) primary school。"
     },
     {
       "hanzi": "小学生",
       "pinyin": "xiǎoxuéshēng",
-      "meaning": "(noun) primary school student"
+      "meaning": "(noun) primary school student",
+      "sentence": "我今天学到一个词：“小学生”（xiǎoxuéshēng），意思是(noun) primary school student。 = Today I learned “小学生” (xiǎoxuéshēng), meaning (noun) primary school student.",
+      "etymology": "词“小学生”由汉字小（小）、学（学习）、生（生命）组合；现代词义是：(noun) primary school student。"
     },
     {
       "hanzi": "些",
       "pinyin": "xiē",
-      "meaning": "(classifier) measure word for an indefinite amount"
+      "meaning": "(classifier) measure word for an indefinite amount",
+      "sentence": "我今天学到一个词：“些”（xiē），意思是(classifier) measure word for an indefinite amount。 = Today I learned “些” (xiē), meaning (classifier) measure word for an indefinite amount.",
+      "etymology": "汉字“些”的字形演变和本义宜查阅权威字源资料；在本词中的现代意义是：(classifier) measure word for an indefinite amount。"
     },
     {
       "hanzi": "写",
       "pinyin": "xiě",
-      "meaning": "(verb) to write"
+      "meaning": "(verb) to write",
+      "sentence": "我正在练习“写”（xiě）。 = I am practicing how to use “写” (xiě).",
+      "etymology": "汉字“写”的字形联想可理解为“书写”；在现代汉语中，常用义是：(verb) to write。"
     },
     {
       "hanzi": "谢谢",
       "pinyin": "xièxie",
-      "meaning": "(verb) to thank"
+      "meaning": "(verb) to thank",
+      "sentence": "我正在练习“谢谢”（xièxie）。 = I am practicing how to use “谢谢” (xièxie).",
+      "etymology": "词“谢谢”由汉字谢（道谢）、谢（道谢）组合；现代词义是：(verb) to thank。"
     },
     {
       "hanzi": "新",
       "pinyin": "xīn",
-      "meaning": "(adjective) new"
+      "meaning": "(adjective) new",
+      "sentence": "我觉得这个例子很“新”。 = I find this example very “新” (xīn).",
+      "etymology": "汉字“新”的字形联想可理解为“新的”；在现代汉语中，常用义是：(adjective) new。"
     },
     {
       "hanzi": "星期",
       "pinyin": "xīngqī",
-      "meaning": "(noun) week"
+      "meaning": "(noun) week",
+      "sentence": "我今天学到一个词：“星期”（xīngqī），意思是(noun) week。 = Today I learned “星期” (xīngqī), meaning (noun) week.",
+      "etymology": "词“星期”由汉字星、期组合；现代词义是：(noun) week。"
     },
     {
       "hanzi": "星期日",
       "pinyin": "xīngqīrì",
-      "meaning": "(noun) Sunday"
+      "meaning": "(noun) Sunday",
+      "sentence": "我今天学到一个词：“星期日”（xīngqīrì），意思是(noun) Sunday。 = Today I learned “星期日” (xīngqīrì), meaning (noun) Sunday.",
+      "etymology": "词“星期日”由汉字星、期、日（太阳、日子）组合；现代词义是：(noun) Sunday。"
     },
     {
       "hanzi": "星期天",
       "pinyin": "xīngqītiān",
-      "meaning": "(noun) Sunday"
+      "meaning": "(noun) Sunday",
+      "sentence": "我今天学到一个词：“星期天”（xīngqītiān），意思是(noun) Sunday。 = Today I learned “星期天” (xīngqītiān), meaning (noun) Sunday.",
+      "etymology": "词“星期天”由汉字星、期、天（天空、日子）组合；现代词义是：(noun) Sunday。"
     },
     {
       "hanzi": "休息",
       "pinyin": "xiūxi",
-      "meaning": "(verb) to rest"
+      "meaning": "(verb) to rest",
+      "sentence": "我正在练习“休息”（xiūxi）。 = I am practicing how to use “休息” (xiūxi).",
+      "etymology": "词“休息”由汉字休（休息）、息组合；现代词义是：(verb) to rest。"
     },
     {
       "hanzi": "学",
       "pinyin": "xué",
-      "meaning": "(verb) to learn, to study"
+      "meaning": "(verb) to learn, to study",
+      "sentence": "我正在练习“学”（xué）。 = I am practicing how to use “学” (xué).",
+      "etymology": "汉字“学”的字形联想可理解为“学习”；在现代汉语中，常用义是：(verb) to learn, to study。"
     },
     {
       "hanzi": "学生",
       "pinyin": "xuéshēng",
-      "meaning": "(noun) student"
+      "meaning": "(noun) student",
+      "sentence": "我今天学到一个词：“学生”（xuéshēng），意思是(noun) student。 = Today I learned “学生” (xuéshēng), meaning (noun) student.",
+      "etymology": "词“学生”由汉字学（学习）、生（生命）组合；现代词义是：(noun) student。"
     },
     {
       "hanzi": "学习",
       "pinyin": "xuéxí",
-      "meaning": "(verb) to study"
+      "meaning": "(verb) to study",
+      "sentence": "我正在练习“学习”（xuéxí）。 = I am practicing how to use “学习” (xuéxí).",
+      "etymology": "词“学习”由汉字学（学习）、习（学习）组合；现代词义是：(verb) to study。"
     },
     {
       "hanzi": "学校",
       "pinyin": "xuéxiào",
-      "meaning": "(noun) school"
+      "meaning": "(noun) school",
+      "sentence": "我今天学到一个词：“学校”（xuéxiào），意思是(noun) school。 = Today I learned “学校” (xuéxiào), meaning (noun) school.",
+      "etymology": "词“学校”由汉字学（学习）、校（学校）组合；现代词义是：(noun) school。"
     },
     {
       "hanzi": "雪",
       "pinyin": "xuě",
-      "meaning": "(noun) snow"
+      "meaning": "(noun) snow",
+      "sentence": "我今天学到一个词：“雪”（xuě），意思是(noun) snow。 = Today I learned “雪” (xuě), meaning (noun) snow.",
+      "etymology": "汉字“雪”的字形联想可理解为“雪”；在现代汉语中，常用义是：(noun) snow。"
     },
     {
       "hanzi": "要",
       "pinyin": "yào",
-      "meaning": "(verb) to want, to need"
+      "meaning": "(verb) to want, to need",
+      "sentence": "我正在练习“要”（yào）。 = I am practicing how to use “要” (yào).",
+      "etymology": "汉字“要”的字形联想可理解为“需要”；在现代汉语中，常用义是：(verb) to want, to need。"
     },
     {
       "hanzi": "也",
       "pinyin": "yě",
-      "meaning": "(adverb) also, too"
+      "meaning": "(adverb) also, too",
+      "sentence": "我正在练习“也”（yě）。 = I am practicing how to use “也” (yě).",
+      "etymology": "汉字“也”的字形联想可理解为“也”；在现代汉语中，常用义是：(adverb) also, too。"
     },
     {
       "hanzi": "一",
@@ -1295,212 +1737,296 @@
     {
       "hanzi": "衣服",
       "pinyin": "yīfu",
-      "meaning": "(noun) clothes"
+      "meaning": "(noun) clothes",
+      "sentence": "我今天学到一个词：“衣服”（yīfu），意思是(noun) clothes。 = Today I learned “衣服” (yīfu), meaning (noun) clothes.",
+      "etymology": "词“衣服”由汉字衣（衣服）、服组合；现代词义是：(noun) clothes。"
     },
     {
       "hanzi": "医生",
       "pinyin": "yīshēng",
-      "meaning": "(noun) doctor"
+      "meaning": "(noun) doctor",
+      "sentence": "我今天学到一个词：“医生”（yīshēng），意思是(noun) doctor。 = Today I learned “医生” (yīshēng), meaning (noun) doctor.",
+      "etymology": "词“医生”由汉字医（医疗）、生（生命）组合；现代词义是：(noun) doctor。"
     },
     {
       "hanzi": "医院",
       "pinyin": "yīyuàn",
-      "meaning": "(noun) hospital"
+      "meaning": "(noun) hospital",
+      "sentence": "我今天学到一个词：“医院”（yīyuàn），意思是(noun) hospital。 = Today I learned “医院” (yīyuàn), meaning (noun) hospital.",
+      "etymology": "词“医院”由汉字医（医疗）、院组合；现代词义是：(noun) hospital。"
     },
     {
       "hanzi": "椅子",
       "pinyin": "yǐzi",
-      "meaning": "(noun) chair"
+      "meaning": "(noun) chair",
+      "sentence": "我今天学到一个词：“椅子”（yǐzi），意思是(noun) chair。 = Today I learned “椅子” (yǐzi), meaning (noun) chair.",
+      "etymology": "词“椅子”由汉字椅、子（子物、小）组合；现代词义是：(noun) chair。"
     },
     {
       "hanzi": "有",
       "pinyin": "yǒu",
-      "meaning": "(verb) to have, to exist"
+      "meaning": "(verb) to have, to exist",
+      "sentence": "我正在练习“有”（yǒu）。 = I am practicing how to use “有” (yǒu).",
+      "etymology": "汉字“有”的字形联想可理解为“拥有”；在现代汉语中，常用义是：(verb) to have, to exist。"
     },
     {
       "hanzi": "有的",
       "pinyin": "yǒude",
-      "meaning": "(pronoun) some of them"
+      "meaning": "(pronoun) some of them",
+      "sentence": "我今天学到一个词：“有的”（yǒude），意思是(pronoun) some of them。 = Today I learned “有的” (yǒude), meaning (pronoun) some of them.",
+      "etymology": "词“有的”由汉字有（拥有）、的组合；现代词义是：(pronoun) some of them。"
     },
     {
       "hanzi": "有点儿",
       "pinyin": "yǒudiǎnr",
-      "meaning": "(adverb) a little, slightly"
+      "meaning": "(adverb) a little, slightly",
+      "sentence": "我正在练习“有点儿”（yǒudiǎnr）。 = I am practicing how to use “有点儿” (yǒudiǎnr).",
+      "etymology": "词“有点儿”由汉字有（拥有）、点（点）、儿（孩子）组合；现代词义是：(adverb) a little, slightly。"
     },
     {
       "hanzi": "有些",
       "pinyin": "yǒuxiē",
-      "meaning": "(pronoun/adverb) some, some of; (somewhat, rather)"
+      "meaning": "(pronoun/adverb) some, some of; (somewhat, rather)",
+      "sentence": "我正在练习“有些”（yǒuxiē）。 = I am practicing how to use “有些” (yǒuxiē).",
+      "etymology": "词“有些”由汉字有（拥有）、些组合；现代词义是：(pronoun/adverb) some, some of; (somewhat, rather)。"
     },
     {
       "hanzi": "雨",
       "pinyin": "yǔ",
-      "meaning": "(noun) rain"
+      "meaning": "(noun) rain",
+      "sentence": "我今天学到一个词：“雨”（yǔ），意思是(noun) rain。 = Today I learned “雨” (yǔ), meaning (noun) rain.",
+      "etymology": "汉字“雨”的字形联想可理解为“雨”；在现代汉语中，常用义是：(noun) rain。"
     },
     {
       "hanzi": "元",
       "pinyin": "yuán",
-      "meaning": "(classifier) yuan"
+      "meaning": "(classifier) yuan",
+      "sentence": "我今天学到一个词：“元”（yuán），意思是(classifier) yuan。 = Today I learned “元” (yuán), meaning (classifier) yuan.",
+      "etymology": "汉字“元”的字形演变和本义宜查阅权威字源资料；在本词中的现代意义是：(classifier) yuan。"
     },
     {
       "hanzi": "月",
       "pinyin": "yuè",
-      "meaning": "(noun) month; moon"
+      "meaning": "(noun) month; moon",
+      "sentence": "我今天学到一个词：“月”（yuè），意思是(noun) month; moon。 = Today I learned “月” (yuè), meaning (noun) month; moon.",
+      "etymology": "汉字“月”的字形联想可理解为“月、月份”；在现代汉语中，常用义是：(noun) month; moon。"
     },
     {
       "hanzi": "再",
       "pinyin": "zài",
-      "meaning": "(adverb) again, then"
+      "meaning": "(adverb) again, then",
+      "sentence": "我正在练习“再”（zài）。 = I am practicing how to use “再” (zài).",
+      "etymology": "汉字“再”的字形联想可理解为“再次”；在现代汉语中，常用义是：(adverb) again, then。"
     },
     {
       "hanzi": "再见",
       "pinyin": "zàijiàn",
-      "meaning": "(verb) goodbye"
+      "meaning": "(verb) goodbye",
+      "sentence": "我正在练习“再见”（zàijiàn）。 = I am practicing how to use “再见” (zàijiàn).",
+      "etymology": "词“再见”由汉字再（再次）、见（看见）组合；现代词义是：(verb) goodbye。"
     },
     {
       "hanzi": "在",
       "pinyin": "zài",
-      "meaning": "(verb/preposition/adverb) to be at; at; in the middle of"
+      "meaning": "(verb/preposition/adverb) to be at; at; in the middle of",
+      "sentence": "我正在练习“在”（zài）。 = I am practicing how to use “在” (zài).",
+      "etymology": "汉字“在”的字形演变和本义宜查阅权威字源资料；在本词中的现代意义是：(verb/preposition/adverb) to be at; at; in the middle of。"
     },
     {
       "hanzi": "早",
       "pinyin": "zǎo",
-      "meaning": "(adjective) early"
+      "meaning": "(adjective) early",
+      "sentence": "我觉得这个例子很“早”。 = I find this example very “早” (zǎo).",
+      "etymology": "汉字“早”的字形联想可理解为“早晨”；在现代汉语中，常用义是：(adjective) early。"
     },
     {
       "hanzi": "早饭",
       "pinyin": "zǎofàn",
-      "meaning": "(noun) breakfast"
+      "meaning": "(noun) breakfast",
+      "sentence": "我今天学到一个词：“早饭”（zǎofàn），意思是(noun) breakfast。 = Today I learned “早饭” (zǎofàn), meaning (noun) breakfast.",
+      "etymology": "词“早饭”由汉字早（早晨）、饭（饭食）组合；现代词义是：(noun) breakfast。"
     },
     {
       "hanzi": "早上",
       "pinyin": "zǎoshang",
-      "meaning": "(noun) morning"
+      "meaning": "(noun) morning",
+      "sentence": "我今天学到一个词：“早上”（zǎoshang），意思是(noun) morning。 = Today I learned “早上” (zǎoshang), meaning (noun) morning.",
+      "etymology": "词“早上”由汉字早（早晨）、上（上方）组合；现代词义是：(noun) morning。"
     },
     {
       "hanzi": "怎么",
       "pinyin": "zěnme",
-      "meaning": "(pronoun) how"
+      "meaning": "(pronoun) how",
+      "sentence": "我今天学到一个词：“怎么”（zěnme），意思是(pronoun) how。 = Today I learned “怎么” (zěnme), meaning (pronoun) how.",
+      "etymology": "词“怎么”由汉字怎、么组合；现代词义是：(pronoun) how。"
     },
     {
       "hanzi": "怎么样",
       "pinyin": "zěnmeyàng",
-      "meaning": "(pronoun) how about, what do you think"
+      "meaning": "(pronoun) how about, what do you think",
+      "sentence": "我今天学到一个词：“怎么样”（zěnmeyàng），意思是(pronoun) how about, what do you think。 = Today I learned “怎么样” (zěnmeyàng), meaning (pronoun) how about, what do you think.",
+      "etymology": "词“怎么样”由汉字怎、么、样（样子）组合；现代词义是：(pronoun) how about, what do you think。"
     },
     {
       "hanzi": "找",
       "pinyin": "zhǎo",
-      "meaning": "(verb) to look for"
+      "meaning": "(verb) to look for",
+      "sentence": "我正在练习“找”（zhǎo）。 = I am practicing how to use “找” (zhǎo).",
+      "etymology": "汉字“找”的字形联想可理解为“寻找”；在现代汉语中，常用义是：(verb) to look for。"
     },
     {
       "hanzi": "这",
       "pinyin": "zhè",
-      "meaning": "(pronoun) this"
+      "meaning": "(pronoun) this",
+      "sentence": "我今天学到一个词：“这”（zhè），意思是(pronoun) this。 = Today I learned “这” (zhè), meaning (pronoun) this.",
+      "etymology": "汉字“这”的字形联想可理解为“这”；在现代汉语中，常用义是：(pronoun) this。"
     },
     {
       "hanzi": "这边",
       "pinyin": "zhèbiān",
-      "meaning": "(pronoun) here"
+      "meaning": "(pronoun) here",
+      "sentence": "我今天学到一个词：“这边”（zhèbiān），意思是(pronoun) here。 = Today I learned “这边” (zhèbiān), meaning (pronoun) here.",
+      "etymology": "词“这边”由汉字这（这）、边（旁边）组合；现代词义是：(pronoun) here。"
     },
     {
       "hanzi": "这个",
       "pinyin": "zhège",
-      "meaning": "(pronoun) this one"
+      "meaning": "(pronoun) this one",
+      "sentence": "我今天学到一个词：“这个”（zhège），意思是(pronoun) this one。 = Today I learned “这个” (zhège), meaning (pronoun) this one.",
+      "etymology": "词“这个”由汉字这（这）、个组合；现代词义是：(pronoun) this one。"
     },
     {
       "hanzi": "这里",
       "pinyin": "zhèlǐ",
-      "meaning": "(pronoun) here"
+      "meaning": "(pronoun) here",
+      "sentence": "我今天学到一个词：“这里”（zhèlǐ），意思是(pronoun) here。 = Today I learned “这里” (zhèlǐ), meaning (pronoun) here.",
+      "etymology": "词“这里”由汉字这（这）、里（里面）组合；现代词义是：(pronoun) here。"
     },
     {
       "hanzi": "这儿",
       "pinyin": "zhèr",
-      "meaning": "(pronoun) here"
+      "meaning": "(pronoun) here",
+      "sentence": "我今天学到一个词：“这儿”（zhèr），意思是(pronoun) here。 = Today I learned “这儿” (zhèr), meaning (pronoun) here.",
+      "etymology": "词“这儿”由汉字这（这）、儿（孩子）组合；现代词义是：(pronoun) here。"
     },
     {
       "hanzi": "这些",
       "pinyin": "zhèxiē",
-      "meaning": "(pronoun) these"
+      "meaning": "(pronoun) these",
+      "sentence": "我今天学到一个词：“这些”（zhèxiē），意思是(pronoun) these。 = Today I learned “这些” (zhèxiē), meaning (pronoun) these.",
+      "etymology": "词“这些”由汉字这（这）、些组合；现代词义是：(pronoun) these。"
     },
     {
       "hanzi": "真",
       "pinyin": "zhēn",
-      "meaning": "(adverb/adjective) really; (true)"
+      "meaning": "(adverb/adjective) really; (true)",
+      "sentence": "我觉得这个例子很“真”。 = I find this example very “真” (zhēn).",
+      "etymology": "汉字“真”的字形演变和本义宜查阅权威字源资料；在本词中的现代意义是：(adverb/adjective) really; (true)。"
     },
     {
       "hanzi": "正在",
       "pinyin": "zhèngzài",
-      "meaning": "(adverb) in the process of"
+      "meaning": "(adverb) in the process of",
+      "sentence": "我正在练习“正在”（zhèngzài）。 = I am practicing how to use “正在” (zhèngzài).",
+      "etymology": "词“正在”由汉字正、在组合；现代词义是：(adverb) in the process of。"
     },
     {
       "hanzi": "只",
       "pinyin": "zhī; zhǐ",
-      "meaning": "(classifier) measure word for animals, one of a pair"
+      "meaning": "(classifier) measure word for animals, one of a pair",
+      "sentence": "我今天学到一个词：“只”（zhī; zhǐ），意思是(classifier) measure word for animals, one of a pair。 = Today I learned “只” (zhī; zhǐ), meaning (classifier) measure word for animals, one of a pair.",
+      "etymology": "汉字“只”的字形联想可理解为“只”；在现代汉语中，常用义是：(classifier) measure word for animals, one of a pair。"
     },
     {
       "hanzi": "知道",
       "pinyin": "zhīdào",
-      "meaning": "(verb) to know"
+      "meaning": "(verb) to know",
+      "sentence": "我正在练习“知道”（zhīdào）。 = I am practicing how to use “知道” (zhīdào).",
+      "etymology": "词“知道”由汉字知、道（道路）组合；现代词义是：(verb) to know。"
     },
     {
       "hanzi": "中国",
       "pinyin": "Zhōngguó",
-      "meaning": "(noun) China"
+      "meaning": "(noun) China",
+      "sentence": "我今天学到一个词：“中国”（Zhōngguó），意思是(noun) China。 = Today I learned “中国” (Zhōngguó), meaning (noun) China.",
+      "etymology": "词“中国”由汉字中（中间）、国（国家）组合；现代词义是：(noun) China。"
     },
     {
       "hanzi": "中文",
       "pinyin": "Zhōngwén",
-      "meaning": "(noun) Chinese language"
+      "meaning": "(noun) Chinese language",
+      "sentence": "我今天学到一个词：“中文”（Zhōngwén），意思是(noun) Chinese language。 = Today I learned “中文” (Zhōngwén), meaning (noun) Chinese language.",
+      "etymology": "词“中文”由汉字中（中间）、文（文字、文化）组合；现代词义是：(noun) Chinese language。"
     },
     {
       "hanzi": "中午",
       "pinyin": "zhōngwǔ",
-      "meaning": "(noun) noon"
+      "meaning": "(noun) noon",
+      "sentence": "我今天学到一个词：“中午”（zhōngwǔ），意思是(noun) noon。 = Today I learned “中午” (zhōngwǔ), meaning (noun) noon.",
+      "etymology": "词“中午”由汉字中（中间）、午组合；现代词义是：(noun) noon。"
     },
     {
       "hanzi": "中学",
       "pinyin": "zhōngxué",
-      "meaning": "(noun) middle school"
+      "meaning": "(noun) middle school",
+      "sentence": "我今天学到一个词：“中学”（zhōngxué），意思是(noun) middle school。 = Today I learned “中学” (zhōngxué), meaning (noun) middle school.",
+      "etymology": "词“中学”由汉字中（中间）、学（学习）组合；现代词义是：(noun) middle school。"
     },
     {
       "hanzi": "中学生",
       "pinyin": "zhōngxuéshēng",
-      "meaning": "(noun) middle school student"
+      "meaning": "(noun) middle school student",
+      "sentence": "我今天学到一个词：“中学生”（zhōngxuéshēng），意思是(noun) middle school student。 = Today I learned “中学生” (zhōngxuéshēng), meaning (noun) middle school student.",
+      "etymology": "词“中学生”由汉字中（中间）、学（学习）、生（生命）组合；现代词义是：(noun) middle school student。"
     },
     {
       "hanzi": "住",
       "pinyin": "zhù",
-      "meaning": "(verb) to live, to reside"
+      "meaning": "(verb) to live, to reside",
+      "sentence": "我正在练习“住”（zhù）。 = I am practicing how to use “住” (zhù).",
+      "etymology": "汉字“住”的字形联想可理解为“居住”；在现代汉语中，常用义是：(verb) to live, to reside。"
     },
     {
       "hanzi": "桌子",
       "pinyin": "zhuōzi",
-      "meaning": "(noun) table, desk"
+      "meaning": "(noun) table, desk",
+      "sentence": "我今天学到一个词：“桌子”（zhuōzi），意思是(noun) table, desk。 = Today I learned “桌子” (zhuōzi), meaning (noun) table, desk.",
+      "etymology": "词“桌子”由汉字桌（桌子）、子（子物、小）组合；现代词义是：(noun) table, desk。"
     },
     {
       "hanzi": "字",
       "pinyin": "zì",
-      "meaning": "(noun) character, script"
+      "meaning": "(noun) character, script",
+      "sentence": "我今天学到一个词：“字”（zì），意思是(noun) character, script。 = Today I learned “字” (zì), meaning (noun) character, script.",
+      "etymology": "汉字“字”的字形演变和本义宜查阅权威字源资料；在本词中的现代意义是：(noun) character, script。"
     },
     {
       "hanzi": "昨天",
       "pinyin": "zuótiān",
-      "meaning": "(noun) yesterday"
+      "meaning": "(noun) yesterday",
+      "sentence": "我今天学到一个词：“昨天”（zuótiān），意思是(noun) yesterday。 = Today I learned “昨天” (zuótiān), meaning (noun) yesterday.",
+      "etymology": "词“昨天”由汉字昨、天（天空、日子）组合；现代词义是：(noun) yesterday。"
     },
     {
       "hanzi": "坐",
       "pinyin": "zuò",
-      "meaning": "(verb) to sit"
+      "meaning": "(verb) to sit",
+      "sentence": "我正在练习“坐”（zuò）。 = I am practicing how to use “坐” (zuò).",
+      "etymology": "汉字“坐”的字形联想可理解为“坐”；在现代汉语中，常用义是：(verb) to sit。"
     },
     {
       "hanzi": "做",
       "pinyin": "zuò",
-      "meaning": "(verb) to do, to make"
+      "meaning": "(verb) to do, to make",
+      "sentence": "我正在练习“做”（zuò）。 = I am practicing how to use “做” (zuò).",
+      "etymology": "汉字“做”的字形联想可理解为“做”；在现代汉语中，常用义是：(verb) to do, to make。"
     },
     {
       "hanzi": "做饭",
       "pinyin": "zuòfàn",
-      "meaning": "(verb) to cook"
+      "meaning": "(verb) to cook",
+      "sentence": "我正在练习“做饭”（zuòfàn）。 = I am practicing how to use “做饭” (zuòfàn).",
+      "etymology": "词“做饭”由汉字做（做）、饭（饭食）组合；现代词义是：(verb) to cook。"
     }
   ]
 }

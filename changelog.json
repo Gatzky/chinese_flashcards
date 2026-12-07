@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.1.9",
+    "changes": [
+      "Remove generated example sentences and etymologies from number and family-member cards."
+    ]
+  },
+  {
+    "version": "0.1.8",
+    "changes": [
+      "Add example sentences and character/word etymology to every HSK 1-3 card, including guest mode."
+    ]
+  },
+  {
     "version": "0.1.7",
     "changes": [
       "Refresh HSK meanings and parts of speech for existing decks without resetting progress."

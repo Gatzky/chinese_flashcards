@@ -1,5 +1,5 @@
 const STORAGE_KEY = "chinese-flashcards-v1";
-const DEFAULT_DECKS_VERSION = 6;
+const DEFAULT_DECKS_VERSION = 8;
 
 const cardEl = document.getElementById("card");
 const hanziEl = document.getElementById("hanzi");
@@ -327,11 +327,27 @@ function normalizeStore(parsed) {
         existingDeck.name = defaultDeck.name;
       }
       if (refreshMeaningsOnly) {
-        const latestMeanings = new Map(defaultDeck.cards.map((card) => [card.hanzi, card.meaning]));
-        existingDeck.cards = existingDeck.cards.map((card) => ({
-          ...card,
-          meaning: latestMeanings.get(card.hanzi) || card.meaning,
-        }));
+        const latestDetails = new Map(defaultDeck.cards.map((card) => [
+          card.hanzi,
+          {
+            meaning: card.meaning,
+            sentence: card.sentence || "",
+            etymology: card.etymology || "",
+          },
+        ]));
+        const existingCards = new Map(existingDeck.cards.map((card) => [card.hanzi, card]));
+        existingDeck.cards = defaultDeck.cards.map((latestCard) => {
+          const latest = latestDetails.get(latestCard.hanzi);
+          const existing = existingCards.get(latestCard.hanzi);
+          if (!latest) return cloneCard(latestCard);
+          if (!existing) return cloneCard(latestCard);
+          return {
+            ...existing,
+            meaning: latest.meaning,
+            sentence: latest.sentence,
+            etymology: latest.etymology,
+          };
+        });
       } else {
         existingDeck.cards = defaultDeck.cards.map(cloneCard);
       }
