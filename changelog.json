@@ -1,5 +1,13 @@
 [
   {
+    "version": "0.1.13",
+    "changes": [
+      "Sync study progress between signed-in devices.",
+      "Retry offline changes when the app reconnects or returns to the foreground.",
+      "Use study decks offline and sync changes when the connection returns."
+    ]
+  },
+  {
     "version": "0.1.12",
     "changes": [
       "Refresh updated HSK sentences and explanations in existing decks."

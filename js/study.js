@@ -341,7 +341,9 @@ function recordRating(card, didKnow) {
     misses: card.misses,
     attempts: card.attempts,
     mastery: card.mastery,
+    progressUpdatedAt: card.progressUpdatedAt,
   };
+  const progressUpdatedAt = Date.now();
   sourceDeckIds.forEach((deckId) => {
     const sourceDeck = store.decks.find((deckItem) => deckItem.id === deckId);
     sourceDeck?.cards.filter((item) => item.hanzi === card.hanzi).forEach((stored) => {
@@ -352,6 +354,7 @@ function recordRating(card, didKnow) {
           misses: stored.misses,
           attempts: stored.attempts,
           mastery: stored.mastery,
+          progressUpdatedAt: stored.progressUpdatedAt,
         },
       });
       stored.masteryScore = nextMastery(stored.masteryScore, didKnow);
@@ -360,17 +363,23 @@ function recordRating(card, didKnow) {
         : Math.min(4, (stored.misses || 0) + 1);
       stored.attempts = (stored.attempts || 0) + 1;
       stored.mastery = masteryForScore(stored.masteryScore, stored.attempts);
+      stored.progressUpdatedAt = progressUpdatedAt;
       sourceCards.push(stored);
     });
   });
   card.masteryScore = sourceCards.length
     ? Math.min(...sourceCards.map((sourceCard) => sourceCard.masteryScore))
     : nextMastery(card.masteryScore, didKnow);
-  card.misses = didKnow
-    ? Math.max(0, (card.misses || 0) - 1)
-    : Math.min(4, (card.misses || 0) + 1);
-  card.attempts = (card.attempts || 0) + 1;
+  card.misses = sourceCards.length
+    ? Math.max(...sourceCards.map((sourceCard) => sourceCard.misses))
+    : didKnow
+      ? Math.max(0, (card.misses || 0) - 1)
+      : Math.min(4, (card.misses || 0) + 1);
+  card.attempts = sourceCards.length
+    ? Math.max(...sourceCards.map((sourceCard) => sourceCard.attempts))
+    : (card.attempts || 0) + 1;
   card.mastery = masteryForScore(card.masteryScore, card.attempts);
+  card.progressUpdatedAt = progressUpdatedAt;
   saveStore();
   renderStats();
   return { sourceSnapshots, studyCardSnapshot };
@@ -543,12 +552,17 @@ function undoLastCardRating(card) {
   for (let i = answerHistory.length - 1; i >= 0; i -= 1) {
     const rating = answerHistory[i];
     if (rating.hanzi !== card.hanzi) continue;
+    const progressUpdatedAt = Date.now();
     rating.sourceSnapshots.forEach((snapshot) => {
       const sourceDeck = store.decks.find((deckItem) => deckItem.id === snapshot.deckId);
       const stored = sourceDeck?.cards.find((item) => item.hanzi === rating.hanzi);
-      if (stored) Object.assign(stored, snapshot.values);
+      if (stored) {
+        Object.assign(stored, snapshot.values);
+        stored.progressUpdatedAt = progressUpdatedAt;
+      }
     });
     Object.assign(card, rating.studyCardSnapshot);
+    card.progressUpdatedAt = progressUpdatedAt;
     answerHistory.splice(i, 1);
     return true;
   }

@@ -1,9 +1,20 @@
+const LAST_USER_ID_KEY = `${STORAGE_KEY}:last-user-id`;
+let firebaseInitializing = false;
+let firestoreOfflinePersistence = false;
+let lastCloudReconnectAttemptAt = 0;
+
 function setAccountStatus(message) {
   accountStatusEl.textContent = message;
 }
 
 function setCloudSyncStatus(message) {
   cloudSyncStatusEl.textContent = message;
+}
+
+function offlineSyncStatus() {
+  return signedInUser || offlineStorageKey
+    ? "Offline. Changes are saved on this device and will sync when you reconnect."
+    : "Offline. Changes are saved in this browser; sign in online to sync.";
 }
 
 function updateAccountMode(mode) {
@@ -54,14 +65,108 @@ function accountDocument(userId) {
   return firebaseFirestoreApi.doc(firebaseDb, "users", userId, "appData", "main");
 }
 
+function findOfflineAccountStorageKey() {
+  const rememberedUserId = localStorage.getItem(LAST_USER_ID_KEY);
+  if (rememberedUserId) return `${STORAGE_KEY}:user:${rememberedUserId}`;
+
+  const prefix = `${STORAGE_KEY}:user:`;
+  const accountKeys = Object.keys(localStorage)
+    .filter((key) => key.startsWith(prefix) && !key.includes(":rating-tutorial:"));
+  return accountKeys.length === 1 ? accountKeys[0] : null;
+}
+
+function startOfflineMode() {
+  offlineStorageKey = findOfflineAccountStorageKey();
+  if (offlineStorageKey) {
+    store = loadStore(offlineStorageKey);
+    setAccountStatus("Offline mode. Your saved account decks are available on this device.");
+  } else {
+    setAccountStatus("Offline mode. Changes are saved in this browser and will sync after you sign in online.");
+  }
+  accountSyncOverlay.hidden = true;
+  setCloudSyncStatus(offlineSyncStatus());
+  startActiveDeck();
+}
+
+let unsubscribeCloudStore = null;
+
+function watchCloudStore(reference, userStorageKey, userId, changeId) {
+  const { onSnapshot } = firebaseFirestoreApi;
+  unsubscribeCloudStore = onSnapshot(reference, (snapshot) => {
+    if (changeId !== authChangeId || signedInUser?.uid !== userId || !snapshot.exists()) return;
+
+    try {
+      const cloudStore = normalizeStore(snapshot.data().store);
+      const localStore = loadStore(userStorageKey);
+      const mergedStore = mergeStores(cloudStore, localStore);
+      for (const key of [
+        "activeId",
+        "studyAllDecks",
+        "selectedDeckIds",
+        "sessionSize",
+        "sessionMode",
+        "studyMode",
+        "autoPlayPronunciation",
+        "theme",
+      ]) {
+        mergedStore[key] = cloudStore[key];
+      }
+      const serialized = JSON.stringify(mergedStore);
+      store = mergedStore;
+      localStorage.setItem(userStorageKey, serialized);
+      if (serialized !== JSON.stringify(cloudStore)) {
+        setCloudSyncStatus("Syncing local progress to your account...");
+        saveStore();
+      } else if (!navigator.onLine || snapshot.metadata.fromCache) {
+        setCloudSyncStatus(offlineSyncStatus());
+      } else if (snapshot.metadata.hasPendingWrites) {
+        setCloudSyncStatus("Syncing your decks...");
+      } else {
+        cloudSyncPending = false;
+        setCloudSyncStatus("All decks are synced.");
+      }
+      renderDeckList();
+      renderStats();
+    } catch (error) {
+      setCloudSyncStatus(`Cloud sync is unavailable. ${error.message}`);
+    }
+  }, (error) => {
+    if (changeId === authChangeId && signedInUser?.uid === userId) {
+      setCloudSyncStatus(`Cloud sync is unavailable. ${error.message}`);
+    }
+  });
+}
+
 async function handleAuthStateChange(user) {
+  const cachedOfflineStorageKey = offlineStorageKey ||
+    (!user && !navigator.onLine ? findOfflineAccountStorageKey() : null);
   const changeId = ++authChangeId;
+  lastCloudReconnectAttemptAt = Date.now();
+  if (signedInUser?.uid !== user?.uid) {
+    cloudWriteRevision += 1;
+    cloudSyncPending = false;
+  }
+  unsubscribeCloudStore?.();
+  unsubscribeCloudStore = null;
   cloudSyncReady = false;
   signedInUser = user;
+  offlineStorageKey = user ? null : cachedOfflineStorageKey;
+  if (user) {
+    localStorage.setItem(LAST_USER_ID_KEY, user.uid);
+  } else if (!offlineStorageKey) {
+    localStorage.removeItem(LAST_USER_ID_KEY);
+  }
   updateAccountView(user);
 
   if (!user) {
     accountSyncOverlay.hidden = true;
+    if (offlineStorageKey) {
+      store = loadStore(offlineStorageKey);
+      setAccountStatus("Your saved account decks are available locally. Sign in to sync offline changes.");
+      setCloudSyncStatus("Saved on this device. Sign in to sync when you're online.");
+      startActiveDeck();
+      return;
+    }
     store = loadStore();
     saveStore();
     setCloudSyncStatus("You are using this browser's local decks.");
@@ -77,7 +182,7 @@ async function handleAuthStateChange(user) {
   store = loadStore(hadAccountStore ? userStorageKey : STORAGE_KEY);
 
   try {
-    const { getDoc, serverTimestamp, setDoc } = firebaseFirestoreApi;
+    const { getDoc } = firebaseFirestoreApi;
     const reference = accountDocument(user.uid);
     const snapshot = await getDoc(reference);
     if (changeId !== authChangeId) return;
@@ -100,16 +205,14 @@ async function handleAuthStateChange(user) {
     }
 
     localStorage.setItem(userStorageKey, JSON.stringify(store));
-    if (shouldWriteCloud) {
-      await setDoc(reference, { store, updatedAt: serverTimestamp() });
-      if (changeId !== authChangeId) return;
-    }
-
     cloudSyncReady = true;
     accountSyncOverlay.hidden = true;
-    setCloudSyncStatus(shouldWriteCloud
-      ? "Your decks are synced. Local decks were merged into this account."
-      : "All decks are synced.");
+    if (shouldWriteCloud) {
+      setCloudSyncStatus("Syncing local progress to your account...");
+      saveStore();
+    }
+    watchCloudStore(reference, userStorageKey, user.uid, changeId);
+    if (!shouldWriteCloud) setCloudSyncStatus("All decks are synced.");
     startActiveDeck();
   } catch (error) {
     if (changeId !== authChangeId) return;
@@ -121,14 +224,24 @@ async function handleAuthStateChange(user) {
 }
 
 async function initializeFirebase() {
+  if (firebaseAuth || firebaseInitializing) return;
   const config = window.FIREBASE_CONFIG;
   const requiredKeys = ["apiKey", "authDomain", "projectId", "appId"];
   const isConfigured = config && requiredKeys.every((key) => typeof config[key] === "string" && config[key].trim());
   if (!isConfigured) {
-    setAccountStatus("Firebase is not configured. Follow the setup steps in README.md to enable accounts. Local mode is ready.");
+    setAccountStatus("Firebase is not configured. Follow the setup steps in README.md to enable accounts.");
+    const storageKey = findOfflineAccountStorageKey();
+    if (storageKey) {
+      offlineStorageKey = storageKey;
+      store = loadStore(storageKey);
+      accountSyncOverlay.hidden = true;
+      setCloudSyncStatus("Local-only mode. Changes are saved in this browser.");
+      startActiveDeck();
+    }
     return;
   }
 
+  firebaseInitializing = true;
   setAccountStatus("Connecting to Firebase...");
   try {
     const sdkBase = "https://www.gstatic.com/firebasejs/13.1.0";
@@ -137,24 +250,78 @@ async function initializeFirebase() {
       import(`${sdkBase}/firebase-auth.js`),
       import(`${sdkBase}/firebase-firestore.js`),
     ]);
-    const app = appApi.initializeApp(config);
+    const app = appApi.getApps().length ? appApi.getApp() : appApi.initializeApp(config);
+    const auth = authApi.getAuth(app);
+    let db;
+    try {
+      db = firestoreApi.initializeFirestore(app, {
+        localCache: firestoreApi.persistentLocalCache({
+          tabManager: firestoreApi.persistentMultipleTabManager(),
+        }),
+      });
+      firestoreOfflinePersistence = true;
+    } catch (error) {
+      if (!["failed-precondition", "unimplemented"].includes(error.code)) throw error;
+      db = firestoreApi.getFirestore(app);
+      firestoreOfflinePersistence = false;
+    }
+    await authApi.setPersistence(auth, authApi.browserLocalPersistence);
     firebaseAuthApi = authApi;
     firebaseFirestoreApi = firestoreApi;
-    firebaseAuth = authApi.getAuth(app);
-    firebaseDb = firestoreApi.getFirestore(app);
-    await authApi.setPersistence(firebaseAuth, authApi.browserLocalPersistence);
+    firebaseAuth = auth;
+    firebaseDb = db;
     accountSubmitBtn.disabled = false;
     passwordResetBtn.disabled = false;
-    setAccountStatus("Firebase is ready. Sign in or create an account to sync your decks.");
+    setAccountStatus(firestoreOfflinePersistence
+      ? "Firebase is ready. Study progress is cached offline and will sync when you reconnect."
+      : "Firebase is ready. Sign in to sync decks; offline changes are saved on this device.");
     authApi.onAuthStateChanged(firebaseAuth, (user) => {
       void handleAuthStateChange(user);
     }, () => {
       setAccountStatus("Could not check the current account. Check your Firebase setup and connection.");
     });
-  } catch {
-    setAccountStatus("Could not connect to Firebase. Check your configuration and internet connection.");
+  } catch (error) {
+    setAccountStatus(`Could not connect to Firebase. Local offline mode is ready. ${error.message}`);
+    startOfflineMode();
+  } finally {
+    firebaseInitializing = false;
   }
 }
+
+function retryCloudSync() {
+  if (!navigator.onLine) return;
+  if (!firebaseAuth) {
+    if (!window.FIREBASE_CONFIG) return;
+    setCloudSyncStatus("Back online. Reconnecting to sync your decks...");
+    void initializeFirebase();
+    return;
+  }
+  if (!signedInUser) return;
+
+  if (cloudSyncReady) {
+    if (cloudSyncPending) {
+      setCloudSyncStatus("Back online. Syncing your decks...");
+      saveStore();
+    }
+    return;
+  }
+
+  const now = Date.now();
+  if (now - lastCloudReconnectAttemptAt < 3000) return;
+  lastCloudReconnectAttemptAt = now;
+  setCloudSyncStatus("Back online. Reconnecting to sync your decks...");
+  void handleAuthStateChange(signedInUser);
+}
+
+window.addEventListener("offline", () => {
+  setCloudSyncStatus(offlineSyncStatus());
+});
+
+window.addEventListener("online", retryCloudSync);
+window.addEventListener("focus", retryCloudSync);
+document.addEventListener("visibilitychange", () => {
+  if (!document.hidden) retryCloudSync();
+});
 
 async function submitAccountForm(event) {
   event.preventDefault();

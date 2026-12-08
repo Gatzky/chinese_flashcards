@@ -141,8 +141,11 @@ let firebaseAuthApi = null;
 let firebaseDb = null;
 let firebaseFirestoreApi = null;
 let signedInUser = null;
+let offlineStorageKey = null;
 let cloudSyncReady = false;
 let cloudWriteQueue = Promise.resolve();
+let cloudWriteRevision = 0;
+let cloudSyncPending = false;
 let authMode = "signin";
 let authChangeId = 0;
 
@@ -231,6 +234,7 @@ function cloneCard(card) {
     attempts,
     masteryScore,
     mastery: masteryForScore(masteryScore, attempts),
+    progressUpdatedAt: Number.isFinite(card.progressUpdatedAt) ? card.progressUpdatedAt : 0,
   };
 }
 
@@ -376,10 +380,16 @@ function loadStore(storageKey = STORAGE_KEY) {
 
 function saveStore() {
   const serialized = JSON.stringify(store);
-  localStorage.setItem(signedInUser ? `${STORAGE_KEY}:user:${signedInUser.uid}` : STORAGE_KEY, serialized);
-  if (!signedInUser || !cloudSyncReady || !firebaseDb || !firebaseFirestoreApi) return;
+  const storageKey = signedInUser
+    ? `${STORAGE_KEY}:user:${signedInUser.uid}`
+    : offlineStorageKey || STORAGE_KEY;
+  localStorage.setItem(storageKey, serialized);
+  if (!signedInUser) return;
+  cloudSyncPending = true;
+  if (!cloudSyncReady || !firebaseDb || !firebaseFirestoreApi) return;
 
   const user = signedInUser;
+  const revision = ++cloudWriteRevision;
   const snapshot = JSON.parse(serialized);
   const { doc, serverTimestamp, setDoc } = firebaseFirestoreApi;
   cloudWriteQueue = cloudWriteQueue
@@ -389,10 +399,14 @@ function saveStore() {
       updatedAt: serverTimestamp(),
     }))
     .then(() => {
-      if (signedInUser?.uid === user.uid) cloudSyncStatusEl.textContent = "All decks are synced.";
+      if (signedInUser?.uid === user.uid && revision === cloudWriteRevision) {
+        cloudSyncPending = false;
+        cloudSyncStatusEl.textContent = "All decks are synced.";
+      }
     })
     .catch((error) => {
-      if (signedInUser?.uid === user.uid) {
+      if (signedInUser?.uid === user.uid && revision === cloudWriteRevision) {
+        cloudSyncPending = true;
         cloudSyncStatusEl.textContent = `Saved on this device. Cloud sync failed: ${error.message}`;
       }
     });
@@ -452,9 +466,14 @@ function mergeCards(existing, incoming) {
     const previous = byHanzi.get(card.hanzi);
     const next = cloneCard(card);
     if (previous) {
-      next.misses = previous.misses;
-      next.attempts = previous.attempts;
-      next.mastery = previous.mastery;
+      const localProgressIsNewer = next.progressUpdatedAt > previous.progressUpdatedAt ||
+        (next.progressUpdatedAt === previous.progressUpdatedAt && next.attempts > previous.attempts);
+      const progress = localProgressIsNewer ? next : previous;
+      next.misses = progress.misses;
+      next.attempts = progress.attempts;
+      next.masteryScore = progress.masteryScore;
+      next.mastery = progress.mastery;
+      next.progressUpdatedAt = progress.progressUpdatedAt;
     }
     byHanzi.set(card.hanzi, next);
   });

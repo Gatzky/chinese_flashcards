@@ -6,6 +6,11 @@ const views = [
   ["dialog-view", "views/dialogs.html"],
 ];
 
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register(new URL("service-worker.js", import.meta.url))
+    .catch((error) => console.error("Offline support could not be enabled.", error));
+}
+
 function assetUrl(path) {
   const url = new URL(path, import.meta.url);
   const version = new URL(import.meta.url).searchParams.get("v");
