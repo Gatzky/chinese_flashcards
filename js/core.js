@@ -1,5 +1,5 @@
 const STORAGE_KEY = "chinese-flashcards-v1";
-const DEFAULT_DECKS_VERSION = 8;
+const DEFAULT_DECKS_VERSION = 10;
 
 const cardEl = document.getElementById("card");
 const hanziEl = document.getElementById("hanzi");

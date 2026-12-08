@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.1.10",
+    "changes": [
+      "Rewrite HSK sample sentences as Chinese text followed by English translation.",
+      "Rewrite character explanations in English, with separate key meanings shown character by character."
+    ]
+  },
+  {
     "version": "0.1.9",
     "changes": [
       "Remove generated example sentences and etymologies from number and family-member cards."
