@@ -6,8 +6,7 @@
       "hanzi": "爱",
       "pinyin": "ài",
       "meaning": "(verb) to love",
-      "sentence": "我正在练习这个动词：“爱”。 = I am practicing this verb: “爱” (to love).",
-      "etymology": "爱: character-level key meaning: love, affection. In this word, the modern meaning is to love. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "我爱这座城市。 = I love this city."
     },
     {
       "hanzi": "八",
@@ -23,15 +22,14 @@
       "hanzi": "吧",
       "pinyin": "ba",
       "meaning": "(auxiliary) particle indicating suggestion, confirmation, or hesitation",
-      "sentence": "我在课文里看到了“吧”。 = I saw “吧” (particle indicating suggestion, confirmation, or hesitation) in a text.",
-      "etymology": "吧: character-level key meaning: a character component that requires a specific dictionary entry. In this word, the modern meaning is particle indicating suggestion, confirmation, or hesitation."
+      "sentence": "我们先回家吧。 = Let’s go home first."
     },
     {
       "hanzi": "白天",
       "pinyin": "báitiān",
       "meaning": "(noun) daytime",
-      "sentence": "请注意这个词：“白天”。 = Please note this word: “白天” (daytime).",
-      "etymology": "白天: 白: white; 天: day, sky. Together these characters give the modern compound meaning daytime."
+      "sentence": "我白天在办公室工作，晚上回家休息。 = I work in the office during the day and rest at home in the evening.",
+      "etymology": "白 = white; 天 = day"
     },
     {
       "hanzi": "百",
@@ -41,168 +39,151 @@
     {
       "hanzi": "半",
       "pinyin": "bàn",
-      "meaning": "(number/adverb) half; (half, semi-)"
+      "meaning": "(number/adverb) half; (half, semi-)",
+      "sentence": "我找了半天，才找到放在包里的钥匙。 = I looked for a long time before finding the keys in my bag."
     },
     {
       "hanzi": "包子",
       "pinyin": "bāozi",
       "meaning": "(noun) steamed stuffed bun",
-      "sentence": "请注意这个词：“包子”。 = Please note this word: “包子” (steamed stuffed bun).",
-      "etymology": "包子: 包: wrap, bundle; 子: child, suffix. Together these characters give the modern compound meaning steamed stuffed bun."
+      "sentence": "早上我在路边买了两个包子。 = I bought two steamed buns from a street stall this morning.",
+      "etymology": "包 = wrap, bun; 子 = noun suffix"
     },
     {
       "hanzi": "杯子",
       "pinyin": "bēizi",
       "meaning": "(noun) cup, glass",
-      "sentence": "请注意这个词：“杯子”。 = Please note this word: “杯子” (cup, glass).",
-      "etymology": "杯子: 杯: cup; 子: child, suffix. Together these characters give the modern compound meaning cup, glass."
+      "sentence": "请给我一个干净的杯子，我想喝水。 = Please give me a clean cup; I’d like some water.",
+      "etymology": "杯 = cup; 子 = noun suffix"
     },
     {
       "hanzi": "本",
       "pinyin": "běn",
       "meaning": "(classifier) measure word for books",
-      "sentence": "请注意这个词：“本”。 = Please note this word: “本” (measure word for books).",
-      "etymology": "本: character-level key meaning: root, origin, book. In this word, the modern meaning is measure word for books. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "桌上有两本中文书。 = There are two Chinese books on the table."
     },
     {
       "hanzi": "边",
       "pinyin": "biān",
       "meaning": "(noun/suffix) side; suffix indicating direction",
-      "sentence": "请注意这个词：“边”。 = Please note this word: “边” (side, suffix indicating direction).",
-      "etymology": "边: character-level key meaning: side. In this word, the modern meaning is side, suffix indicating direction. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "请坐在我这边。 = Please sit on this side."
     },
     {
       "hanzi": "病",
       "pinyin": "bìng",
       "meaning": "(noun/verb) illness, disease; to be ill",
-      "sentence": "请注意这个词：“病”。 = Please note this word: “病” (illness, disease, to be ill).",
-      "etymology": "病: character-level key meaning: illness. In this word, the modern meaning is illness, disease, to be ill. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "他生病了，今天没来上班。 = He is ill and didn’t come to work today."
     },
     {
       "hanzi": "不",
       "pinyin": "bù",
       "meaning": "(adverb) not, no",
-      "sentence": "我正在学习如何使用“不”。 = I am learning how to use “不” (not, no).",
-      "etymology": "不: character-level key meaning: negation. In this word, the modern meaning is not, no. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "今天我不去上班。 = I’m not going to work today."
     },
     {
       "hanzi": "不客气",
       "pinyin": "bùkèqi",
       "meaning": "(expression) you’re welcome",
-      "sentence": "我在课文里看到了“不客气”。 = I saw “不客气” (you’re welcome) in a text.",
-      "etymology": "不客气: 不: negation; 客: guest; 气: air, spirit. Together these characters give the modern compound meaning you’re welcome."
+      "sentence": "你帮了我很多，真谢谢你。—不客气！ = You helped me a lot; thank you. —You’re welcome!"
     },
     {
       "hanzi": "不要",
       "pinyin": "búyào",
       "meaning": "(adverb) don’t, not want",
-      "sentence": "我正在学习如何使用“不要”。 = I am learning how to use “不要” (don’t, not want).",
-      "etymology": "不要: 不: negation; 要: want, essential. Together these characters give the modern compound meaning don’t, not want."
+      "sentence": "外面下雨了，不要忘记带伞。 = It’s raining outside; don’t forget to take an umbrella."
     },
     {
       "hanzi": "菜",
       "pinyin": "cài",
       "meaning": "(noun) vegetable, dish",
-      "sentence": "请注意这个词：“菜”。 = Please note this word: “菜” (vegetable, dish).",
-      "etymology": "菜: character-level key meaning: vegetable, dish. In this word, the modern meaning is vegetable, dish. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "今天的菜很好吃，大家都多吃了一些。 = Today’s dishes are delicious, and everyone ate a little more."
     },
     {
       "hanzi": "茶",
       "pinyin": "chá",
       "meaning": "(noun) tea",
-      "sentence": "请注意这个词：“茶”。 = Please note this word: “茶” (tea).",
-      "etymology": "茶: character-level key meaning: tea. In this word, the modern meaning is tea. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "天气热的时候，我喜欢喝茶。 = When it’s hot, I like to drink tea."
     },
     {
       "hanzi": "唱",
       "pinyin": "chàng",
       "meaning": "(verb) to sing",
-      "sentence": "我正在练习这个动词：“唱”。 = I am practicing this verb: “唱” (to sing).",
-      "etymology": "唱: character-level key meaning: to sing. In this word, the modern meaning is to sing. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "她喜欢在开车的时候唱歌。 = She likes to sing while driving."
     },
     {
       "hanzi": "超市",
       "pinyin": "chāoshì",
       "meaning": "(noun) supermarket",
-      "sentence": "请注意这个词：“超市”。 = Please note this word: “超市” (supermarket).",
-      "etymology": "超市: 超: to exceed; 市: market, city. Together these characters give the modern compound meaning supermarket."
+      "sentence": "我下班以后常去超市买东西。 = I often go to the supermarket to shop after work.",
+      "etymology": "超 = super, large-scale; 市 = market"
     },
     {
       "hanzi": "车",
       "pinyin": "chē",
       "meaning": "(noun) vehicle, car",
-      "sentence": "请注意这个词：“车”。 = Please note this word: “车” (vehicle, car).",
-      "etymology": "车: character-level key meaning: vehicle. In this word, the modern meaning is vehicle, car. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "我每天骑自行车去上学。 = I ride my bicycle to school every day."
     },
     {
       "hanzi": "吃",
       "pinyin": "chī",
       "meaning": "(verb) to eat",
-      "sentence": "我正在练习这个动词：“吃”。 = I am practicing this verb: “吃” (to eat).",
-      "etymology": "吃: character-level key meaning: to eat. In this word, the modern meaning is to eat. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "我们晚上一起吃饭吧。 = Let’s have dinner together tonight."
     },
     {
       "hanzi": "出租车",
       "pinyin": "chūzūchē",
       "meaning": "(noun) taxi",
-      "sentence": "请注意这个词：“出租车”。 = Please note this word: “出租车” (taxi).",
-      "etymology": "出租车: 出: to go out; 租: character component; 车: vehicle. Together these characters give the modern compound meaning taxi."
+      "sentence": "下雨了，我们打出租车去饭店吧。 = It’s raining; let’s take a taxi to the restaurant."
     },
     {
       "hanzi": "穿",
       "pinyin": "chuān",
       "meaning": "(verb) to wear",
-      "sentence": "我正在练习这个动词：“穿”。 = I am practicing this verb: “穿” (to wear).",
-      "etymology": "穿: character-level key meaning: to wear. In this word, the modern meaning is to wear. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "今天很冷，出门要穿厚一点。 = It’s cold today, so dress warmly when you go out."
     },
     {
       "hanzi": "打电话",
       "pinyin": "dǎdiànhuà",
       "meaning": "(verb) to make a phone call",
-      "sentence": "我正在练习这个动词：“打电话”。 = I am practicing this verb: “打电话” (to make a phone call).",
-      "etymology": "打电话: 打: to hit, to do; 电: electricity; 话: speech. Together these characters give the modern compound meaning to make a phone call."
+      "sentence": "我下班以后给你打电话。 = I’ll call you after work."
     },
     {
       "hanzi": "大",
       "pinyin": "dà",
       "meaning": "(adjective) big",
-      "sentence": "我在课文里看到了这个形容词：“大”。 = I saw this adjective, “大” (big), in a text.",
-      "etymology": "大: character-level key meaning: big. In this word, the modern meaning is big. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "这个办法很大，我们就这样做吧。 = This solution is big, so let’s do it this way."
     },
     {
       "hanzi": "大家",
       "pinyin": "dàjiā",
       "meaning": "(pronoun) everyone",
-      "sentence": "我在课文里看到了“大家”。 = I saw “大家” (everyone) in a text.",
-      "etymology": "大家: 大: big; 家: home, family. Together these characters give the modern compound meaning everyone."
+      "sentence": "大家都在教室里等老师。 = Everyone is waiting for the teacher in the classroom."
     },
     {
       "hanzi": "大学",
       "pinyin": "dàxué",
       "meaning": "(noun) university",
-      "sentence": "请注意这个词：“大学”。 = Please note this word: “大学” (university).",
-      "etymology": "大学: 大: big; 学: study. Together these characters give the modern compound meaning university."
+      "sentence": "我下班以后常去大学买东西。 = I often go to an university to shop after work.",
+      "etymology": "大 = large; 学 = study, learning"
     },
     {
       "hanzi": "大学生",
       "pinyin": "dàxuéshēng",
       "meaning": "(noun) university student",
-      "sentence": "请注意这个词：“大学生”。 = Please note this word: “大学生” (university student).",
-      "etymology": "大学生: 大: big; 学: study; 生: life, birth, to be born. Together these characters give the modern compound meaning university student."
+      "sentence": "我们班有一位大学生，大家都很喜欢他。 = There is a university student in our class, and everyone likes him.",
+      "etymology": "大学 = university; 生 = student, learner"
     },
     {
       "hanzi": "到",
       "pinyin": "dào",
       "meaning": "(verb) to arrive",
-      "sentence": "我正在练习这个动词：“到”。 = I am practicing this verb: “到” (to arrive).",
-      "etymology": "到: character-level key meaning: to arrive. In this word, the modern meaning is to arrive. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "火车下午三点到北京。 = The train arrives in Beijing at three in the afternoon."
     },
     {
       "hanzi": "的",
       "pinyin": "de",
       "meaning": "(auxiliary) possessive or modifying particle",
-      "sentence": "我在课文里看到了“的”。 = I saw “的” (possessive or modifying particle) in a text.",
-      "etymology": "的: character-level key meaning: a character component that requires a specific dictionary entry. In this word, the modern meaning is possessive or modifying particle."
+      "sentence": "这是我昨天买的书。 = This is the book I bought yesterday."
     },
     {
       "hanzi": "弟弟",
@@ -213,113 +194,102 @@
       "hanzi": "第",
       "pinyin": "dì",
       "meaning": "(prefix) prefix for ordinal numbers",
-      "sentence": "我在课文里看到了“第”。 = I saw “第” (prefix for ordinal numbers) in a text.",
-      "etymology": "第: character-level key meaning: ordinal. In this word, the modern meaning is prefix for ordinal numbers. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "她是第一个到教室的学生。 = She was the first student to arrive in the classroom."
     },
     {
       "hanzi": "点",
       "pinyin": "diǎn",
       "meaning": "(classifier/noun) measure word for small round things; (point, dot)",
-      "sentence": "请注意这个词：“点”。 = Please note this word: “点” (measure word for small round things).",
-      "etymology": "点: character-level key meaning: point. In this word, the modern meaning is measure word for small round things. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "现在是下午三点。 = It is three in the afternoon."
     },
     {
       "hanzi": "电话",
       "pinyin": "diànhuà",
       "meaning": "(noun) telephone, phone call",
-      "sentence": "请注意这个词：“电话”。 = Please note this word: “电话” (telephone, phone call).",
-      "etymology": "电话: 电: electricity; 话: speech. Together these characters give the modern compound meaning telephone, phone call."
+      "sentence": "我把电话放在桌子上，出门时再拿。 = I put a telephone on the table and take it when I leave.",
+      "etymology": "电 = electricity; 话 = speech, call"
     },
     {
       "hanzi": "电脑",
       "pinyin": "diànnǎo",
       "meaning": "(noun) computer",
-      "sentence": "请注意这个词：“电脑”。 = Please note this word: “电脑” (computer).",
-      "etymology": "电脑: 电: electricity; 脑: brain. Together these characters give the modern compound meaning computer."
+      "sentence": "我每天用电脑工作，也用它看电影。 = I use my computer for work and also to watch movies.",
+      "etymology": "电 = electricity; 脑 = brain"
     },
     {
       "hanzi": "电视",
       "pinyin": "diànshì",
       "meaning": "(noun) television",
-      "sentence": "请注意这个词：“电视”。 = Please note this word: “电视” (television).",
-      "etymology": "电视: 电: electricity; 视: character component. Together these characters give the modern compound meaning television."
+      "sentence": "爷爷晚上喜欢看电视。 = Grandpa likes watching television in the evening.",
+      "etymology": "电 = electricity; 视 = vision, viewing"
     },
     {
       "hanzi": "电影",
       "pinyin": "diànyǐng",
       "meaning": "(noun) movie, film",
-      "sentence": "请注意这个词：“电影”。 = Please note this word: “电影” (movie, film).",
-      "etymology": "电影: 电: electricity; 影: influence. Together these characters give the modern compound meaning movie, film."
+      "sentence": "这部电影很有意思，我想再看一次。 = This movie is very interesting, and I’d like to see it again.",
+      "etymology": "电 = electricity; 影 = image, film"
     },
     {
       "hanzi": "电影院",
       "pinyin": "diànyǐngyuàn",
       "meaning": "(noun) cinema",
-      "sentence": "请注意这个词：“电影院”。 = Please note this word: “电影院” (cinema).",
-      "etymology": "电影院: 电: electricity; 影: influence; 院: courtyard. Together these characters give the modern compound meaning cinema."
+      "sentence": "电影院离我家很近，走路十分钟就到。 = The cinema is close to my home; it takes ten minutes to walk there.",
+      "etymology": "电影 = film; 院 = venue"
     },
     {
       "hanzi": "店",
       "pinyin": "diàn",
       "meaning": "(noun) shop, store",
-      "sentence": "请注意这个词：“店”。 = Please note this word: “店” (shop, store).",
-      "etymology": "店: character-level key meaning: shop. In this word, the modern meaning is shop, store. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "我下班以后常去店买东西。 = I often go to a shop to shop after work."
     },
     {
       "hanzi": "东西",
       "pinyin": "dōngxi",
       "meaning": "(noun) thing, object",
-      "sentence": "请注意这个词：“东西”。 = Please note this word: “东西” (thing, object).",
-      "etymology": "东西: 东: east; 西: west. Together these characters give the modern compound meaning thing, object."
+      "sentence": "桌子上的东西都是给你的。 = Everything on the table is for you."
     },
     {
       "hanzi": "都",
       "pinyin": "dōu",
       "meaning": "(adverb) all, both",
-      "sentence": "我正在学习如何使用“都”。 = I am learning how to use “都” (all, both).",
-      "etymology": "都: character-level key meaning: all. In this word, the modern meaning is all, both. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "我们都喜欢这家餐厅。 = We all like this restaurant."
     },
     {
       "hanzi": "读",
       "pinyin": "dú",
       "meaning": "(verb) to read",
-      "sentence": "我正在练习这个动词：“读”。 = I am practicing this verb: “读” (to read).",
-      "etymology": "读: character-level key meaning: to read. In this word, the modern meaning is to read. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "弟弟每天晚上读一本书。 = My younger brother reads a book every evening."
     },
     {
       "hanzi": "读书",
       "pinyin": "dúshū",
       "meaning": "(verb) to read a book",
-      "sentence": "我正在练习这个动词：“读书”。 = I am practicing this verb: “读书” (to read a book).",
-      "etymology": "读书: 读: to read; 书: book. Together these characters give the modern compound meaning to read a book."
+      "sentence": "她每天坐地铁的时候读书。 = She reads on the subway every day."
     },
     {
       "hanzi": "对",
       "pinyin": "duì",
       "meaning": "(adjective/preposition/verb/classifier) correct, right; to, toward, for; (to treat; pair)",
-      "sentence": "我在课文里看到了这个形容词：“对”。 = I saw this adjective, “对” (correct, right, to, toward, for), in a text.",
-      "etymology": "对: character-level key meaning: opposite. In this word, the modern meaning is correct, right, to, toward, for. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "这道题你做得对。 = You got this question right."
     },
     {
       "hanzi": "对不起",
       "pinyin": "duìbuqǐ",
       "meaning": "(verb) sorry",
-      "sentence": "我正在练习这个动词：“对不起”。 = I am practicing this verb: “对不起” (sorry).",
-      "etymology": "对不起: 对: opposite; 不: negation; 起: to rise, to start. Together these characters give the modern compound meaning sorry."
+      "sentence": "对不起，我把你的名字写错了。 = I’m sorry; I wrote your name incorrectly."
     },
     {
       "hanzi": "多",
       "pinyin": "duō",
       "meaning": "(adjective/verb/pronoun/number/adverb) many, much; to have more; how many, how much; (more, over)",
-      "sentence": "我在课文里看到了这个形容词：“多”。 = I saw this adjective, “多” (many, much, to have more, how many, how much), in a text.",
-      "etymology": "多: character-level key meaning: many. In this word, the modern meaning is many, much, to have more, how many, how much. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "今天来公园的人比昨天多。 = More people came to the park today than yesterday."
     },
     {
       "hanzi": "多少",
       "pinyin": "duōshao",
       "meaning": "(pronoun) how many, how much",
-      "sentence": "我在课文里看到了“多少”。 = I saw “多少” (how many, how much) in a text.",
-      "etymology": "多少: 多: many; 少: young. Together these characters give the modern compound meaning how many, how much."
+      "sentence": "请问这件衣服多少钱？ = Excuse me, how much does this piece of clothing cost?"
     },
     {
       "hanzi": "儿子",
@@ -335,57 +305,50 @@
       "hanzi": "饭",
       "pinyin": "fàn",
       "meaning": "(noun) cooked rice, meal",
-      "sentence": "请注意这个词：“饭”。 = Please note this word: “饭” (cooked rice, meal).",
-      "etymology": "饭: character-level key meaning: cooked rice, meal. In this word, the modern meaning is cooked rice, meal. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "周末我喜欢和朋友一起吃饭。 = I like eating cooked rice with my friends on weekends."
     },
     {
       "hanzi": "饭店",
       "pinyin": "fàndiàn",
       "meaning": "(noun) restaurant",
-      "sentence": "请注意这个词：“饭店”。 = Please note this word: “饭店” (restaurant).",
-      "etymology": "饭店: 饭: cooked rice, meal; 店: shop. Together these characters give the modern compound meaning restaurant."
+      "sentence": "这家饭店的鱼做得很好吃。 = The fish at this restaurant is delicious."
     },
     {
       "hanzi": "房间",
       "pinyin": "fángjiān",
       "meaning": "(noun) room",
-      "sentence": "请注意这个词：“房间”。 = Please note this word: “房间” (room).",
-      "etymology": "房间: 房: house, room; 间: interval. Together these characters give the modern compound meaning room."
+      "sentence": "请把行李放在房间里。 = Please put the luggage in the room."
     },
     {
       "hanzi": "飞机",
       "pinyin": "fēijī",
       "meaning": "(noun) airplane",
-      "sentence": "请注意这个词：“飞机”。 = Please note this word: “飞机” (airplane).",
-      "etymology": "飞机: 飞: to fly; 机: opportunity. Together these characters give the modern compound meaning airplane."
+      "sentence": "我们的飞机下午四点从北京起飞。 = Our plane takes off from Beijing at four in the afternoon."
     },
     {
       "hanzi": "非常",
       "pinyin": "fēicháng",
       "meaning": "(adverb) very, extremely",
-      "sentence": "我正在学习如何使用“非常”。 = I am learning how to use “非常” (very, extremely).",
-      "etymology": "非常: 非: not; 常: often. Together these characters give the modern compound meaning very, extremely."
+      "sentence": "我们先把这件事说清楚，再用非常造句。 = Let’s clarify this matter first, then make a sentence using very."
     },
     {
       "hanzi": "分",
       "pinyin": "fēn",
       "meaning": "(classifier/verb/noun) minute; (to divide, to separate; component, part)",
-      "sentence": "请注意这个词：“分”。 = Please note this word: “分” (minute).",
-      "etymology": "分: character-level key meaning: part. In this word, the modern meaning is minute. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "请把这块蛋糕分成四份。 = Please divide this cake into four pieces."
     },
     {
       "hanzi": "分钟",
       "pinyin": "fēnzhōng",
       "meaning": "(classifier) minute",
-      "sentence": "请注意这个词：“分钟”。 = Please note this word: “分钟” (minute).",
-      "etymology": "分钟: 分: part; 钟: clock. Together these characters give the modern compound meaning minute."
+      "sentence": "我每天早上走路去公司，大约要二十分钟。 = It takes me about twenty minutes to walk to work each morning.",
+      "etymology": "分钟 = minute"
     },
     {
       "hanzi": "高兴",
       "pinyin": "gāoxìng",
       "meaning": "(adjective) happy, glad",
-      "sentence": "我在课文里看到了这个形容词：“高兴”。 = I saw this adjective, “高兴” (happy, glad), in a text.",
-      "etymology": "高兴: 高: height; 兴: interest. Together these characters give the modern compound meaning happy, glad."
+      "sentence": "听到这个消息以后，我觉得很高兴。 = I felt happy after hearing the news."
     },
     {
       "hanzi": "哥哥",
@@ -395,192 +358,178 @@
     {
       "hanzi": "歌",
       "pinyin": "gē",
-      "meaning": "(noun) song"
+      "meaning": "(noun) song",
+      "sentence": "这首歌我以前听过，很好听。 = I’ve heard this song before; it’s lovely."
     },
     {
       "hanzi": "个",
       "pinyin": "gè",
       "meaning": "(classifier) measure word for general objects",
-      "sentence": "请注意这个词：“个”。 = Please note this word: “个” (measure word for general objects).",
-      "etymology": "个: character-level key meaning: a character component that requires a specific dictionary entry. In this word, the modern meaning is measure word for general objects."
+      "sentence": "我们班来了一个新同学。 = A new classmate joined our class."
     },
     {
       "hanzi": "给",
       "pinyin": "gěi",
       "meaning": "(verb/preposition) to give; (to, for)",
-      "sentence": "我正在练习这个动词：“给”。 = I am practicing this verb: “给” (to give).",
-      "etymology": "给: character-level key meaning: to give. In this word, the modern meaning is to give. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "请把这封信给王老师。 = Please give this letter to Teacher Wang."
     },
     {
       "hanzi": "工作",
       "pinyin": "gōngzuò",
       "meaning": "(verb/noun) work; to work",
-      "sentence": "我正在练习这个动词：“工作”。 = I am practicing this verb: “工作” (work, to work).",
-      "etymology": "工作: 工: work; 作: action. Together these characters give the modern compound meaning work, to work."
+      "sentence": "我在一家医院工作。 = I work at a hospital."
     },
     {
       "hanzi": "公司",
       "pinyin": "gōngsī",
       "meaning": "(noun) company",
-      "sentence": "请注意这个词：“公司”。 = Please note this word: “公司” (company).",
-      "etymology": "公司: 公: public; 司: management. Together these characters give the modern compound meaning company."
+      "sentence": "她在市中心的一家公司工作。 = She works for a company downtown."
     },
     {
       "hanzi": "狗",
       "pinyin": "gǒu",
       "meaning": "(noun) dog",
-      "sentence": "请注意这个词：“狗”。 = Please note this word: “狗” (dog).",
-      "etymology": "狗: character-level key meaning: dog. In this word, the modern meaning is dog. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "我家附近有一只很友好的狗。 = There is a very friendly dog near my home."
     },
     {
       "hanzi": "贵",
       "pinyin": "guì",
       "meaning": "(adjective) expensive",
-      "sentence": "我在课文里看到了这个形容词：“贵”。 = I saw this adjective, “贵” (expensive), in a text.",
-      "etymology": "贵: character-level key meaning: a character component that requires a specific dictionary entry. In this word, the modern meaning is expensive."
+      "sentence": "这件大衣太贵了，我买不起。 = This coat is too expensive; I can’t afford it."
     },
     {
       "hanzi": "国",
       "pinyin": "guó",
       "meaning": "(noun) country",
-      "sentence": "请注意这个词：“国”。 = Please note this word: “国” (country).",
-      "etymology": "国: character-level key meaning: country. In this word, the modern meaning is country. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "我下班以后常去国买东西。 = I often go to a country to shop after work."
     },
     {
       "hanzi": "还",
       "pinyin": "hái; huán",
       "meaning": "(adverb) still, also; quite",
-      "sentence": "我正在学习如何使用“还”。 = I am learning how to use “还” (still, also, quite).",
-      "etymology": "还: character-level key meaning: still, also. In this word, the modern meaning is still, also, quite. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "爸爸还在公司开会。 = Dad is still in a meeting at the office."
     },
     {
       "hanzi": "孩子",
       "pinyin": "háizi",
-      "meaning": "(noun) child"
+      "meaning": "(noun) child",
+      "sentence": "我们班有一位孩子，大家都很喜欢他。 = There is a child in our class, and everyone likes him."
     },
     {
       "hanzi": "汉语",
       "pinyin": "Hànyǔ",
       "meaning": "(noun) Chinese language",
-      "sentence": "请注意这个词：“汉语”。 = Please note this word: “汉语” (Chinese language).",
-      "etymology": "汉语: 汉: character component; 语: language. Together these characters give the modern compound meaning Chinese language."
+      "sentence": "他每天早上练习说汉语。 = He practices speaking Chinese every morning.",
+      "etymology": "汉 = Han Chinese; 语 = language, speech"
     },
     {
       "hanzi": "汉字",
       "pinyin": "Hànzì",
       "meaning": "(noun) Chinese character",
-      "sentence": "请注意这个词：“汉字”。 = Please note this word: “汉字” (Chinese character).",
-      "etymology": "汉字: 汉: character component; 字: character. Together these characters give the modern compound meaning Chinese character."
+      "sentence": "这个汉字我以前见过。 = I’ve seen this Chinese character before.",
+      "etymology": "汉 = Han Chinese; 字 = written character"
     },
     {
       "hanzi": "好",
       "pinyin": "hǎo",
       "meaning": "(adjective/adverb/verb) good; (well); (to be fond of)",
-      "sentence": "我在课文里看到了这个形容词：“好”。 = I saw this adjective, “好” (good), in a text.",
-      "etymology": "好: character-level key meaning: good. In this word, the modern meaning is good. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "这家饭店的菜很好。 = The food at this restaurant is very good."
     },
     {
       "hanzi": "好吃",
       "pinyin": "hǎochī",
       "meaning": "(adjective) delicious, tasty",
-      "sentence": "我在课文里看到了这个形容词：“好吃”。 = I saw this adjective, “好吃” (delicious, tasty), in a text.",
-      "etymology": "好吃: 好: good; 吃: to eat. Together these characters give the modern compound meaning delicious, tasty."
+      "sentence": "这家饭店的饺子特别好吃。 = The dumplings at this restaurant are especially delicious.",
+      "etymology": "好 = good; 吃 = to eat"
     },
     {
       "hanzi": "好看",
       "pinyin": "hǎokàn",
       "meaning": "(adjective) good-looking",
-      "sentence": "我在课文里看到了这个形容词：“好看”。 = I saw this adjective, “好看” (good-looking), in a text.",
-      "etymology": "好看: 好: good; 看: to look. Together these characters give the modern compound meaning good-looking."
+      "sentence": "这部电影很好看，我想再看一次。 = This movie is very good; I’d like to watch it again.",
+      "etymology": "好 = good; 看 =  to look"
     },
     {
       "hanzi": "好听",
       "pinyin": "hǎotīng",
       "meaning": "(adjective) pleasant to listen to",
-      "sentence": "我在课文里看到了这个形容词：“好听”。 = I saw this adjective, “好听” (pleasant to listen to), in a text.",
-      "etymology": "好听: 好: good; 听: to listen. Together these characters give the modern compound meaning pleasant to listen to."
+      "sentence": "这首歌很好听，我每天都听。 = This song is lovely, and I listen to it every day.",
+      "etymology": "好 = good; 听 = to listen"
     },
     {
       "hanzi": "好玩儿",
       "pinyin": "hǎowánr",
       "meaning": "(adjective) fun, amusing",
-      "sentence": "我在课文里看到了这个形容词：“好玩儿”。 = I saw this adjective, “好玩儿” (fun, amusing), in a text.",
-      "etymology": "好玩儿: 好: good; 玩: to play; 儿: child. Together these characters give the modern compound meaning fun, amusing."
+      "sentence": "孩子们在公园玩儿得很开心。 = The children are having fun playing in the park.",
+      "etymology": "好 = good, enjoyable; 玩儿 = to play"
     },
     {
       "hanzi": "号",
       "pinyin": "hào",
       "meaning": "(noun/classifier) number; measure word for people, items",
-      "sentence": "请注意这个词：“号”。 = Please note this word: “号” (number, measure word for people, items).",
-      "etymology": "号: character-level key meaning: number. In this word, the modern meaning is number, measure word for people, items. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "我的房间号是三零二。 = My room number is 302."
     },
     {
       "hanzi": "喝",
       "pinyin": "hē",
       "meaning": "(verb) to drink",
-      "sentence": "我正在练习这个动词：“喝”。 = I am practicing this verb: “喝” (to drink).",
-      "etymology": "喝: character-level key meaning: to drink. In this word, the modern meaning is to drink. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "天气热的时候，我喜欢喝茶。 = When it’s hot, I like to drink tea."
     },
     {
       "hanzi": "和",
       "pinyin": "hé",
       "meaning": "(preposition/conjunction) and, with",
-      "sentence": "我正在学习如何使用“和”。 = I am learning how to use “和” (and, with).",
-      "etymology": "和: character-level key meaning: peace. In this word, the modern meaning is and, with. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "我和朋友周末去爬山。 = My friend and I are going hiking this weekend."
     },
     {
       "hanzi": "很",
       "pinyin": "hěn",
       "meaning": "(adverb) very",
-      "sentence": "我正在学习如何使用“很”。 = I am learning how to use “很” (very).",
-      "etymology": "很: character-level key meaning: very. In this word, the modern meaning is very. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "今天的天气很好。 = The weather is very nice today."
     },
     {
       "hanzi": "后",
       "pinyin": "hòu",
       "meaning": "(noun) behind, later",
-      "sentence": "请注意这个词：“后”。 = Please note this word: “后” (behind, later).",
-      "etymology": "后: character-level key meaning: after. In this word, the modern meaning is behind, later. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "下课后，我们一起去吃饭。 = After class, let’s go eat together."
     },
     {
       "hanzi": "回",
       "pinyin": "huí",
       "meaning": "(verb/classifier) to return; (measure word for times)",
-      "sentence": "我正在练习这个动词：“回”。 = I am practicing this verb: “回” (to return).",
-      "etymology": "回: character-level key meaning: to return. In this word, the modern meaning is to return. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "我下班以后就回家。 = I’ll go home as soon as I finish work."
     },
     {
       "hanzi": "会",
       "pinyin": "huì",
       "meaning": "(verb) can, to be able to",
-      "sentence": "我正在练习这个动词：“会”。 = I am practicing this verb: “会” (can, to be able to).",
-      "etymology": "会: character-level key meaning: meeting. In this word, the modern meaning is can, to be able to. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "明天我会早点到学校。 = I’ll get to school early tomorrow."
     },
     {
       "hanzi": "火车",
       "pinyin": "huǒchē",
       "meaning": "(noun) train",
-      "sentence": "请注意这个词：“火车”。 = Please note this word: “火车” (train).",
-      "etymology": "火车: 火: fire; 车: vehicle. Together these characters give the modern compound meaning train."
+      "sentence": "我们坐火车去上海，三个小时就到。 = We’re taking the train to Shanghai; it takes three hours.",
+      "etymology": "火 = fire, steam; 车 = vehicle"
     },
     {
       "hanzi": "鸡蛋",
       "pinyin": "jīdàn",
       "meaning": "(noun) egg",
-      "sentence": "请注意这个词：“鸡蛋”。 = Please note this word: “鸡蛋” (egg).",
-      "etymology": "鸡蛋: 鸡: chicken; 蛋: egg. Together these characters give the modern compound meaning egg."
+      "sentence": "早饭我吃了两个鸡蛋和一片面包。 = I had two eggs and a slice of bread for breakfast.",
+      "etymology": "鸡 = chicken; 蛋 = egg"
     },
     {
       "hanzi": "几",
       "pinyin": "jǐ",
       "meaning": "(pronoun/number) how many, a few",
-      "sentence": "我在课文里看到了“几”。 = I saw “几” (how many, a few) in a text.",
-      "etymology": "几: character-level key meaning: how many. In this word, the modern meaning is how many, a few. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "你们班有几个学生？ = How many students are in your class?"
     },
     {
       "hanzi": "家",
       "pinyin": "jiā",
-      "meaning": "(noun/classifier/suffix) home, family; measure word for families; (suffix indicating a person specializing in something)"
+      "meaning": "(noun/classifier/suffix) home, family; measure word for families; (suffix indicating a person specializing in something)",
+      "sentence": "我家离学校不远。 = My home is not far from the school."
     },
     {
       "hanzi": "家人",
@@ -591,29 +540,25 @@
       "hanzi": "见",
       "pinyin": "jiàn",
       "meaning": "(verb) to see",
-      "sentence": "我正在练习这个动词：“见”。 = I am practicing this verb: “见” (to see).",
-      "etymology": "见: character-level key meaning: to see. In this word, the modern meaning is to see. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "我明天要去机场见一位朋友。 = I’m going to meet a friend at the airport tomorrow."
     },
     {
       "hanzi": "件",
       "pinyin": "jiàn",
       "meaning": "(classifier) measure word for items",
-      "sentence": "请注意这个词：“件”。 = Please note this word: “件” (measure word for items).",
-      "etymology": "件: character-level key meaning: condition. In this word, the modern meaning is measure word for items. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "她买了一件蓝色的衬衫。 = She bought a blue shirt."
     },
     {
       "hanzi": "饺子",
       "pinyin": "jiǎozi",
       "meaning": "(noun) dumpling",
-      "sentence": "请注意这个词：“饺子”。 = Please note this word: “饺子” (dumpling).",
-      "etymology": "饺子: 饺: character component; 子: child, suffix. Together these characters give the modern compound meaning dumpling."
+      "sentence": "过年时我们全家一起包饺子。 = Our whole family makes dumplings together at New Year."
     },
     {
       "hanzi": "叫",
       "pinyin": "jiào",
       "meaning": "(verb/preposition) to be called, to call; to make; (by)",
-      "sentence": "我正在练习这个动词：“叫”。 = I am practicing this verb: “叫” (to be called, to call, to make).",
-      "etymology": "叫: character-level key meaning: to call. In this word, the modern meaning is to be called, to call, to make. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "我叫李明，是一名学生。 = My name is Li Ming, and I’m a student."
     },
     {
       "hanzi": "姐姐",
@@ -624,15 +569,15 @@
       "hanzi": "今年",
       "pinyin": "jīnnián",
       "meaning": "(noun) this year",
-      "sentence": "请注意这个词：“今年”。 = Please note this word: “今年” (this year).",
-      "etymology": "今年: 今: now; 年: year. Together these characters give the modern compound meaning this year."
+      "sentence": "今年冬天比去年暖和。 = This winter is warmer than last year.",
+      "etymology": "今 = this, present; 年 = year"
     },
     {
       "hanzi": "今天",
       "pinyin": "jīntiān",
       "meaning": "(noun) today",
-      "sentence": "请注意这个词：“今天”。 = Please note this word: “今天” (today).",
-      "etymology": "今天: 今: now; 天: day, sky. Together these characters give the modern compound meaning today."
+      "sentence": "今天我们一起去看电影。 = We’re going to see a movie together today.",
+      "etymology": "今 = this, present; 天 = day"
     },
     {
       "hanzi": "九",
@@ -643,102 +588,96 @@
       "hanzi": "觉得",
       "pinyin": "juéde",
       "meaning": "(verb) to feel, to think",
-      "sentence": "我正在练习这个动词：“觉得”。 = I am practicing this verb: “觉得” (to feel, to think).",
-      "etymology": "觉得: 觉: perception; 得: character component. Together these characters give the modern compound meaning to feel, to think."
+      "sentence": "我觉得这本书很有意思。 = I think this book is very interesting.",
+      "etymology": "觉 = feel, perceive; 得 = resulting complement"
     },
     {
       "hanzi": "开",
       "pinyin": "kāi",
       "meaning": "(verb) to open",
-      "sentence": "我正在练习这个动词：“开”。 = I am practicing this verb: “开” (to open).",
-      "etymology": "开: character-level key meaning: to open. In this word, the modern meaning is to open. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "请把窗户开一下，屋里有点儿热。 = Please open the window; it’s a little hot inside."
     },
     {
       "hanzi": "开车",
       "pinyin": "kāichē",
       "meaning": "(verb) to drive",
-      "sentence": "我正在练习这个动词：“开车”。 = I am practicing this verb: “开车” (to drive).",
-      "etymology": "开车: 开: to open; 车: vehicle. Together these characters give the modern compound meaning to drive."
+      "sentence": "爸爸每天开车去上班。 = Dad drives to work every day.",
+      "etymology": "开 = operate; 车 = vehicle"
     },
     {
       "hanzi": "看",
       "pinyin": "kàn",
       "meaning": "(verb) to see, to look",
-      "sentence": "我正在练习这个动词：“看”。 = I am practicing this verb: “看” (to see, to look).",
-      "etymology": "看: character-level key meaning: to look. In this word, the modern meaning is to see, to look. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "晚上我们在家看电视。 = We watch television at home in the evening."
     },
     {
       "hanzi": "看病",
       "pinyin": "kànbìng",
       "meaning": "(verb) to see a doctor",
-      "sentence": "我正在练习这个动词：“看病”。 = I am practicing this verb: “看病” (to see a doctor).",
-      "etymology": "看病: 看: to look; 病: illness. Together these characters give the modern compound meaning to see a doctor."
+      "sentence": "她今天不舒服，要去医院看病。 = She doesn’t feel well today and needs to see a doctor.",
+      "etymology": "看 = to see; 病 = illness"
     },
     {
       "hanzi": "看见",
       "pinyin": "kànjiàn",
       "meaning": "(verb) to see",
-      "sentence": "我正在练习这个动词：“看见”。 = I am practicing this verb: “看见” (to see).",
-      "etymology": "看见: 看: to look; 见: to see. Together these characters give the modern compound meaning to see."
+      "sentence": "我刚才在商店看见了王老师。 = I just saw Teacher Wang at the store.",
+      "etymology": "看 = to look; 见 = to see"
     },
     {
       "hanzi": "可以",
       "pinyin": "kěyǐ",
       "meaning": "(verb/adjective) can, may; okay, fine",
-      "sentence": "我正在练习这个动词：“可以”。 = I am practicing this verb: “可以” (can, may, okay, fine).",
-      "etymology": "可以: 可: possible; 以: character component. Together these characters give the modern compound meaning can, may, okay, fine."
+      "sentence": "这儿可以停车吗？ = Can I park here?"
     },
     {
       "hanzi": "课",
       "pinyin": "kè",
-      "meaning": "(noun) class, lesson"
+      "meaning": "(noun) class, lesson",
+      "sentence": "今天下午我们有两节汉语课。 = We have two Chinese lessons this afternoon."
     },
     {
       "hanzi": "口",
       "pinyin": "kǒu",
-      "meaning": "(noun/classifier) mouth; measure word for family members, bites"
+      "meaning": "(noun/classifier) mouth; measure word for family members, bites",
+      "sentence": "他喝了一口水，又继续说话。 = He took a sip of water and continued speaking."
     },
     {
       "hanzi": "块",
       "pinyin": "kuài",
       "meaning": "(classifier) measure word for pieces, chunks, money",
-      "sentence": "请注意这个词：“块”。 = Please note this word: “块” (measure word for pieces, chunks, money).",
-      "etymology": "块: character-level key meaning: a character component that requires a specific dictionary entry. In this word, the modern meaning is measure word for pieces, chunks, money."
+      "sentence": "我买了一块蛋糕，准备带回家。 = I bought a piece of cake to take home."
     },
     {
       "hanzi": "来",
       "pinyin": "lái",
       "meaning": "(verb) to come",
-      "sentence": "我正在练习这个动词：“来”。 = I am practicing this verb: “来” (to come).",
-      "etymology": "来: character-level key meaning: future. In this word, the modern meaning is to come. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "朋友马上就来，我们先点菜吧。 = Our friend will be here soon; let’s order first."
     },
     {
       "hanzi": "老师",
       "pinyin": "lǎoshī",
       "meaning": "(noun) teacher",
-      "sentence": "请注意这个词：“老师”。 = Please note this word: “老师” (teacher).",
-      "etymology": "老师: 老: old; 师: teacher. Together these characters give the modern compound meaning teacher."
+      "sentence": "我们班有一位老师，大家都很喜欢他。 = There is a teacher in our class, and everyone likes him.",
+      "etymology": "老 = experienced, senior; 师 = teacher"
     },
     {
       "hanzi": "了",
       "pinyin": "le",
       "meaning": "(auxiliary) particle indicating completed action or change of state",
-      "sentence": "我在课文里看到了“了”。 = I saw “了” (particle indicating completed action or change of state) in a text.",
-      "etymology": "了: character-level key meaning: a character component that requires a specific dictionary entry. In this word, the modern meaning is particle indicating completed action or change of state."
+      "sentence": "雨停了，我们出去走走吧。 = The rain has stopped; let’s go for a walk."
     },
     {
       "hanzi": "冷",
       "pinyin": "lěng",
       "meaning": "(adjective) cold",
-      "sentence": "我在课文里看到了这个形容词：“冷”。 = I saw this adjective, “冷” (cold), in a text.",
-      "etymology": "冷: character-level key meaning: cold. In this word, the modern meaning is cold. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "外面很冷，出门要穿外套。 = It’s cold outside, so wear a coat when you go out."
     },
     {
       "hanzi": "里",
       "pinyin": "lǐ",
       "meaning": "(noun) inside, in, mile",
-      "sentence": "请注意这个词：“里”。 = Please note this word: “里” (inside, in, mile).",
-      "etymology": "里: character-level key meaning: inside. In this word, the modern meaning is inside, in, mile. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "钥匙在我的包里。 = The keys are in my bag."
     },
     {
       "hanzi": "两",
@@ -764,57 +703,49 @@
       "hanzi": "吗",
       "pinyin": "ma",
       "meaning": "(auxiliary) question particle",
-      "sentence": "我在课文里看到了“吗”。 = I saw “吗” (question particle) in a text.",
-      "etymology": "吗: character-level key meaning: question particle. In this word, the modern meaning is question particle. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "你明天有时间吗？ = Do you have time tomorrow?"
     },
     {
       "hanzi": "买",
       "pinyin": "mǎi",
       "meaning": "(verb) to buy",
-      "sentence": "我正在练习这个动词：“买”。 = I am practicing this verb: “买” (to buy).",
-      "etymology": "买: character-level key meaning: to buy. In this word, the modern meaning is to buy. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "我在水果店买了几个苹果。 = I bought a few apples at the fruit shop."
     },
     {
       "hanzi": "卖",
       "pinyin": "mài",
       "meaning": "(verb) to sell",
-      "sentence": "我正在练习这个动词：“卖”。 = I am practicing this verb: “卖” (to sell).",
-      "etymology": "卖: character-level key meaning: to sell. In this word, the modern meaning is to sell. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "这家店卖新鲜的水果。 = This shop sells fresh fruit."
     },
     {
       "hanzi": "忙",
       "pinyin": "máng",
       "meaning": "(adjective/verb) busy; to be busy",
-      "sentence": "我在课文里看到了这个形容词：“忙”。 = I saw this adjective, “忙” (busy, to be busy), in a text.",
-      "etymology": "忙: character-level key meaning: busy. In this word, the modern meaning is busy, to be busy. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "听到这个消息以后，我觉得很忙。 = I felt busy after hearing the news."
     },
     {
       "hanzi": "猫",
       "pinyin": "māo",
       "meaning": "(noun) cat",
-      "sentence": "请注意这个词：“猫”。 = Please note this word: “猫” (cat).",
-      "etymology": "猫: character-level key meaning: cat. In this word, the modern meaning is cat. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "那只猫每天都在窗边睡觉。 = That cat sleeps by the window every day."
     },
     {
       "hanzi": "没关系",
       "pinyin": "méiguānxi",
       "meaning": "(expression) never mind, it’s okay",
-      "sentence": "我在课文里看到了“没关系”。 = I saw “没关系” (never mind, it’s okay) in a text.",
-      "etymology": "没关系: 没: not have; 关: to concern; 系: system. Together these characters give the modern compound meaning never mind, it’s okay."
+      "sentence": "不好意思，我来晚了。—没关系，我们刚到。 = Sorry I’m late. —That’s all right; we just arrived."
     },
     {
       "hanzi": "没事",
       "pinyin": "méishì",
       "meaning": "(verb) to have nothing to do, it doesn’t matter",
-      "sentence": "我正在练习这个动词：“没事”。 = I am practicing this verb: “没事” (to have nothing to do, it doesn’t matter).",
-      "etymology": "没事: 没: not have; 事: matter. Together these characters give the modern compound meaning to have nothing to do, it doesn’t matter."
+      "sentence": "你怎么了？—没事，我只是有点儿累。 = What’s wrong? —Nothing; I’m just a little tired."
     },
     {
       "hanzi": "没有",
       "pinyin": "méiyǒu",
       "meaning": "(verb/adverb) to not have; have not",
-      "sentence": "我正在练习这个动词：“没有”。 = I am practicing this verb: “没有” (to not have, have not).",
-      "etymology": "没有: 没: not have; 有: to have. Together these characters give the modern compound meaning to not have, have not."
+      "sentence": "冰箱里没有牛奶了。 = There’s no milk left in the refrigerator."
     },
     {
       "hanzi": "妹妹",
@@ -825,204 +756,182 @@
       "hanzi": "们",
       "pinyin": "men",
       "meaning": "(suffix) plural suffix for pronouns and nouns",
-      "sentence": "我在课文里看到了“们”。 = I saw “们” (plural suffix for pronouns and nouns) in a text.",
-      "etymology": "们: character-level key meaning: a character component that requires a specific dictionary entry. In this word, the modern meaning is plural suffix for pronouns and nouns."
+      "sentence": "我们明天一起去学校。 = We’re going to school together tomorrow."
     },
     {
       "hanzi": "米饭",
       "pinyin": "mǐfàn",
       "meaning": "(noun) cooked rice",
-      "sentence": "请注意这个词：“米饭”。 = Please note this word: “米饭” (cooked rice).",
-      "etymology": "米饭: 米: rice; 饭: cooked rice, meal. Together these characters give the modern compound meaning cooked rice."
+      "sentence": "今天中午我们吃米饭和鱼。 = We’re having rice and fish for lunch today.",
+      "etymology": "米 = rice grain; 饭 = cooked rice, meal"
     },
     {
       "hanzi": "面包",
       "pinyin": "miànbāo",
       "meaning": "(noun) bread",
-      "sentence": "请注意这个词：“面包”。 = Please note this word: “面包” (bread).",
-      "etymology": "面包: 面: flour, noodles; 包: wrap, bundle. Together these characters give the modern compound meaning bread."
+      "sentence": "早上我吃面包和鸡蛋。 = I eat bread and eggs in the morning.",
+      "etymology": "面 = flour; 包 = bun, wrapped food"
     },
     {
       "hanzi": "面条儿",
       "pinyin": "miàntiáor",
       "meaning": "(noun) noodles",
-      "sentence": "请注意这个词：“面条儿”。 = Please note this word: “面条儿” (noodles).",
-      "etymology": "面条儿: 面: flour, noodles; 条: clause; 儿: child. Together these characters give the modern compound meaning noodles."
+      "sentence": "这家饭店的面条儿很好吃。 = The noodles at this restaurant are delicious."
     },
     {
       "hanzi": "名字",
       "pinyin": "míngzi",
       "meaning": "(noun) name",
-      "sentence": "请注意这个词：“名字”。 = Please note this word: “名字” (name).",
-      "etymology": "名字: 名: name; 字: character. Together these characters give the modern compound meaning name."
+      "sentence": "请把你的名字写在这里。 = Please write your name here.",
+      "etymology": "名 = name; 字 = written character"
     },
     {
       "hanzi": "明年",
       "pinyin": "míngnián",
       "meaning": "(noun) next year",
-      "sentence": "请注意这个词：“明年”。 = Please note this word: “明年” (next year).",
-      "etymology": "明年: 明: bright, clear; 年: year. Together these characters give the modern compound meaning next year."
+      "sentence": "我明年想去中国旅游。 = I’d like to travel to China next year.",
+      "etymology": "明 = next, coming; 年 = year"
     },
     {
       "hanzi": "明天",
       "pinyin": "míngtiān",
       "meaning": "(noun) tomorrow",
-      "sentence": "请注意这个词：“明天”。 = Please note this word: “明天” (tomorrow).",
-      "etymology": "明天: 明: bright, clear; 天: day, sky. Together these characters give the modern compound meaning tomorrow."
+      "sentence": "明天早上我们早点儿出发。 = Let’s set out early tomorrow morning.",
+      "etymology": "明 = next, coming; 天 = day"
     },
     {
       "hanzi": "哪",
       "pinyin": "nǎ",
       "meaning": "(pronoun) which",
-      "sentence": "我在课文里看到了“哪”。 = I saw “哪” (which) in a text.",
-      "etymology": "哪: character-level key meaning: which. In this word, the modern meaning is which. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "你想去哪家饭店吃饭？ = Which restaurant would you like to eat at?"
     },
     {
       "hanzi": "哪个",
       "pinyin": "nǎge",
       "meaning": "(pronoun) which one",
-      "sentence": "我在课文里看到了“哪个”。 = I saw “哪个” (which one) in a text.",
-      "etymology": "哪个: 哪: which; 个: character component. Together these characters give the modern compound meaning which one."
+      "sentence": "这两个苹果，你想要哪个？ = Which of these two apples would you like?"
     },
     {
       "hanzi": "哪里",
       "pinyin": "nǎlǐ",
       "meaning": "(pronoun) where",
-      "sentence": "我在课文里看到了“哪里”。 = I saw “哪里” (where) in a text.",
-      "etymology": "哪里: 哪: which; 里: inside. Together these characters give the modern compound meaning where."
+      "sentence": "你现在住在哪里？ = Where do you live now?"
     },
     {
       "hanzi": "哪儿",
       "pinyin": "nǎr",
       "meaning": "(pronoun) where",
-      "sentence": "我在课文里看到了“哪儿”。 = I saw “哪儿” (where) in a text.",
-      "etymology": "哪儿: 哪: which; 儿: child. Together these characters give the modern compound meaning where."
+      "sentence": "你周末想去哪儿玩？ = Where would you like to go this weekend?"
     },
     {
       "hanzi": "哪些",
       "pinyin": "nǎxiē",
       "meaning": "(pronoun) which ones",
-      "sentence": "我在课文里看到了“哪些”。 = I saw “哪些” (which ones) in a text.",
-      "etymology": "哪些: 哪: which; 些: character component. Together these characters give the modern compound meaning which ones."
+      "sentence": "这些书里，哪些是你的？ = Which of these books are yours?"
     },
     {
       "hanzi": "那",
       "pinyin": "nà",
       "meaning": "(pronoun/conjunction) that; (then)",
-      "sentence": "我在课文里看到了“那”。 = I saw “那” (that) in a text.",
-      "etymology": "那: character-level key meaning: that. In this word, the modern meaning is that. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "那是我昨天买的电脑。 = That is the computer I bought yesterday."
     },
     {
       "hanzi": "那边",
       "pinyin": "nàbiān",
       "meaning": "(pronoun) over there",
-      "sentence": "我在课文里看到了“那边”。 = I saw “那边” (over there) in a text.",
-      "etymology": "那边: 那: that; 边: side. Together these characters give the modern compound meaning over there."
+      "sentence": "公共汽车站在那边，走几分钟就到。 = The bus stop is over there, just a few minutes’ walk away."
     },
     {
       "hanzi": "那个",
       "pinyin": "nàge",
       "meaning": "(pronoun) that one",
-      "sentence": "我在课文里看到了“那个”。 = I saw “那个” (that one) in a text.",
-      "etymology": "那个: 那: that; 个: character component. Together these characters give the modern compound meaning that one."
+      "sentence": "那个红色的包是我的。 = That red bag is mine."
     },
     {
       "hanzi": "那里",
       "pinyin": "nàlǐ",
       "meaning": "(pronoun) there",
-      "sentence": "我在课文里看到了“那里”。 = I saw “那里” (there) in a text.",
-      "etymology": "那里: 那: that; 里: inside. Together these characters give the modern compound meaning there."
+      "sentence": "我以前在那里工作。 = I used to work there."
     },
     {
       "hanzi": "那儿",
       "pinyin": "nàr",
       "meaning": "(pronoun) there",
-      "sentence": "我在课文里看到了“那儿”。 = I saw “那儿” (there) in a text.",
-      "etymology": "那儿: 那: that; 儿: child. Together these characters give the modern compound meaning there."
+      "sentence": "我们在那儿等你。 = We’ll wait for you there."
     },
     {
       "hanzi": "那些",
       "pinyin": "nàxiē",
       "meaning": "(pronoun) those",
-      "sentence": "我在课文里看到了“那些”。 = I saw “那些” (those) in a text.",
-      "etymology": "那些: 那: that; 些: character component. Together these characters give the modern compound meaning those."
+      "sentence": "那些孩子正在公园里踢足球。 = Those children are playing soccer in the park."
     },
     {
       "hanzi": "男",
       "pinyin": "nán",
       "meaning": "(adjective) male",
-      "sentence": "我在课文里看到了这个形容词：“男”。 = I saw this adjective, “男” (male), in a text.",
-      "etymology": "男: character-level key meaning: male. In this word, the modern meaning is male. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "这个班有十个男生和十二个女生。 = There are ten boys and twelve girls in this class."
     },
     {
       "hanzi": "男朋友",
       "pinyin": "nánpéngyou",
       "meaning": "(noun) boyfriend",
-      "sentence": "请注意这个词：“男朋友”。 = Please note this word: “男朋友” (boyfriend).",
-      "etymology": "男朋友: 男: male; 朋: friend; 友: friend. Together these characters give the modern compound meaning boyfriend."
+      "sentence": "她和男朋友周末一起去看电影。 = She and her boyfriend are going to see a movie this weekend.",
+      "etymology": "男 = male; 朋友 = friend"
     },
     {
       "hanzi": "呢",
       "pinyin": "ne",
       "meaning": "(auxiliary) question or continuation particle",
-      "sentence": "我在课文里看到了“呢”。 = I saw “呢” (question or continuation particle) in a text.",
-      "etymology": "呢: character-level key meaning: a character component that requires a specific dictionary entry. In this word, the modern meaning is question or continuation particle."
+      "sentence": "我喜欢喝茶，你呢？ = I like drinking tea. What about you?"
     },
     {
       "hanzi": "能",
       "pinyin": "néng",
       "meaning": "(verb) can, be able to",
-      "sentence": "我正在练习这个动词：“能”。 = I am practicing this verb: “能” (can, be able to).",
-      "etymology": "能: character-level key meaning: possible. In this word, the modern meaning is can, be able to. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "你能帮我拿一下这个箱子吗？ = Can you help me carry this box?"
     },
     {
       "hanzi": "你",
       "pinyin": "nǐ",
       "meaning": "(pronoun) you",
-      "sentence": "我在课文里看到了“你”。 = I saw “你” (you) in a text.",
-      "etymology": "你: character-level key meaning: a character component that requires a specific dictionary entry. In this word, the modern meaning is you."
+      "sentence": "你今天晚上想吃什么？ = What would you like to eat tonight?"
     },
     {
       "hanzi": "你好",
       "pinyin": "nǐhǎo",
       "meaning": "(greeting) hello",
-      "sentence": "我在课文里看到了“你好”。 = I saw “你好” (hello) in a text.",
-      "etymology": "你好: 你: character component; 好: good. Together these characters give the modern compound meaning hello."
+      "sentence": "你好，请问地铁站怎么走？ = Hello, could you tell me how to get to the subway station?"
     },
     {
       "hanzi": "你们",
       "pinyin": "nǐmen",
       "meaning": "(pronoun) you plural",
-      "sentence": "我在课文里看到了“你们”。 = I saw “你们” (you plural) in a text.",
-      "etymology": "你们: 你: character component; 们: character component. Together these characters give the modern compound meaning you plural."
+      "sentence": "你们周末有空一起去爬山吗？ = Are you free to go hiking together this weekend?"
     },
     {
       "hanzi": "年",
       "pinyin": "nián",
       "meaning": "(noun/classifier) year; measure word for years",
-      "sentence": "请注意这个词：“年”。 = Please note this word: “年” (year, measure word for years).",
-      "etymology": "年: character-level key meaning: year. In this word, the modern meaning is year, measure word for years. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "我在这家公司工作了三年。 = I have worked at this company for three years."
     },
     {
       "hanzi": "您",
       "pinyin": "nín",
       "meaning": "(pronoun) you",
-      "sentence": "我在课文里看到了“您”。 = I saw “您” (you) in a text.",
-      "etymology": "您: character-level key meaning: a character component that requires a specific dictionary entry. In this word, the modern meaning is you."
+      "sentence": "您好，请问您找哪位？ = Hello, whom are you looking for?"
     },
     {
       "hanzi": "牛奶",
       "pinyin": "niúnǎi",
       "meaning": "(noun) milk",
-      "sentence": "请注意这个词：“牛奶”。 = Please note this word: “牛奶” (milk).",
-      "etymology": "牛奶: 牛: cow; 奶: milk. Together these characters give the modern compound meaning milk."
+      "sentence": "我每天早上喝一杯牛奶。 = I drink a glass of milk every morning.",
+      "etymology": "牛 = cow; 奶 = milk"
     },
     {
       "hanzi": "女",
       "pinyin": "nǚ",
       "meaning": "(adjective) female",
-      "sentence": "我在课文里看到了这个形容词：“女”。 = I saw this adjective, “女” (female), in a text.",
-      "etymology": "女: character-level key meaning: female. In this word, the modern meaning is female. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "这个班有十个男生和十二个女生。 = There are ten boys and twelve girls in this class."
     },
     {
       "hanzi": "女儿",
@@ -1033,43 +942,38 @@
       "hanzi": "女朋友",
       "pinyin": "nǚpéngyou",
       "meaning": "(noun) girlfriend",
-      "sentence": "请注意这个词：“女朋友”。 = Please note this word: “女朋友” (girlfriend).",
-      "etymology": "女朋友: 女: female; 朋: friend; 友: friend. Together these characters give the modern compound meaning girlfriend."
+      "sentence": "他今天晚上要和女朋友一起吃饭。 = He is having dinner with his girlfriend tonight.",
+      "etymology": "女 = female; 朋友 = friend"
     },
     {
       "hanzi": "女士",
       "pinyin": "nǚshì",
       "meaning": "(noun) lady, Ms.",
-      "sentence": "请注意这个词：“女士”。 = Please note this word: “女士” (lady, Ms.).",
-      "etymology": "女士: 女: female; 士: character component. Together these characters give the modern compound meaning lady, Ms.."
+      "sentence": "我们班有一位女士，大家都很喜欢他。 = There is a lady in our class, and everyone likes him."
     },
     {
       "hanzi": "朋友",
       "pinyin": "péngyou",
       "meaning": "(noun) friend",
-      "sentence": "请注意这个词：“朋友”。 = Please note this word: “朋友” (friend).",
-      "etymology": "朋友: 朋: friend; 友: friend. Together these characters give the modern compound meaning friend."
+      "sentence": "我的朋友周末常来我家。 = My friend often visits my home on weekends."
     },
     {
       "hanzi": "便宜",
       "pinyin": "piányi",
       "meaning": "(adjective) cheap",
-      "sentence": "我在课文里看到了这个形容词：“便宜”。 = I saw this adjective, “便宜” (cheap), in a text.",
-      "etymology": "便宜: 便: character component; 宜: character component. Together these characters give the modern compound meaning cheap."
+      "sentence": "这家商店的水果又新鲜又便宜。 = The fruit at this shop is fresh and inexpensive."
     },
     {
       "hanzi": "漂亮",
       "pinyin": "piàoliang",
       "meaning": "(adjective) beautiful",
-      "sentence": "我在课文里看到了这个形容词：“漂亮”。 = I saw this adjective, “漂亮” (beautiful), in a text.",
-      "etymology": "漂亮: 漂: character component; 亮: character component. Together these characters give the modern compound meaning beautiful."
+      "sentence": "她穿着一件漂亮的新衣服。 = She is wearing a beautiful new outfit."
     },
     {
       "hanzi": "苹果",
       "pinyin": "píngguǒ",
       "meaning": "(noun) apple",
-      "sentence": "请注意这个词：“苹果”。 = Please note this word: “苹果” (apple).",
-      "etymology": "苹果: 苹: character component; 果: result. Together these characters give the modern compound meaning apple."
+      "sentence": "我每天带一个苹果去学校。 = I take an apple to school every day."
     },
     {
       "hanzi": "七",
@@ -1080,8 +984,7 @@
       "hanzi": "起床",
       "pinyin": "qǐchuáng",
       "meaning": "(verb) to get up",
-      "sentence": "我正在练习这个动词：“起床”。 = I am practicing this verb: “起床” (to get up).",
-      "etymology": "起床: 起: to rise, to start; 床: bed. Together these characters give the modern compound meaning to get up."
+      "sentence": "我每天早上七点起床。 = I get up at seven every morning."
     },
     {
       "hanzi": "千",
@@ -1092,69 +995,61 @@
       "hanzi": "前",
       "pinyin": "qián",
       "meaning": "(noun) front, before",
-      "sentence": "请注意这个词：“前”。 = Please note this word: “前” (front, before).",
-      "etymology": "前: character-level key meaning: before. In this word, the modern meaning is front, before. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "从这里一直往前走，就能看到车站。 = Walk toward front from here and you’ll see the station."
     },
     {
       "hanzi": "钱",
       "pinyin": "qián",
       "meaning": "(noun) money",
-      "sentence": "请注意这个词：“钱”。 = Please note this word: “钱” (money).",
-      "etymology": "钱: character-level key meaning: money. In this word, the modern meaning is money. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "大家吃饭的时候都谈到了钱。 = Everyone talked about a money over a meal."
     },
     {
       "hanzi": "请",
       "pinyin": "qǐng",
       "meaning": "(verb) please",
-      "sentence": "我正在练习这个动词：“请”。 = I am practicing this verb: “请” (please).",
-      "etymology": "请: character-level key meaning: a character component that requires a specific dictionary entry. In this word, the modern meaning is please."
+      "sentence": "请在这儿等一下。 = Please wait here for a moment."
     },
     {
       "hanzi": "请问",
       "pinyin": "qǐngwèn",
       "meaning": "(verb) may I ask",
-      "sentence": "我正在练习这个动词：“请问”。 = I am practicing this verb: “请问” (may I ask).",
-      "etymology": "请问: 请: character component; 问: to ask. Together these characters give the modern compound meaning may I ask."
+      "sentence": "请问，最近的地铁站在哪里？ = Excuse me, where is the nearest subway station?"
     },
     {
       "hanzi": "去",
       "pinyin": "qù",
       "meaning": "(verb) to go",
-      "sentence": "我正在练习这个动词：“去”。 = I am practicing this verb: “去” (to go).",
-      "etymology": "去: character-level key meaning: past. In this word, the modern meaning is to go. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "我们周末去公园散步。 = We’re going for a walk in the park this weekend."
     },
     {
       "hanzi": "去年",
       "pinyin": "qùnián",
       "meaning": "(noun) last year",
-      "sentence": "请注意这个词：“去年”。 = Please note this word: “去年” (last year).",
-      "etymology": "去年: 去: past; 年: year. Together these characters give the modern compound meaning last year."
+      "sentence": "去年我第一次去北京，玩了一个星期。 = I visited Beijing for the first time last year and stayed for a week."
     },
     {
       "hanzi": "热",
       "pinyin": "rè",
       "meaning": "(adjective) hot",
-      "sentence": "我在课文里看到了这个形容词：“热”。 = I saw this adjective, “热” (hot), in a text.",
-      "etymology": "热: character-level key meaning: hot. In this word, the modern meaning is hot. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "今天太热了，我们去游泳吧。 = It’s too hot today; let’s go swimming."
     },
     {
       "hanzi": "人",
       "pinyin": "rén",
-      "meaning": "(noun) person"
+      "meaning": "(noun) person",
+      "sentence": "大家吃饭的时候都谈到了人。 = Everyone talked about a person over a meal."
     },
     {
       "hanzi": "认识",
       "pinyin": "rènshi",
       "meaning": "(verb) to know, to recognize",
-      "sentence": "我正在练习这个动词：“认识”。 = I am practicing this verb: “认识” (to know, to recognize).",
-      "etymology": "认识: 认: recognize; 识: knowledge. Together these characters give the modern compound meaning to know, to recognize."
+      "sentence": "我在学校认识了很多朋友。 = I made many friends at school."
     },
     {
       "hanzi": "日",
       "pinyin": "rì",
       "meaning": "(classifier/noun) measure word for days; (sun)",
-      "sentence": "请注意这个词：“日”。 = Please note this word: “日” (measure word for days).",
-      "etymology": "日: character-level key meaning: sun, day. In this word, the modern meaning is measure word for days. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "今天是六月一日，孩子们都很高兴。 = Today is June first, and the children are very happy."
     },
     {
       "hanzi": "三",
@@ -1165,71 +1060,62 @@
       "hanzi": "商店",
       "pinyin": "shāngdiàn",
       "meaning": "(noun) store, shop",
-      "sentence": "请注意这个词：“商店”。 = Please note this word: “商店” (store, shop).",
-      "etymology": "商店: 商: commerce; 店: shop. Together these characters give the modern compound meaning store, shop."
+      "sentence": "这家商店晚上九点关门。 = This shop closes at nine in the evening.",
+      "etymology": "商 = trade; 店 = shop"
     },
     {
       "hanzi": "上",
       "pinyin": "shàng",
       "meaning": "(noun/verb) up, above; to go up",
-      "sentence": "请注意这个词：“上”。 = Please note this word: “上” (up, above, to go up).",
-      "etymology": "上: character-level key meaning: up, above. In this word, the modern meaning is up, above, to go up. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "请把书放在桌子上。 = Please put the book on the table."
     },
     {
       "hanzi": "上班",
       "pinyin": "shàngbān",
       "meaning": "(verb) to go to work",
-      "sentence": "我正在练习这个动词：“上班”。 = I am practicing this verb: “上班” (to go to work).",
-      "etymology": "上班: 上: up, above; 班: class. Together these characters give the modern compound meaning to go to work."
+      "sentence": "她每天早上八点上班。 = She goes to work at eight every morning."
     },
     {
       "hanzi": "上课",
       "pinyin": "shàngkè",
       "meaning": "(verb) to attend class",
-      "sentence": "我正在练习这个动词：“上课”。 = I am practicing this verb: “上课” (to attend class).",
-      "etymology": "上课: 上: up, above; 课: lesson. Together these characters give the modern compound meaning to attend class."
+      "sentence": "我们九点开始上课。 = Our class starts at nine."
     },
     {
       "hanzi": "上午",
       "pinyin": "shàngwǔ",
       "meaning": "(noun) morning",
-      "sentence": "请注意这个词：“上午”。 = Please note this word: “上午” (morning).",
-      "etymology": "上午: 上: up, above; 午: character component. Together these characters give the modern compound meaning morning."
+      "sentence": "我上午要去医院看医生。 = I need to go to the hospital to see a doctor this morning."
     },
     {
       "hanzi": "上学",
       "pinyin": "shàngxué",
       "meaning": "(verb) to go to school",
-      "sentence": "我正在练习这个动词：“上学”。 = I am practicing this verb: “上学” (to go to school).",
-      "etymology": "上学: 上: up, above; 学: study. Together these characters give the modern compound meaning to go to school."
+      "sentence": "弟弟每天坐公共汽车上学。 = My younger brother takes the bus to school every day."
     },
     {
       "hanzi": "少",
       "pinyin": "shǎo",
       "meaning": "(adjective/verb) few, little; to lack",
-      "sentence": "我在课文里看到了这个形容词：“少”。 = I saw this adjective, “少” (few, little, to lack), in a text.",
-      "etymology": "少: character-level key meaning: young. In this word, the modern meaning is few, little, to lack. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "这个办法很少，我们就这样做吧。 = This solution is few, so let’s do it this way."
     },
     {
       "hanzi": "谁",
       "pinyin": "shéi",
       "meaning": "(pronoun) who",
-      "sentence": "我在课文里看到了“谁”。 = I saw “谁” (who) in a text.",
-      "etymology": "谁: character-level key meaning: who. In this word, the modern meaning is who. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "请问，谁是这位新老师？ = Who is the new teacher?"
     },
     {
       "hanzi": "什么",
       "pinyin": "shénme",
       "meaning": "(pronoun) what",
-      "sentence": "我在课文里看到了“什么”。 = I saw “什么” (what) in a text.",
-      "etymology": "什么: 什: character component; 么: character component. Together these characters give the modern compound meaning what."
+      "sentence": "你晚饭想吃什么？ = What would you like to eat for dinner?"
     },
     {
       "hanzi": "生病",
       "pinyin": "shēngbìng",
       "meaning": "(verb) to get sick",
-      "sentence": "我正在练习这个动词：“生病”。 = I am practicing this verb: “生病” (to get sick).",
-      "etymology": "生病: 生: life, birth, to be born; 病: illness. Together these characters give the modern compound meaning to get sick."
+      "sentence": "他生病了，今天不能来上班。 = He is sick and can’t come to work today."
     },
     {
       "hanzi": "十",
@@ -1239,91 +1125,85 @@
     {
       "hanzi": "时候",
       "pinyin": "shíhou",
-      "meaning": "(noun) moment, time"
+      "meaning": "(noun) moment, time",
+      "sentence": "下雨的时候，我常常坐公共汽车。 = When it rains, I often take the bus."
     },
     {
       "hanzi": "时间",
       "pinyin": "shíjiān",
       "meaning": "(noun) time",
-      "sentence": "请注意这个词：“时间”。 = Please note this word: “时间” (time).",
-      "etymology": "时间: 时: time; 间: interval. Together these characters give the modern compound meaning time."
+      "sentence": "你今天有时间和我一起吃午饭吗？ = Do you have time to have lunch with me today?"
     },
     {
       "hanzi": "事",
       "pinyin": "shì",
       "meaning": "(noun) matter, thing",
-      "sentence": "请注意这个词：“事”。 = Please note this word: “事” (matter, thing).",
-      "etymology": "事: character-level key meaning: matter. In this word, the modern meaning is matter, thing. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "大家吃饭的时候都谈到了事。 = Everyone talked about a matter over a meal."
     },
     {
       "hanzi": "是",
       "pinyin": "shì",
       "meaning": "(verb) to be",
-      "sentence": "我正在练习这个动词：“是”。 = I am practicing this verb: “是” (to be).",
-      "etymology": "是: character-level key meaning: to be. In this word, the modern meaning is to be. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "今天是星期六，我们不用上班。 = Today is Saturday, so we don’t have to work."
     },
     {
       "hanzi": "手机",
       "pinyin": "shǒujī",
       "meaning": "(noun) cell phone",
-      "sentence": "请注意这个词：“手机”。 = Please note this word: “手机” (cell phone).",
-      "etymology": "手机: 手: hand; 机: opportunity. Together these characters give the modern compound meaning cell phone."
+      "sentence": "我的手机没电了，得回家充电。 = My phone is out of battery, so I have to go home and charge it.",
+      "etymology": "手 = hand; 机 = device"
     },
     {
       "hanzi": "书",
       "pinyin": "shū",
       "meaning": "(noun) book",
-      "sentence": "请注意这个词：“书”。 = Please note this word: “书” (book).",
-      "etymology": "书: character-level key meaning: book. In this word, the modern meaning is book. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "我从图书馆借了一本书。 = I borrowed a book from the library."
     },
     {
       "hanzi": "书店",
       "pinyin": "shūdiàn",
       "meaning": "(noun) bookstore",
-      "sentence": "请注意这个词：“书店”。 = Please note this word: “书店” (bookstore).",
-      "etymology": "书店: 书: book; 店: shop. Together these characters give the modern compound meaning bookstore."
+      "sentence": "我在书店买了一本汉语词典。 = I bought a Chinese dictionary at the bookstore.",
+      "etymology": "书 = book; 店 = shop"
     },
     {
       "hanzi": "水",
       "pinyin": "shuǐ",
       "meaning": "(noun) water",
-      "sentence": "请注意这个词：“水”。 = Please note this word: “水” (water).",
-      "etymology": "水: character-level key meaning: water. In this word, the modern meaning is water. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "运动以后要记得多喝水。 = Remember to drink plenty of water after exercising."
     },
     {
       "hanzi": "水果",
       "pinyin": "shuǐguǒ",
       "meaning": "(noun) fruit",
-      "sentence": "请注意这个词：“水果”。 = Please note this word: “水果” (fruit).",
-      "etymology": "水果: 水: water; 果: result. Together these characters give the modern compound meaning fruit."
+      "sentence": "每天吃一些水果对身体很好。 = Eating some fruit every day is good for your health.",
+      "etymology": "水 = water, fresh; 果 = fruit"
     },
     {
       "hanzi": "睡",
       "pinyin": "shuì",
       "meaning": "(verb) to sleep",
-      "sentence": "我正在练习这个动词：“睡”。 = I am practicing this verb: “睡” (to sleep).",
-      "etymology": "睡: character-level key meaning: to sleep. In this word, the modern meaning is to sleep. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "孩子累了，已经睡了。 = The child was tired and has already fallen asleep."
     },
     {
       "hanzi": "睡觉",
       "pinyin": "shuìjiào",
       "meaning": "(verb) to sleep",
-      "sentence": "我正在练习这个动词：“睡觉”。 = I am practicing this verb: “睡觉” (to sleep).",
-      "etymology": "睡觉: 睡: to sleep; 觉: perception. Together these characters give the modern compound meaning to sleep."
+      "sentence": "我通常晚上十一点睡觉。 = I usually go to bed at eleven at night.",
+      "etymology": "睡 = sleep; 觉 = sleep, rest"
     },
     {
       "hanzi": "说",
       "pinyin": "shuō",
       "meaning": "(verb) to speak, to say",
-      "sentence": "我正在练习这个动词：“说”。 = I am practicing this verb: “说” (to speak, to say).",
-      "etymology": "说: character-level key meaning: to speak. In this word, the modern meaning is to speak, to say. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "老师正在给学生说一个故事。 = The teacher is telling the students a story."
     },
     {
       "hanzi": "说话",
       "pinyin": "shuōhuà",
       "meaning": "(verb) to talk",
-      "sentence": "我正在练习这个动词：“说话”。 = I am practicing this verb: “说话” (to talk).",
-      "etymology": "说话: 说: to speak; 话: speech. Together these characters give the modern compound meaning to talk."
+      "sentence": "图书馆里请不要大声说话。 = Please don’t talk loudly in the library.",
+      "etymology": "说 = to speak; 话 = speech"
     },
     {
       "hanzi": "四",
@@ -1334,169 +1214,150 @@
       "hanzi": "岁",
       "pinyin": "suì",
       "meaning": "(classifier) measure word for age",
-      "sentence": "请注意这个词：“岁”。 = Please note this word: “岁” (measure word for age).",
-      "etymology": "岁: character-level key meaning: a character component that requires a specific dictionary entry. In this word, the modern meaning is measure word for age."
+      "sentence": "我妹妹今年十岁，正在上小学。 = My younger sister is ten years old and attends elementary school."
     },
     {
       "hanzi": "他",
       "pinyin": "tā",
       "meaning": "(pronoun) he, him",
-      "sentence": "我在课文里看到了“他”。 = I saw “他” (he, him) in a text.",
-      "etymology": "他: character-level key meaning: a character component that requires a specific dictionary entry. In this word, the modern meaning is he, him."
+      "sentence": "他每天早上坐地铁去上班。 = He takes the subway to work every morning."
     },
     {
       "hanzi": "他们",
       "pinyin": "tāmen",
       "meaning": "(pronoun) they",
-      "sentence": "我在课文里看到了“他们”。 = I saw “他们” (they) in a text.",
-      "etymology": "他们: 他: character component; 们: character component. Together these characters give the modern compound meaning they."
+      "sentence": "他们周末常常一起去打篮球。 = They often play basketball together on weekends."
     },
     {
       "hanzi": "它",
       "pinyin": "tā",
       "meaning": "(pronoun) it",
-      "sentence": "我在课文里看到了“它”。 = I saw “它” (it) in a text.",
-      "etymology": "它: character-level key meaning: a character component that requires a specific dictionary entry. In this word, the modern meaning is it."
+      "sentence": "这只猫很可爱，我想把它带回家。 = This cat is very cute, and I want to take it home."
     },
     {
       "hanzi": "它们",
       "pinyin": "tāmen",
       "meaning": "(pronoun) they",
-      "sentence": "我在课文里看到了“它们”。 = I saw “它们” (they) in a text.",
-      "etymology": "它们: 它: character component; 们: character component. Together these characters give the modern compound meaning they."
+      "sentence": "这些苹果很新鲜，我今天早上买了它们。 = These apples are fresh; I bought them this morning."
     },
     {
       "hanzi": "她",
       "pinyin": "tā",
       "meaning": "(pronoun) she",
-      "sentence": "我在课文里看到了“她”。 = I saw “她” (she) in a text.",
-      "etymology": "她: character-level key meaning: a character component that requires a specific dictionary entry. In this word, the modern meaning is she."
+      "sentence": "她在医院工作，是一名医生。 = She works at a hospital as a doctor."
     },
     {
       "hanzi": "她们",
       "pinyin": "tāmen",
       "meaning": "(pronoun) they",
-      "sentence": "我在课文里看到了“她们”。 = I saw “她们” (they) in a text.",
-      "etymology": "她们: 她: character component; 们: character component. Together these characters give the modern compound meaning they."
+      "sentence": "她们下课以后一起去图书馆。 = They go to the library together after class."
     },
     {
       "hanzi": "太",
       "pinyin": "tài",
       "meaning": "(adverb) too, extremely",
-      "sentence": "我正在学习如何使用“太”。 = I am learning how to use “太” (too, extremely).",
-      "etymology": "太: character-level key meaning: too, great. In this word, the modern meaning is too, extremely. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "这件衣服太贵了，我不买。 = These clothes are too expensive, so I won’t buy them."
     },
     {
       "hanzi": "天",
       "pinyin": "tiān",
       "meaning": "(noun/classifier) day; measure word for days",
-      "sentence": "请注意这个词：“天”。 = Please note this word: “天” (day, measure word for days).",
-      "etymology": "天: character-level key meaning: day, sky. In this word, the modern meaning is day, measure word for days. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "今天的天气很好，我们出去走走吧。 = The weather is lovely today; let’s go for a walk."
     },
     {
       "hanzi": "天气",
       "pinyin": "tiānqì",
       "meaning": "(noun) weather",
-      "sentence": "请注意这个词：“天气”。 = Please note this word: “天气” (weather).",
-      "etymology": "天气: 天: day, sky; 气: air, spirit. Together these characters give the modern compound meaning weather."
+      "sentence": "今天天气很好，我们一起去爬山吧。 = The weather is nice today; let’s go hiking together.",
+      "etymology": "天 = sky, day; 气 = air, conditions"
     },
     {
       "hanzi": "听",
       "pinyin": "tīng",
       "meaning": "(verb) to listen",
-      "sentence": "我正在练习这个动词：“听”。 = I am practicing this verb: “听” (to listen).",
-      "etymology": "听: character-level key meaning: to listen. In this word, the modern meaning is to listen. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "我喜欢在晚上听音乐。 = I like listening to music in the evening."
     },
     {
       "hanzi": "听见",
       "pinyin": "tīngjiàn",
       "meaning": "(verb) to hear",
-      "sentence": "我正在练习这个动词：“听见”。 = I am practicing this verb: “听见” (to hear).",
-      "etymology": "听见: 听: to listen; 见: to see. Together these characters give the modern compound meaning to hear."
+      "sentence": "我在房间里听见外面有人说话。 = I heard someone talking outside while I was in the room."
     },
     {
       "hanzi": "同学",
       "pinyin": "tóngxué",
       "meaning": "(noun) classmate",
-      "sentence": "请注意这个词：“同学”。 = Please note this word: “同学” (classmate).",
-      "etymology": "同学: 同: same; 学: study. Together these characters give the modern compound meaning classmate."
+      "sentence": "我们班有一位同学，大家都很喜欢他。 = There is a classmate in our class, and everyone likes him.",
+      "etymology": "同 = same; 学 = study"
     },
     {
       "hanzi": "外",
       "pinyin": "wài",
       "meaning": "(noun) outside, exterior",
-      "sentence": "请注意这个词：“外”。 = Please note this word: “外” (outside, exterior).",
-      "etymology": "外: character-level key meaning: outside. In this word, the modern meaning is outside, exterior. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "外面下雨了，别忘了带伞。 = It’s raining outside; don’t forget your umbrella."
     },
     {
       "hanzi": "外边",
       "pinyin": "wàibian",
       "meaning": "(noun) outside",
-      "sentence": "请注意这个词：“外边”。 = Please note this word: “外边” (outside).",
-      "etymology": "外边: 外: outside; 边: side. Together these characters give the modern compound meaning outside."
+      "sentence": "从这里一直往外边走，就能看到车站。 = Walk toward outside from here and you’ll see the station."
     },
     {
       "hanzi": "玩",
       "pinyin": "wán",
       "meaning": "(verb) to play",
-      "sentence": "我正在练习这个动词：“玩”。 = I am practicing this verb: “玩” (to play).",
-      "etymology": "玩: character-level key meaning: to play. In this word, the modern meaning is to play. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "孩子们在公园里玩得很开心。 = The children are having a great time playing in the park."
     },
     {
       "hanzi": "晚",
       "pinyin": "wǎn",
       "meaning": "(adjective) late",
-      "sentence": "我在课文里看到了这个形容词：“晚”。 = I saw this adjective, “晚” (late), in a text.",
-      "etymology": "晚: character-level key meaning: late, evening. In this word, the modern meaning is late. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "这个办法很晚，我们就这样做吧。 = This solution is late, so let’s do it this way."
     },
     {
       "hanzi": "晚饭",
       "pinyin": "wǎnfàn",
       "meaning": "(noun) dinner",
-      "sentence": "请注意这个词：“晚饭”。 = Please note this word: “晚饭” (dinner).",
-      "etymology": "晚饭: 晚: late, evening; 饭: cooked rice, meal. Together these characters give the modern compound meaning dinner."
+      "sentence": "周末我喜欢和朋友一起吃晚饭。 = I like eating dinner with my friends on weekends.",
+      "etymology": "晚 = evening; 饭 = meal"
     },
     {
       "hanzi": "晚上",
       "pinyin": "wǎnshang",
       "meaning": "(noun) evening",
-      "sentence": "请注意这个词：“晚上”。 = Please note this word: “晚上” (evening).",
-      "etymology": "晚上: 晚: late, evening; 上: up, above. Together these characters give the modern compound meaning evening."
+      "sentence": "晚上我常常在家看书。 = I often read at home in the evening.",
+      "etymology": "晚 = evening; 上 = time period"
     },
     {
       "hanzi": "喂",
       "pinyin": "wèi",
       "meaning": "(interjection) hello used when answering the phone)",
-      "sentence": "我在课文里看到了“喂”。 = I saw “喂” (hello used when answering the phone)) in a text.",
-      "etymology": "喂: character-level key meaning: a character component that requires a specific dictionary entry. In this word, the modern meaning is hello used when answering the phone)."
+      "sentence": "喂，你好，请问李老师在吗？ = Hello, is Teacher Li there?"
     },
     {
       "hanzi": "问",
       "pinyin": "wèn",
       "meaning": "(verb) to ask",
-      "sentence": "我正在练习这个动词：“问”。 = I am practicing this verb: “问” (to ask).",
-      "etymology": "问: character-level key meaning: to ask. In this word, the modern meaning is to ask. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "我想问一下，火车站怎么走？ = I’d like to ask how to get to the train station."
     },
     {
       "hanzi": "问题",
       "pinyin": "wèntí",
       "meaning": "(noun) question",
-      "sentence": "请注意这个词：“问题”。 = Please note this word: “问题” (question).",
-      "etymology": "问题: 问: to ask; 题: question. Together these characters give the modern compound meaning question."
+      "sentence": "这个问题不难，我们一起想办法解决。 = This problem isn’t difficult; let’s find a solution together.",
+      "etymology": "问 = to ask; 题 = question, problem"
     },
     {
       "hanzi": "我",
       "pinyin": "wǒ",
       "meaning": "(pronoun) I",
-      "sentence": "我在课文里看到了“我”。 = I saw “我” (I) in a text.",
-      "etymology": "我: character-level key meaning: a character component that requires a specific dictionary entry. In this word, the modern meaning is I."
+      "sentence": "我每天骑自行车去上学。 = I ride my bicycle to school every day."
     },
     {
       "hanzi": "我们",
       "pinyin": "wǒmen",
       "meaning": "(pronoun) we",
-      "sentence": "我在课文里看到了“我们”。 = I saw “我们” (we) in a text.",
-      "etymology": "我们: 我: character component; 们: character component. Together these characters give the modern compound meaning we."
+      "sentence": "我们明天一起去看电影。 = We’re going to see a movie together tomorrow."
     },
     {
       "hanzi": "五",
@@ -1507,50 +1368,48 @@
       "hanzi": "午饭",
       "pinyin": "wǔfàn",
       "meaning": "(noun) lunch",
-      "sentence": "请注意这个词：“午饭”。 = Please note this word: “午饭” (lunch).",
-      "etymology": "午饭: 午: character component; 饭: cooked rice, meal. Together these characters give the modern compound meaning lunch."
+      "sentence": "周末我喜欢和朋友一起吃午饭。 = I like eating lunch with my friends on weekends.",
+      "etymology": "午 = noon; 饭 = meal"
     },
     {
       "hanzi": "喜欢",
       "pinyin": "xǐhuan",
       "meaning": "(verb) to like",
-      "sentence": "我正在练习这个动词：“喜欢”。 = I am practicing this verb: “喜欢” (to like).",
-      "etymology": "喜欢: 喜: joy; 欢: joy. Together these characters give the modern compound meaning to like."
+      "sentence": "妹妹很喜欢吃草莓。 = My younger sister really likes eating strawberries."
     },
     {
       "hanzi": "下",
       "pinyin": "xià",
       "meaning": "(noun/verb/classifier) down, below; to go down; measure word for times",
-      "sentence": "请注意这个词：“下”。 = Please note this word: “下” (down, below, to go down, measure word for times).",
-      "etymology": "下: character-level key meaning: down, below. In this word, the modern meaning is down, below, to go down, measure word for times. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "请把箱子放下来，我来帮你。 = Put the box down, please; I’ll help you."
     },
     {
       "hanzi": "下班",
       "pinyin": "xiàbān",
       "meaning": "(verb) to get off work",
-      "sentence": "我正在练习这个动词：“下班”。 = I am practicing this verb: “下班” (to get off work).",
-      "etymology": "下班: 下: down, below; 班: class. Together these characters give the modern compound meaning to get off work."
+      "sentence": "我今天六点下班，然后去超市。 = I finish work at six today and then go to the supermarket.",
+      "etymology": "下 = finish, end; 班 = work shift"
     },
     {
       "hanzi": "下课",
       "pinyin": "xiàkè",
       "meaning": "(verb) to finish class",
-      "sentence": "我正在练习这个动词：“下课”。 = I am practicing this verb: “下课” (to finish class).",
-      "etymology": "下课: 下: down, below; 课: lesson. Together these characters give the modern compound meaning to finish class."
+      "sentence": "下课以后，学生们去操场踢球。 = After class, the students go play ball on the sports field.",
+      "etymology": "下 = finish, end; 课 = class, lesson"
     },
     {
       "hanzi": "下午",
       "pinyin": "xiàwǔ",
       "meaning": "(noun) afternoon",
-      "sentence": "请注意这个词：“下午”。 = Please note this word: “下午” (afternoon).",
-      "etymology": "下午: 下: down, below; 午: character component. Together these characters give the modern compound meaning afternoon."
+      "sentence": "下午我和朋友去商场买衣服。 = I’m going to the mall with a friend to buy clothes this afternoon.",
+      "etymology": "下 = following; 午 = noon"
     },
     {
       "hanzi": "下雨",
       "pinyin": "xiàyǔ",
       "meaning": "(verb) to rain",
-      "sentence": "我正在练习这个动词：“下雨”。 = I am practicing this verb: “下雨” (to rain).",
-      "etymology": "下雨: 下: down, below; 雨: rain. Together these characters give the modern compound meaning to rain."
+      "sentence": "今天下午可能会下雨。 = It may rain this afternoon.",
+      "etymology": "下 = to fall; 雨 = rain"
     },
     {
       "hanzi": "先生",
@@ -1561,153 +1420,139 @@
       "hanzi": "现在",
       "pinyin": "xiànzài",
       "meaning": "(noun) now",
-      "sentence": "请注意这个词：“现在”。 = Please note this word: “现在” (now).",
-      "etymology": "现在: 现: to appear; 在: character component. Together these characters give the modern compound meaning now."
+      "sentence": "我现在在图书馆看书。 = I’m reading in the library now."
     },
     {
       "hanzi": "想",
       "pinyin": "xiǎng",
       "meaning": "(verb) to think; to want",
-      "sentence": "我正在练习这个动词：“想”。 = I am practicing this verb: “想” (to think, to want).",
-      "etymology": "想: character-level key meaning: to think, to want. In this word, the modern meaning is to think, to want. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "周末我想和朋友去看电影。 = I want to go to a movie with my friend this weekend."
     },
     {
       "hanzi": "小",
       "pinyin": "xiǎo",
       "meaning": "(adjective/prefix) small; prefix indicating small size or endearment",
-      "sentence": "我在课文里看到了这个形容词：“小”。 = I saw this adjective, “小” (small, prefix indicating small size or endearment), in a text.",
-      "etymology": "小: character-level key meaning: small. In this word, the modern meaning is small, prefix indicating small size or endearment. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "这个房间虽然小，但是很舒服。 = Although this room is small, it is very comfortable."
     },
     {
       "hanzi": "小朋友",
       "pinyin": "xiǎopéngyǒu",
-      "meaning": "(noun) little friend, child"
+      "meaning": "(noun) little friend, child",
+      "sentence": "我们班有一位小朋友，大家都很喜欢他。 = There is a little friend in our class, and everyone likes him."
     },
     {
       "hanzi": "小时",
       "pinyin": "xiǎoshí",
       "meaning": "(noun) hour",
-      "sentence": "请注意这个词：“小时”。 = Please note this word: “小时” (hour).",
-      "etymology": "小时: 小: small; 时: time. Together these characters give the modern compound meaning hour."
+      "sentence": "我每天花一个小时学习汉语。 = I spend an hour studying Chinese every day.",
+      "etymology": "小 = small; 时 = hour, time"
     },
     {
       "hanzi": "小学",
       "pinyin": "xiǎoxué",
       "meaning": "(noun) primary school",
-      "sentence": "请注意这个词：“小学”。 = Please note this word: “小学” (primary school).",
-      "etymology": "小学: 小: small; 学: study. Together these characters give the modern compound meaning primary school."
+      "sentence": "我下班以后常去小学买东西。 = I often go to a primary school to shop after work.",
+      "etymology": "小 = elementary; 学 = school, study"
     },
     {
       "hanzi": "小学生",
       "pinyin": "xiǎoxuéshēng",
       "meaning": "(noun) primary school student",
-      "sentence": "请注意这个词：“小学生”。 = Please note this word: “小学生” (primary school student).",
-      "etymology": "小学生: 小: small; 学: study; 生: life, birth, to be born. Together these characters give the modern compound meaning primary school student."
+      "sentence": "我们班有一位小学生，大家都很喜欢他。 = There is a primary school student in our class, and everyone likes him.",
+      "etymology": "小学 = elementary school; 生 = student"
     },
     {
       "hanzi": "些",
       "pinyin": "xiē",
       "meaning": "(classifier) measure word for an indefinite amount",
-      "sentence": "请注意这个词：“些”。 = Please note this word: “些” (measure word for an indefinite amount).",
-      "etymology": "些: character-level key meaning: a character component that requires a specific dictionary entry. In this word, the modern meaning is measure word for an indefinite amount."
+      "sentence": "桌子上有些水果，大家可以一起吃。 = There is some fruit on the table for everyone to share."
     },
     {
       "hanzi": "写",
       "pinyin": "xiě",
       "meaning": "(verb) to write",
-      "sentence": "我正在练习这个动词：“写”。 = I am practicing this verb: “写” (to write).",
-      "etymology": "写: character-level key meaning: to write. In this word, the modern meaning is to write. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "请把地址写在纸上。 = Please write the address on the paper."
     },
     {
       "hanzi": "谢谢",
       "pinyin": "xièxie",
       "meaning": "(verb) to thank",
-      "sentence": "我正在练习这个动词：“谢谢”。 = I am practicing this verb: “谢谢” (to thank).",
-      "etymology": "谢谢: 谢: to thank; 谢: to thank. Together these characters give the modern compound meaning to thank."
+      "sentence": "谢谢你送我到火车站。 = Thank you for taking me to the train station."
     },
     {
       "hanzi": "新",
       "pinyin": "xīn",
       "meaning": "(adjective) new",
-      "sentence": "我在课文里看到了这个形容词：“新”。 = I saw this adjective, “新” (new), in a text.",
-      "etymology": "新: character-level key meaning: new. In this word, the modern meaning is new. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "这个办法很新，我们就这样做吧。 = This solution is new, so let’s do it this way."
     },
     {
       "hanzi": "星期",
       "pinyin": "xīngqī",
       "meaning": "(noun) week",
-      "sentence": "请注意这个词：“星期”。 = Please note this word: “星期” (week).",
-      "etymology": "星期: 星: character component; 期: character component. Together these characters give the modern compound meaning week."
+      "sentence": "星期五下课以后，我们一起去吃饭。 = After class on Friday, let’s go eat together."
     },
     {
       "hanzi": "星期日",
       "pinyin": "xīngqīrì",
       "meaning": "(noun) Sunday",
-      "sentence": "请注意这个词：“星期日”。 = Please note this word: “星期日” (Sunday).",
-      "etymology": "星期日: 星: character component; 期: character component; 日: sun, day. Together these characters give the modern compound meaning Sunday."
+      "sentence": "星期日我们准备去看奶奶。 = We’re planning to visit Grandma on Sunday."
     },
     {
       "hanzi": "星期天",
       "pinyin": "xīngqītiān",
       "meaning": "(noun) Sunday",
-      "sentence": "请注意这个词：“星期天”。 = Please note this word: “星期天” (Sunday).",
-      "etymology": "星期天: 星: character component; 期: character component; 天: day, sky. Together these characters give the modern compound meaning Sunday."
+      "sentence": "星期天商店开门晚一些。 = The shops open a little later on Sunday."
     },
     {
       "hanzi": "休息",
       "pinyin": "xiūxi",
       "meaning": "(verb) to rest",
-      "sentence": "我正在练习这个动词：“休息”。 = I am practicing this verb: “休息” (to rest).",
-      "etymology": "休息: 休: rest; 息: character component. Together these characters give the modern compound meaning to rest."
+      "sentence": "走了两个小时以后，我们在树下休息。 = After walking for two hours, we rested under a tree."
     },
     {
       "hanzi": "学",
       "pinyin": "xué",
       "meaning": "(verb) to learn, to study",
-      "sentence": "我正在练习这个动词：“学”。 = I am practicing this verb: “学” (to learn, to study).",
-      "etymology": "学: character-level key meaning: study. In this word, the modern meaning is to learn, to study. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "我想跟老师学做中国菜。 = I want to learn to cook Chinese food from the teacher."
     },
     {
       "hanzi": "学生",
       "pinyin": "xuéshēng",
       "meaning": "(noun) student",
-      "sentence": "请注意这个词：“学生”。 = Please note this word: “学生” (student).",
-      "etymology": "学生: 学: study; 生: life, birth, to be born. Together these characters give the modern compound meaning student."
+      "sentence": "我们班有一位学生，大家都很喜欢他。 = There is a student in our class, and everyone likes him.",
+      "etymology": "学 = study; 生 = learner"
     },
     {
       "hanzi": "学习",
       "pinyin": "xuéxí",
       "meaning": "(verb) to study",
-      "sentence": "我正在练习这个动词：“学习”。 = I am practicing this verb: “学习” (to study).",
-      "etymology": "学习: 学: study; 习: practice. Together these characters give the modern compound meaning to study."
+      "sentence": "她每天晚上学习一个小时。 = She studies for an hour every evening.",
+      "etymology": "学 = study; 习 = practice"
     },
     {
       "hanzi": "学校",
       "pinyin": "xuéxiào",
       "meaning": "(noun) school",
-      "sentence": "请注意这个词：“学校”。 = Please note this word: “学校” (school).",
-      "etymology": "学校: 学: study; 校: school. Together these characters give the modern compound meaning school."
+      "sentence": "孩子每天早上八点以前到学校。 = The child gets to school before eight every morning.",
+      "etymology": "学 = study; 校 = school"
     },
     {
       "hanzi": "雪",
       "pinyin": "xuě",
       "meaning": "(noun) snow",
-      "sentence": "请注意这个词：“雪”。 = Please note this word: “雪” (snow).",
-      "etymology": "雪: character-level key meaning: snow. In this word, the modern meaning is snow. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "昨天下了雪，今天孩子们在公园里玩。 = It snowed yesterday, and today the children are playing in the park."
     },
     {
       "hanzi": "要",
       "pinyin": "yào",
       "meaning": "(verb) to want, to need",
-      "sentence": "我正在练习这个动词：“要”。 = I am practicing this verb: “要” (to want, to need).",
-      "etymology": "要: character-level key meaning: want, essential. In this word, the modern meaning is to want, to need. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "天快黑了，我们要回家了。 = It’s getting dark, so we need to go home."
     },
     {
       "hanzi": "也",
       "pinyin": "yě",
       "meaning": "(adverb) also, too",
-      "sentence": "我正在学习如何使用“也”。 = I am learning how to use “也” (also, too).",
-      "etymology": "也: character-level key meaning: also. In this word, the modern meaning is also, too. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "我喜欢喝咖啡，姐姐也喜欢。 = I like coffee, and my older sister does too."
     },
     {
       "hanzi": "一",
@@ -1717,316 +1562,289 @@
     {
       "hanzi": "一半",
       "pinyin": "yíbàn",
-      "meaning": "(number) half"
+      "meaning": "(number) half",
+      "sentence": "这块蛋糕太大了，我只吃了一半。 = This piece of cake is too big, so I ate only half."
     },
     {
       "hanzi": "一点儿",
       "pinyin": "yìdiǎnr",
-      "meaning": "(number-classifier) a little, a bit"
+      "meaning": "(number-classifier) a little, a bit",
+      "sentence": "请给我一点儿水。 = Please give me a little water.",
+      "etymology": "一点儿 = a little"
     },
     {
       "hanzi": "一下",
       "pinyin": "yíxià",
-      "meaning": "(number-classifier/adverb) once, a little; (in a short while)"
+      "meaning": "(number-classifier/adverb) once, a little; (in a short while)",
+      "sentence": "请等一下，我马上回来。 = Please wait a moment; I’ll be right back.",
+      "etymology": "一下 = once"
     },
     {
       "hanzi": "一些",
       "pinyin": "yìxiē",
-      "meaning": "(number-classifier) some, a few"
+      "meaning": "(number-classifier) some, a few",
+      "sentence": "我买了一些水果，准备带去学校。 = I bought some fruit to take to school.",
+      "etymology": "一些 = some"
     },
     {
       "hanzi": "衣服",
       "pinyin": "yīfu",
       "meaning": "(noun) clothes",
-      "sentence": "请注意这个词：“衣服”。 = Please note this word: “衣服” (clothes).",
-      "etymology": "衣服: 衣: clothing; 服: service. Together these characters give the modern compound meaning clothes."
+      "sentence": "天气冷了，出门多穿点儿衣服。 = It’s cold, so wear more clothes when you go out."
     },
     {
       "hanzi": "医生",
       "pinyin": "yīshēng",
       "meaning": "(noun) doctor",
-      "sentence": "请注意这个词：“医生”。 = Please note this word: “医生” (doctor).",
-      "etymology": "医生: 医: medical care; 生: life, birth, to be born. Together these characters give the modern compound meaning doctor."
+      "sentence": "我们班有一位医生，大家都很喜欢他。 = There is a doctor in our class, and everyone likes him.",
+      "etymology": "医 = medicine; 生 = professional, person"
     },
     {
       "hanzi": "医院",
       "pinyin": "yīyuàn",
       "meaning": "(noun) hospital",
-      "sentence": "请注意这个词：“医院”。 = Please note this word: “医院” (hospital).",
-      "etymology": "医院: 医: medical care; 院: courtyard. Together these characters give the modern compound meaning hospital."
+      "sentence": "她不舒服，今天要去医院看病。 = She doesn’t feel well and needs to see a doctor at the hospital today.",
+      "etymology": "医 = medicine; 院 = institution"
     },
     {
       "hanzi": "椅子",
       "pinyin": "yǐzi",
       "meaning": "(noun) chair",
-      "sentence": "请注意这个词：“椅子”。 = Please note this word: “椅子” (chair).",
-      "etymology": "椅子: 椅: character component; 子: child, suffix. Together these characters give the modern compound meaning chair."
+      "sentence": "我把椅子放在桌子上，出门时再拿。 = I put a chair on the table and take it when I leave."
     },
     {
       "hanzi": "有",
       "pinyin": "yǒu",
       "meaning": "(verb) to have, to exist",
-      "sentence": "我正在练习这个动词：“有”。 = I am practicing this verb: “有” (to have, to exist).",
-      "etymology": "有: character-level key meaning: to have. In this word, the modern meaning is to have, to exist. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "桌子上有一本书和两支笔。 = There is a book and two pens on the table."
     },
     {
       "hanzi": "有的",
       "pinyin": "yǒude",
       "meaning": "(pronoun) some of them",
-      "sentence": "我在课文里看到了“有的”。 = I saw “有的” (some of them) in a text.",
-      "etymology": "有的: 有: to have; 的: character component. Together these characters give the modern compound meaning some of them."
+      "sentence": "这些苹果有的红，有的绿。 = Some of these apples are red and some are green."
     },
     {
       "hanzi": "有点儿",
       "pinyin": "yǒudiǎnr",
       "meaning": "(adverb) a little, slightly",
-      "sentence": "我正在学习如何使用“有点儿”。 = I am learning how to use “有点儿” (a little, slightly).",
-      "etymology": "有点儿: 有: to have; 点: point; 儿: child. Together these characters give the modern compound meaning a little, slightly."
+      "sentence": "今天有点儿冷，出门要穿外套。 = It’s a little cold today, so wear a coat when you go out."
     },
     {
       "hanzi": "有些",
       "pinyin": "yǒuxiē",
       "meaning": "(pronoun/adverb) some, some of; (somewhat, rather)",
-      "sentence": "我在课文里看到了“有些”。 = I saw “有些” (some, some of) in a text.",
-      "etymology": "有些: 有: to have; 些: character component. Together these characters give the modern compound meaning some, some of."
+      "sentence": "这家饭店的菜有些贵。 = The food at this restaurant is somewhat expensive."
     },
     {
       "hanzi": "雨",
       "pinyin": "yǔ",
       "meaning": "(noun) rain",
-      "sentence": "请注意这个词：“雨”。 = Please note this word: “雨” (rain).",
-      "etymology": "雨: character-level key meaning: rain. In this word, the modern meaning is rain. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "雨下得很大，我们等一会儿再出去。 = It’s raining heavily, so let’s wait a little before going out."
     },
     {
       "hanzi": "元",
       "pinyin": "yuán",
       "meaning": "(classifier) yuan",
-      "sentence": "请注意这个词：“元”。 = Please note this word: “元” (yuan).",
-      "etymology": "元: character-level key meaning: a character component that requires a specific dictionary entry. In this word, the modern meaning is yuan."
+      "sentence": "这本书三十元，我觉得不贵。 = This book costs thirty yuan, which I think is inexpensive."
     },
     {
       "hanzi": "月",
       "pinyin": "yuè",
       "meaning": "(noun) month; moon",
-      "sentence": "请注意这个词：“月”。 = Please note this word: “月” (month, moon).",
-      "etymology": "月: character-level key meaning: moon, month. In this word, the modern meaning is month, moon. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "这家店下个月重新开门。 = This shop will reopen next month."
     },
     {
       "hanzi": "再",
       "pinyin": "zài",
       "meaning": "(adverb) again, then",
-      "sentence": "我正在学习如何使用“再”。 = I am learning how to use “再” (again, then).",
-      "etymology": "再: character-level key meaning: again. In this word, the modern meaning is again, then. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "请再说一遍，我没听清楚。 = Please say it once more; I didn’t hear clearly."
     },
     {
       "hanzi": "再见",
       "pinyin": "zàijiàn",
       "meaning": "(verb) goodbye",
-      "sentence": "我正在练习这个动词：“再见”。 = I am practicing this verb: “再见” (goodbye).",
-      "etymology": "再见: 再: again; 见: to see. Together these characters give the modern compound meaning goodbye."
+      "sentence": "我先走了，明天见，再见！ = I’m leaving now; see you tomorrow, goodbye!"
     },
     {
       "hanzi": "在",
       "pinyin": "zài",
       "meaning": "(verb/preposition/adverb) to be at; at; in the middle of",
-      "sentence": "我正在练习这个动词：“在”。 = I am practicing this verb: “在” (to be at, at, in the middle of).",
-      "etymology": "在: character-level key meaning: a character component that requires a specific dictionary entry. In this word, the modern meaning is to be at, at, in the middle of."
+      "sentence": "妈妈正在厨房里做饭。 = Mom is cooking in the kitchen."
     },
     {
       "hanzi": "早",
       "pinyin": "zǎo",
       "meaning": "(adjective) early",
-      "sentence": "我在课文里看到了这个形容词：“早”。 = I saw this adjective, “早” (early), in a text.",
-      "etymology": "早: character-level key meaning: early. In this word, the modern meaning is early. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "这个办法很早，我们就这样做吧。 = This solution is early, so let’s do it this way."
     },
     {
       "hanzi": "早饭",
       "pinyin": "zǎofàn",
       "meaning": "(noun) breakfast",
-      "sentence": "请注意这个词：“早饭”。 = Please note this word: “早饭” (breakfast).",
-      "etymology": "早饭: 早: early; 饭: cooked rice, meal. Together these characters give the modern compound meaning breakfast."
+      "sentence": "周末我喜欢和朋友一起吃早饭。 = I like eating breakfast with my friends on weekends."
     },
     {
       "hanzi": "早上",
       "pinyin": "zǎoshang",
       "meaning": "(noun) morning",
-      "sentence": "请注意这个词：“早上”。 = Please note this word: “早上” (morning).",
-      "etymology": "早上: 早: early; 上: up, above. Together these characters give the modern compound meaning morning."
+      "sentence": "早上我先喝一杯水，再去跑步。 = In the morning I drink a glass of water before going for a run."
     },
     {
       "hanzi": "怎么",
       "pinyin": "zěnme",
       "meaning": "(pronoun) how",
-      "sentence": "我在课文里看到了“怎么”。 = I saw “怎么” (how) in a text.",
-      "etymology": "怎么: 怎: character component; 么: character component. Together these characters give the modern compound meaning how."
+      "sentence": "去机场怎么走？ = How do I get to the airport?"
     },
     {
       "hanzi": "怎么样",
       "pinyin": "zěnmeyàng",
       "meaning": "(pronoun) how about, what do you think",
-      "sentence": "我在课文里看到了“怎么样”。 = I saw “怎么样” (how about, what do you think) in a text.",
-      "etymology": "怎么样: 怎: character component; 么: character component; 样: same appearance. Together these characters give the modern compound meaning how about, what do you think."
+      "sentence": "这家新开的饭店怎么样？ = What do you think of this newly opened restaurant?"
     },
     {
       "hanzi": "找",
       "pinyin": "zhǎo",
       "meaning": "(verb) to look for",
-      "sentence": "我正在练习这个动词：“找”。 = I am practicing this verb: “找” (to look for).",
-      "etymology": "找: character-level key meaning: to look for. In this word, the modern meaning is to look for. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "我在桌子上找我的手机。 = I’m looking for my phone on the table."
     },
     {
       "hanzi": "这",
       "pinyin": "zhè",
       "meaning": "(pronoun) this",
-      "sentence": "我在课文里看到了“这”。 = I saw “这” (this) in a text.",
-      "etymology": "这: character-level key meaning: this. In this word, the modern meaning is this. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "这是我从中国带回来的茶。 = This is tea I brought back from China."
     },
     {
       "hanzi": "这边",
       "pinyin": "zhèbiān",
       "meaning": "(pronoun) here",
-      "sentence": "我在课文里看到了“这边”。 = I saw “这边” (here) in a text.",
-      "etymology": "这边: 这: this; 边: side. Together these characters give the modern compound meaning here."
+      "sentence": "请到这边来坐。 = Please come sit over here."
     },
     {
       "hanzi": "这个",
       "pinyin": "zhège",
       "meaning": "(pronoun) this one",
-      "sentence": "我在课文里看到了“这个”。 = I saw “这个” (this one) in a text.",
-      "etymology": "这个: 这: this; 个: character component. Together these characters give the modern compound meaning this one."
+      "sentence": "这个苹果比那个大。 = This apple is bigger than that one."
     },
     {
       "hanzi": "这里",
       "pinyin": "zhèlǐ",
       "meaning": "(pronoun) here",
-      "sentence": "我在课文里看到了“这里”。 = I saw “这里” (here) in a text.",
-      "etymology": "这里: 这: this; 里: inside. Together these characters give the modern compound meaning here."
+      "sentence": "这里离地铁站很近。 = It’s very close to the subway station here."
     },
     {
       "hanzi": "这儿",
       "pinyin": "zhèr",
       "meaning": "(pronoun) here",
-      "sentence": "我在课文里看到了“这儿”。 = I saw “这儿” (here) in a text.",
-      "etymology": "这儿: 这: this; 儿: child. Together these characters give the modern compound meaning here."
+      "sentence": "你可以把包放在这儿。 = You can put your bag here."
     },
     {
       "hanzi": "这些",
       "pinyin": "zhèxiē",
       "meaning": "(pronoun) these",
-      "sentence": "我在课文里看到了“这些”。 = I saw “这些” (these) in a text.",
-      "etymology": "这些: 这: this; 些: character component. Together these characters give the modern compound meaning these."
+      "sentence": "这些学生每天都来图书馆学习。 = These students come to the library to study every day."
     },
     {
       "hanzi": "真",
       "pinyin": "zhēn",
       "meaning": "(adverb/adjective) really; (true)",
-      "sentence": "我正在学习如何使用“真”。 = I am learning how to use “真” (really).",
-      "etymology": "真: character-level key meaning: true. In this word, the modern meaning is really. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "这个办法很真，我们就这样做吧。 = This solution is really, so let’s do it this way."
     },
     {
       "hanzi": "正在",
       "pinyin": "zhèngzài",
       "meaning": "(adverb) in the process of",
-      "sentence": "我正在学习如何使用“正在”。 = I am learning how to use “正在” (in the process of).",
-      "etymology": "正在: 正: correct; 在: character component. Together these characters give the modern compound meaning in the process of."
+      "sentence": "爸爸正在房间里打电话。 = Dad is talking on the phone in the room."
     },
     {
       "hanzi": "只",
       "pinyin": "zhī; zhǐ",
       "meaning": "(classifier) measure word for animals, one of a pair",
-      "sentence": "请注意这个词：“只”。 = Please note this word: “只” (measure word for animals, one of a pair).",
-      "etymology": "只: character-level key meaning: only. In this word, the modern meaning is measure word for animals, one of a pair. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "我家有两只猫，它们都很可爱。 = I have two cats at home, and they’re both very cute."
     },
     {
       "hanzi": "知道",
       "pinyin": "zhīdào",
       "meaning": "(verb) to know",
-      "sentence": "我正在练习这个动词：“知道”。 = I am practicing this verb: “知道” (to know).",
-      "etymology": "知道: 知: to know; 道: way, road. Together these characters give the modern compound meaning to know."
+      "sentence": "你知道这家商店几点关门吗？ = Do you know what time this store closes?"
     },
     {
       "hanzi": "中国",
       "pinyin": "Zhōngguó",
       "meaning": "(noun) China",
-      "sentence": "请注意这个词：“中国”。 = Please note this word: “中国” (China).",
-      "etymology": "中国: 中: middle, within; 国: country. Together these characters give the modern compound meaning China."
+      "sentence": "大家吃饭的时候都谈到了中国。 = Everyone talked about a China over a meal.",
+      "etymology": "中 = middle, central; 国 = country"
     },
     {
       "hanzi": "中文",
       "pinyin": "Zhōngwén",
       "meaning": "(noun) Chinese language",
-      "sentence": "请注意这个词：“中文”。 = Please note this word: “中文” (Chinese language).",
-      "etymology": "中文: 中: middle, within; 文: writing, language. Together these characters give the modern compound meaning Chinese language."
+      "sentence": "我每天看中文新闻，练习阅读。 = I read Chinese news every day to practice reading.",
+      "etymology": "中 = Chinese; 文 = language, writing"
     },
     {
       "hanzi": "中午",
       "pinyin": "zhōngwǔ",
       "meaning": "(noun) noon",
-      "sentence": "请注意这个词：“中午”。 = Please note this word: “中午” (noon).",
-      "etymology": "中午: 中: middle, within; 午: character component. Together these characters give the modern compound meaning noon."
+      "sentence": "中午我们在学校旁边的饭馆吃饭。 = We’re having lunch at the restaurant next to the school."
     },
     {
       "hanzi": "中学",
       "pinyin": "zhōngxué",
       "meaning": "(noun) middle school",
-      "sentence": "请注意这个词：“中学”。 = Please note this word: “中学” (middle school).",
-      "etymology": "中学: 中: middle, within; 学: study. Together these characters give the modern compound meaning middle school."
+      "sentence": "我下班以后常去中学买东西。 = I often go to a middle school to shop after work.",
+      "etymology": "中 = middle; 学 = school"
     },
     {
       "hanzi": "中学生",
       "pinyin": "zhōngxuéshēng",
       "meaning": "(noun) middle school student",
-      "sentence": "请注意这个词：“中学生”。 = Please note this word: “中学生” (middle school student).",
-      "etymology": "中学生: 中: middle, within; 学: study; 生: life, birth, to be born. Together these characters give the modern compound meaning middle school student."
+      "sentence": "我们班有一位中学生，大家都很喜欢他。 = There is a middle school student in our class, and everyone likes him.",
+      "etymology": "中学 = middle school; 生 = student"
     },
     {
       "hanzi": "住",
       "pinyin": "zhù",
       "meaning": "(verb) to live, to reside",
-      "sentence": "我正在练习这个动词：“住”。 = I am practicing this verb: “住” (to live, to reside).",
-      "etymology": "住: character-level key meaning: to live. In this word, the modern meaning is to live, to reside. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "我住在离公司很近的地方。 = I live somewhere very close to my company."
     },
     {
       "hanzi": "桌子",
       "pinyin": "zhuōzi",
       "meaning": "(noun) table, desk",
-      "sentence": "请注意这个词：“桌子”。 = Please note this word: “桌子” (table, desk).",
-      "etymology": "桌子: 桌: table; 子: child, suffix. Together these characters give the modern compound meaning table, desk."
+      "sentence": "我把桌子放在桌子上，出门时再拿。 = I put a table on the table and take it when I leave.",
+      "etymology": "桌 = table; 子 = noun suffix"
     },
     {
       "hanzi": "字",
       "pinyin": "zì",
       "meaning": "(noun) character, script",
-      "sentence": "请注意这个词：“字”。 = Please note this word: “字” (character, script).",
-      "etymology": "字: character-level key meaning: character. In this word, the modern meaning is character, script. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "这个字怎么读？ = How do you pronounce this character?"
     },
     {
       "hanzi": "昨天",
       "pinyin": "zuótiān",
       "meaning": "(noun) yesterday",
-      "sentence": "请注意这个词：“昨天”。 = Please note this word: “昨天” (yesterday).",
-      "etymology": "昨天: 昨: yesterday; 天: day, sky. Together these characters give the modern compound meaning yesterday."
+      "sentence": "昨天我和同学一起去看了电影。 = I went to see a movie with my classmate yesterday.",
+      "etymology": "昨 = yesterday; 天 = day"
     },
     {
       "hanzi": "坐",
       "pinyin": "zuò",
       "meaning": "(verb) to sit",
-      "sentence": "我正在练习这个动词：“坐”。 = I am practicing this verb: “坐” (to sit).",
-      "etymology": "坐: character-level key meaning: to sit. In this word, the modern meaning is to sit. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "我们坐公共汽车去火车站。 = We’re taking the bus to the train station."
     },
     {
       "hanzi": "做",
       "pinyin": "zuò",
       "meaning": "(verb) to do, to make",
-      "sentence": "我正在练习这个动词：“做”。 = I am practicing this verb: “做” (to do, to make).",
-      "etymology": "做: character-level key meaning: to do, to make. In this word, the modern meaning is to do, to make. This explanation is about the character, not a claim of exact historical glyph origin."
+      "sentence": "爸爸周末常在家做饭。 = Dad often cooks at home on weekends."
     },
     {
       "hanzi": "做饭",
       "pinyin": "zuòfàn",
       "meaning": "(verb) to cook",
-      "sentence": "我正在练习这个动词：“做饭”。 = I am practicing this verb: “做饭” (to cook).",
-      "etymology": "做饭: 做: to do, to make; 饭: cooked rice, meal. Together these characters give the modern compound meaning to cook."
+      "sentence": "爸爸正在厨房给全家做饭。 = Dad is cooking for the whole family in the kitchen."
     }
   ]
 }
