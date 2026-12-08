@@ -4,6 +4,12 @@ const DEFAULT_DECKS_VERSION = 11;
 const cardEl = document.getElementById("card");
 const hanziEl = document.getElementById("hanzi");
 const hanziBackEl = document.getElementById("hanzi-back");
+const hanziPairEl = document.getElementById("hanzi-pair");
+const hanziPairSimplifiedEl = document.getElementById("hanzi-simplified");
+const hanziPairTraditionalEl = document.getElementById("hanzi-traditional");
+const hanziBackPairEl = document.getElementById("hanzi-back-pair");
+const hanziBackPairSimplifiedEl = document.getElementById("hanzi-back-simplified");
+const hanziBackPairTraditionalEl = document.getElementById("hanzi-back-traditional");
 const pinyinEl = document.getElementById("pinyin");
 const meaningEl = document.getElementById("meaning");
 const progressEl = document.getElementById("progress");
@@ -32,6 +38,7 @@ const sessionSizeInput = document.getElementById("session-size");
 const sessionModeButtons = [...document.querySelectorAll("[data-session-mode-option]")];
 const sessionSizeControl = document.getElementById("session-size-control");
 const autoplayButtons = [...document.querySelectorAll("[data-autoplay-option]")];
+const characterModeButtons = [...document.querySelectorAll("[data-character-mode-option]")];
 const themeButtons = [...document.querySelectorAll("[data-theme-option]")];
 const tabButtons = [...document.querySelectorAll('[role="tab"]')];
 const tabPanels = [...document.querySelectorAll('[role="tabpanel"]')];
@@ -163,6 +170,7 @@ function defaultStore() {
     sessionMode: "count",
     studyMode: "three",
     autoPlayPronunciation: true,
+    characterMode: "simplified",
     theme: "black",
     defaultDecksVersion: DEFAULT_DECKS_VERSION,
     decks: [
@@ -302,6 +310,9 @@ function normalizeStore(parsed) {
   normalized.studyAllDecks = normalized.studyAllDecks === true;
   normalized.studyMode = normalized.studyMode === "two" ? "two" : "three";
   normalized.autoPlayPronunciation = normalized.autoPlayPronunciation !== false;
+  normalized.characterMode = ["simplified", "traditional", "both"].includes(normalized.characterMode)
+    ? normalized.characterMode
+    : "simplified";
   normalized.theme = normalized.theme === "light" ? "light" : "black";
   normalized.decks = normalized.decks.map((deckItem) => {
     const normalizedDeck = { ...deckItem };
@@ -501,6 +512,7 @@ function mergeStores(cloudStore, localStore) {
   merged.sessionMode = local.sessionMode;
   merged.studyMode = local.studyMode;
   merged.autoPlayPronunciation = local.autoPlayPronunciation;
+  merged.characterMode = local.characterMode;
   merged.theme = local.theme;
   return normalizeStore(merged);
 }

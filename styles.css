@@ -148,6 +148,10 @@ body {
   background: var(--field-bg);
 }
 
+.theme-switch[data-character-mode-switch] {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
 .theme-option {
   min-width: 0;
   border: 0;
@@ -1085,6 +1089,13 @@ h2 {
   white-space: pre-wrap;
 }
 
+.card-tooltip-alternate {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+  white-space: pre-wrap;
+}
+
 .card-tooltip-source {
   margin-top: 8px;
   padding-top: 6px;
@@ -1357,6 +1368,62 @@ h2 {
 
 .hanzi-small {
   font-size: 4.2rem;
+}
+
+.hanzi-pair {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(4px, 1.5vw, 12px);
+  max-width: 100%;
+}
+
+.hanzi-pair[hidden] {
+  display: none;
+}
+
+.hanzi-pair-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+}
+
+.hanzi-pair-character {
+  font-size: clamp(3.5rem, 12vw, 5.5rem);
+  white-space: nowrap;
+}
+
+.hanzi-pair-multiple .hanzi-pair-character {
+  font-size: clamp(2.4rem, 9vw, 4.2rem);
+}
+
+.hanzi-pair-long .hanzi-pair-character {
+  font-size: clamp(1.8rem, 6vw, 3rem);
+}
+
+.hanzi-pair-back .hanzi-pair-character {
+  font-size: clamp(2.4rem, 8vw, 3.6rem);
+}
+
+.hanzi-pair-back.hanzi-pair-multiple .hanzi-pair-character {
+  font-size: clamp(1.8rem, 6vw, 2.6rem);
+}
+
+.hanzi-pair-back.hanzi-pair-long .hanzi-pair-character {
+  font-size: clamp(1.4rem, 4.5vw, 2rem);
+}
+
+.hanzi-pair-label {
+  color: var(--card-muted);
+  font-size: 0.72rem;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.hanzi-pair-divider {
+  color: var(--card-muted);
+  font-size: 1.5rem;
 }
 
 .hint,

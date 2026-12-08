@@ -1,4 +1,4 @@
-const CACHE_NAME = "chinese-flashcards-shell-v0.1.13";
+const CACHE_NAME = "chinese-flashcards-shell-v0.2.0";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -20,6 +20,7 @@ const APP_SHELL = [
   "./js/manage-deck.js",
   "./js/settings.js",
   "./js/study.js",
+  "./js/vendor/opencc-full.js",
 ];
 
 self.addEventListener("install", (event) => {

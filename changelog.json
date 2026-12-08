@@ -1,5 +1,11 @@
 [
   {
+    "version": "0.2.0",
+    "changes": [
+      "Choose Simplified, Traditional, or both for cards, example sentences, and etymology."
+    ]
+  },
+  {
     "version": "0.1.13",
     "changes": [
       "Sync study progress between signed-in devices.",

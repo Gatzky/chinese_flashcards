@@ -1,5 +1,31 @@
 let ratingFeedbackId = 0;
 const ratingFeedbackDuration = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 1 : 320;
+const simplifiedCharacterConverter = window.OpenCC.Converter({ from: "tw", to: "cn" });
+const traditionalCharacterConverter = window.OpenCC.Converter({ from: "cn", to: "tw" });
+
+function characterTextVariants(text) {
+  const simplified = simplifiedCharacterConverter(text);
+  const traditional = traditionalCharacterConverter(text);
+  return { simplified, traditional };
+}
+
+function renderHanzi(primary, pair, pairSimplified, pairTraditional, text) {
+  const variants = characterTextVariants(text);
+  const showPair = store.characterMode === "both" && variants.simplified !== variants.traditional;
+  primary.hidden = showPair;
+  pair.hidden = !showPair;
+  if (showPair) {
+    pairSimplified.textContent = variants.simplified;
+    pairTraditional.textContent = variants.traditional;
+    const characterCount = Array.from(variants.simplified).length;
+    pair.classList.toggle("hanzi-pair-multiple", characterCount > 1);
+    pair.classList.toggle("hanzi-pair-long", characterCount > 2);
+  } else {
+    primary.textContent = store.characterMode === "traditional"
+      ? variants.traditional
+      : variants.simplified;
+  }
+}
 
 function shuffle(items) {
   const copy = [...items];
@@ -68,8 +94,17 @@ function renderCardTooltip(tooltip, content, source) {
   if (content) {
     const text = document.createElement("div");
     text.className = "card-tooltip-content";
-    text.textContent = content;
+    const variants = characterTextVariants(content);
+    text.textContent = store.characterMode === "traditional"
+      ? variants.traditional
+      : variants.simplified;
     tooltip.appendChild(text);
+    if (store.characterMode === "both" && variants.simplified !== variants.traditional) {
+      const alternate = document.createElement("div");
+      alternate.className = "card-tooltip-alternate";
+      alternate.textContent = `Traditional: ${variants.traditional}`;
+      tooltip.appendChild(alternate);
+    }
   }
   if (!source) return;
 
@@ -143,8 +178,8 @@ function renderCard() {
   detailsEl.hidden = true;
 
   if (!deck.length) {
-    hanziEl.textContent = "空";
-    hanziBackEl.textContent = "空";
+    renderHanzi(hanziEl, hanziPairEl, hanziPairSimplifiedEl, hanziPairTraditionalEl, "空");
+    renderHanzi(hanziBackEl, hanziBackPairEl, hanziBackPairSimplifiedEl, hanziBackPairTraditionalEl, "空");
     pinyinEl.textContent = "";
     meaningEl.textContent = "This deck is empty";
     frontHint.textContent = "Import a .json file to add cards";
@@ -164,8 +199,8 @@ function renderCard() {
   const card = currentCard();
   updateCardTools(card);
   cardEl.disabled = false;
-  hanziEl.textContent = card.hanzi;
-  hanziBackEl.textContent = card.hanzi;
+  renderHanzi(hanziEl, hanziPairEl, hanziPairSimplifiedEl, hanziPairTraditionalEl, card.hanzi);
+  renderHanzi(hanziBackEl, hanziBackPairEl, hanziBackPairSimplifiedEl, hanziBackPairTraditionalEl, card.hanzi);
   pinyinEl.textContent = card.pinyin;
   meaningEl.textContent = card.meaning;
   pinyinEl.hidden = true;

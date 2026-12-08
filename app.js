@@ -80,6 +80,7 @@ try {
   await loadChangelog();
   await Promise.all(views.map(loadView));
   for (const script of [
+    "js/vendor/opencc-full.js",
     "js/core.js",
     "js/study.js",
     "js/manage-deck.js",

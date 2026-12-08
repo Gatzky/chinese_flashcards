@@ -66,6 +66,16 @@ autoplayButtons.forEach((button) => {
   });
 });
 
+characterModeButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    const option = button.dataset.characterModeOption;
+    store.characterMode = ["traditional", "both"].includes(option) ? option : "simplified";
+    applyCharacterMode();
+    saveStore();
+    startActiveDeck();
+  });
+});
+
 themeButtons.forEach((button) => {
   button.addEventListener("click", () => {
     store.theme = button.dataset.themeOption === "light" ? "light" : "black";
@@ -90,5 +100,11 @@ function applyStudyMode() {
 function applyAutoPlaySetting() {
   autoplayButtons.forEach((button) => {
     button.setAttribute("aria-pressed", String((button.dataset.autoplayOption === "on") === store.autoPlayPronunciation));
+  });
+}
+
+function applyCharacterMode() {
+  characterModeButtons.forEach((button) => {
+    button.setAttribute("aria-pressed", String(button.dataset.characterModeOption === store.characterMode));
   });
 }

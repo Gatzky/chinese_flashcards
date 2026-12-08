@@ -130,5 +130,6 @@ updateAccountView(null);
 applyStudyMode();
 applyTheme();
 applyAutoPlaySetting();
+applyCharacterMode();
 startActiveDeck();
 void initializeFirebase();

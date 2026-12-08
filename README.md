@@ -34,6 +34,8 @@ Choose the elegant black or light color theme in Settings. The selection is save
 
 After the first successful online visit, the app shell and HSK decks are cached for offline use. Study progress is saved locally, and signed-in accounts use Firestore's persistent cache to sync queued changes when the connection returns or the app is brought back to the foreground. Offline app caching requires HTTPS (GitHub Pages provides it) or localhost; sign in online at least once on each device first.
 
+Choose Simplified, Traditional, or both in Settings to change the characters shown on flashcards, in example sentences, and in etymologies. Conversion runs locally with bundled OpenCC-js; license notices are in [licenses](./licenses/).
+
 ## Run Locally
 
 Serve the folder locally (needed for Firebase authentication):
