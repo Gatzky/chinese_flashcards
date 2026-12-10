@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.2.1",
+    "changes": [
+      "Keep offline study progress changes queued for sync when the connection returns.",
+      "Refresh HSK 1-3 content in existing decks without resetting study progress."
+    ]
+  },
+  {
     "version": "0.2.0",
     "changes": [
       "Choose Simplified, Traditional, or both for cards, example sentences, and etymology."

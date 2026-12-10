@@ -5,3101 +5,3101 @@
     {
       "hanzi": "阿姨",
       "pinyin": "āyí",
-      "meaning": "(noun) aunt"
+      "meaning": "(noun) aunt | (rzecz.) ciocia"
     },
     {
       "hanzi": "矮",
       "pinyin": "ǎi",
-      "meaning": "(adjective) short",
-      "sentence": "我比哥哥矮一点儿。 = I’m a little shorter than my older brother."
+      "meaning": "(adjective) short | (przym.) niski",
+      "sentence": "我比哥哥矮。 = I am shorter than my older brother. || Jestem niższy niż mój starszy brat."
     },
     {
       "hanzi": "爱人",
       "pinyin": "àiren",
-      "meaning": "(noun) spouse"
+      "meaning": "(noun) spouse | (rzecz.) małżonek; małżonka"
     },
     {
       "hanzi": "安静",
       "pinyin": "ānjìng",
-      "meaning": "(adjective) quiet",
-      "sentence": "这个办法很安静，我们就这样做吧。 = This solution is quiet, so let’s do it this way.",
-      "etymology": "安 = peaceful; 静 = quiet"
+      "meaning": "(adjective) quiet | (przym.) cichy; spokojny",
+      "sentence": "教室里很安静。 = The classroom is quiet. || W klasie jest cicho.",
+      "etymology": "安 = peaceful; 静 = quiet || 安 = spokojny; 静 = cichy"
     },
     {
       "hanzi": "安全",
       "pinyin": "ānquán",
-      "meaning": "(adjective) safe",
-      "sentence": "这个办法很安全，我们就这样做吧。 = This solution is safe, so let’s do it this way.",
-      "etymology": "安 = safe, at ease; 全 = whole, complete"
+      "meaning": "(adjective) safe | (przym.) bezpieczny",
+      "sentence": "这里很安全。 = It is safe here. || Tu jest bezpiecznie.",
+      "etymology": "安 = safe, at ease; 全 = whole, complete || 安 = bezpieczny, spokojny; 全 = cały, kompletny"
     },
     {
       "hanzi": "把",
       "pinyin": "bǎ",
-      "meaning": "(classifier/preposition) measure word for objects with handles; particle for object-fronting",
-      "sentence": "请把门关上，外面有点儿冷。 = Please close the door; it’s a little cold outside."
+      "meaning": "(classifier/preposition) measure word for objects with handles; object-fronting particle | (klasyf./przyim.) klasyfikator przedmiotów z uchwytem; partykuła przesuwająca dopełnienie",
+      "sentence": "请把门关上。 = Please close the door. || Proszę zamknąć drzwi."
     },
     {
       "hanzi": "班级",
       "pinyin": "bānjí",
-      "meaning": "(noun) class, grade",
-      "sentence": "我们班级下星期要参加运动会。 = Our class is taking part in the sports meet next week.",
-      "etymology": "班 = class; 级 = grade, level"
+      "meaning": "(noun) class, grade | (rzecz.) klasa; stopień",
+      "sentence": "我们班有二十个学生。 = There are twenty students in our class. || W naszej klasie jest dwudziestu uczniów.",
+      "etymology": "班 = class; 级 = grade, level || 班 = klasa; 级 = stopień, poziom"
     },
     {
       "hanzi": "搬",
       "pinyin": "bān",
-      "meaning": "(verb) to move, to carry",
-      "sentence": "他决定明天搬，今天先做好准备。 = He has decided to move tomorrow and is getting ready today."
+      "meaning": "(verb) to move, to carry | (czas.) przenosić; przeprowadzać",
+      "sentence": "我想搬这张桌子。 = I want to move this table. || Chcę przenieść ten stół."
     },
     {
       "hanzi": "搬家",
       "pinyin": "bānjiā",
-      "meaning": "(verb) to move house",
-      "sentence": "他决定明天搬家，今天先做好准备。 = He has decided to move house tomorrow and is getting ready today.",
-      "etymology": "搬 = to move; 家 = home"
+      "meaning": "(verb) to move house | (czas.) przeprowadzać się",
+      "sentence": "我明天搬家。 = I move house tomorrow. || Jutro się przeprowadzam.",
+      "etymology": "搬 = to move; 家 = home || 搬 = przenosić; 家 = dom"
     },
     {
       "hanzi": "办",
       "pinyin": "bàn",
-      "meaning": "(verb) to do, to handle",
-      "sentence": "他决定明天办，今天先做好准备。 = He has decided to do tomorrow and is getting ready today."
+      "meaning": "(verb) to do, to handle | (czas.) załatwiać; robić",
+      "sentence": "我要办一件事。 = I need to handle a matter. || Muszę załatwić pewną sprawę."
     },
     {
       "hanzi": "办法",
       "pinyin": "bànfǎ",
-      "meaning": "(noun) way, solution",
-      "sentence": "我们想了一个办法，很快就解决了问题。 = We came up with a solution and quickly solved the problem.",
-      "etymology": "办 = to handle; 法 = method, way"
+      "meaning": "(noun) way, solution | (rzecz.) sposób; rozwiązanie",
+      "sentence": "这是一个好办法。 = This is a good solution. || To dobry sposób.",
+      "etymology": "办 = to handle; 法 = method, way || 办 = załatwiać; 法 = metoda, sposób"
     },
     {
       "hanzi": "办公室",
       "pinyin": "bàngōngshì",
-      "meaning": "(noun) office",
-      "sentence": "经理现在在办公室开会。 = The manager is in the office meeting right now.",
-      "etymology": "办公 = office work; 室 = room"
+      "meaning": "(noun) office | (rzecz.) biuro",
+      "sentence": "他在办公室。 = He is in the office. || On jest w biurze.",
+      "etymology": "办公 = office work; 室 = room || 办公 = praca biurowa; 室 = pokój"
     },
     {
       "hanzi": "半天",
       "pinyin": "bàntiān",
-      "meaning": "(number-classifier) half a day, a long time",
-      "sentence": "我找了半天，才在桌子下面找到钥匙。 = I searched for a long time before finding the keys under the table.",
-      "etymology": "半天 = half a day"
+      "meaning": "(number-classifier) half a day; a long time | (licz./klasyf.) pół dnia; długo",
+      "sentence": "我等了半天。 = I waited a long time. || Czekałem/czekałam długo.",
+      "etymology": "半天 = half a day || 半天 = pół dnia"
     },
     {
       "hanzi": "帮助",
       "pinyin": "bāngzhù",
-      "meaning": "(verb) help",
-      "sentence": "他决定明天帮助，今天先做好准备。 = He has decided to help tomorrow and is getting ready today."
+      "meaning": "(verb) to help | (czas.) pomagać",
+      "sentence": "谢谢你的帮助。 = Thank you for your help. || Dziękuję za pomoc."
     },
     {
       "hanzi": "饱",
       "pinyin": "bǎo",
-      "meaning": "(adjective) full",
-      "sentence": "听到这个消息以后，我觉得很饱。 = I felt full after hearing the news."
+      "meaning": "(adjective) full | (przym.) najedzony; pełny",
+      "sentence": "我吃饱了。 = I am full. || Jestem najedzony/najedzona."
     },
     {
       "hanzi": "报纸",
       "pinyin": "bàozhǐ",
-      "meaning": "(noun) newspaper",
-      "sentence": "爷爷每天早上都看报纸。 = Grandpa reads the newspaper every morning.",
-      "etymology": "报 = news, report; 纸 = paper"
+      "meaning": "(noun) newspaper | (rzecz.) gazeta",
+      "sentence": "爷爷看报纸。 = Grandpa reads the newspaper. || Dziadek czyta gazetę.",
+      "etymology": "报 = news, report; 纸 = paper || 报 = wiadomości, doniesienie; 纸 = papier"
     },
     {
       "hanzi": "北",
       "pinyin": "běi",
-      "meaning": "(noun) north",
-      "sentence": "冬天北方的天气很冷。 = The weather in the north is very cold in winter."
+      "meaning": "(noun) north | (rzecz.) północ",
+      "sentence": "北边很冷。 = The north is cold. || Północ jest zimna."
     },
     {
       "hanzi": "北方",
       "pinyin": "běifāng",
-      "meaning": "(noun) north",
-      "sentence": "北方冬天常常下雪。 = It often snows in the north in winter.",
-      "etymology": "北 = north; 方 = direction, region"
+      "meaning": "(noun) north | (rzecz.) północ; północny region",
+      "sentence": "北方冬天下雪。 = It snows in the north in winter. || Na północy zimą pada śnieg.",
+      "etymology": "北 = north; 方 = direction, region || 北 = północ; 方 = kierunek, region"
     },
     {
       "hanzi": "被",
       "pinyin": "bèi",
-      "meaning": "(preposition) by",
-      "sentence": "我的自行车被风吹倒了。 = My bicycle was blown over by the wind."
+      "meaning": "(preposition) by | (przyim.) przez",
+      "sentence": "门被风吹开了。 = The door was blown open by the wind. || Drzwi zostały otwarte przez wiatr."
     },
     {
       "hanzi": "比较",
       "pinyin": "bǐjiào",
-      "meaning": "(verb/preposition/adverb) to compare; quite, relatively; than",
-      "sentence": "这家饭店比较安静，适合聊天。 = This restaurant is relatively quiet and good for a chat.",
-      "etymology": "比较 = compare"
+      "meaning": "(verb/preposition/adverb) to compare; quite, relatively; than | (czas./przyim./przysł.) porównywać; całkiem, stosunkowo; niż",
+      "sentence": "这个比较好。 = This one is relatively good. || Ten jest całkiem dobry.",
+      "etymology": "比较 = compare || 比较 = porównywać"
     },
     {
       "hanzi": "比如",
       "pinyin": "bǐrú",
-      "meaning": "(verb) for example",
-      "sentence": "我喜欢很多运动，比如跑步和游泳。 = I enjoy many sports, such as running and swimming."
+      "meaning": "(verb) for example | (czas.) na przykład",
+      "sentence": "我喜欢水果，比如苹果。 = I like fruit, for example apples. || Lubię owoce, na przykład jabłka."
     },
     {
       "hanzi": "比赛",
       "pinyin": "bǐsài",
-      "meaning": "(verb/noun) to compete; game, match",
-      "sentence": "我们学校的篮球队赢了比赛。 = Our school’s basketball team won the game.",
-      "etymology": "比 = to compete; 赛 = contest"
+      "meaning": "(verb/noun) to compete; game, match | (czas./rzecz.) rywalizować; zawody, mecz",
+      "sentence": "比赛开始了。 = The match started. || Mecz się zaczął.",
+      "etymology": "比 = to compete; 赛 = contest || 比 = rywalizować; 赛 = konkurs, zawody"
     },
     {
       "hanzi": "笔记",
       "pinyin": "bǐjì",
-      "meaning": "(noun) notes",
-      "sentence": "上课时她认真地做笔记。 = She takes careful notes in class."
+      "meaning": "(noun) notes | (rzecz.) notatki",
+      "sentence": "我做笔记。 = I take notes. || Robię notatki."
     },
     {
       "hanzi": "笔记本",
       "pinyin": "bǐjìběn",
-      "meaning": "(noun) notebook",
-      "sentence": "我把今天的作业写在笔记本上。 = I wrote today’s homework in my notebook.",
-      "etymology": "笔 = pen; 记本 = record book"
+      "meaning": "(noun) notebook | (rzecz.) zeszyt; notebook",
+      "sentence": "这是我的笔记本。 = This is my notebook. || To mój zeszyt.",
+      "etymology": "笔 = pen; 记本 = record book || 笔 = pióro; 记本 = książka do zapisków"
     },
     {
       "hanzi": "必须",
       "pinyin": "bìxū",
-      "meaning": "(adverb) must",
-      "sentence": "我们先把这件事说清楚，再用必须造句。 = Let’s clarify this matter first, then make a sentence using must."
+      "meaning": "(adverb) must | (przysł.) musieć; koniecznie",
+      "sentence": "我必须回家。 = I must go home. || Muszę wrócić do domu."
     },
     {
       "hanzi": "变",
       "pinyin": "biàn",
-      "meaning": "(verb) to change, to become",
-      "sentence": "他决定明天变，今天先做好准备。 = He has decided to change tomorrow and is getting ready today."
+      "meaning": "(verb) to change, to become | (czas.) zmieniać się; stawać się",
+      "sentence": "天气变了。 = The weather changed. || Pogoda się zmieniła."
     },
     {
       "hanzi": "变成",
       "pinyin": "biànchéng",
-      "meaning": "(verb) to become, to turn into",
-      "sentence": "他决定明天变成，今天先做好准备。 = He has decided to become tomorrow and is getting ready today."
+      "meaning": "(verb) to become, to turn into | (czas.) stawać się; zamieniać się w",
+      "sentence": "水变成了冰。 = Water turned into ice. || Woda zamieniła się w lód."
     },
     {
       "hanzi": "变化",
       "pinyin": "biànhuà",
-      "meaning": "(verb/noun) to change; change",
-      "sentence": "这几年这座城市变化很大。 = This city has changed a lot in the past few years."
+      "meaning": "(verb/noun) to change; change | (czas./rzecz.) zmieniać się; zmiana",
+      "sentence": "这里变化很大。 = There have been big changes here. || Tutaj zaszły duże zmiany."
     },
     {
       "hanzi": "遍",
       "pinyin": "biàn",
-      "meaning": "(classifier) measure word for actions",
-      "sentence": "请把这篇课文再读一遍。 = Please read this text one more time."
+      "meaning": "(classifier) measure word for actions | (klasyf.) raz; klasyfikator czynności",
+      "sentence": "请再读一遍。 = Please read it again. || Proszę przeczytać jeszcze raz."
     },
     {
       "hanzi": "表演",
       "pinyin": "biǎoyǎn",
-      "meaning": "(verb) to perform, to act",
-      "sentence": "他决定明天表演，今天先做好准备。 = He has decided to perform tomorrow and is getting ready today."
+      "meaning": "(verb) to perform, to act | (czas.) występować; grać",
+      "sentence": "她表演得很好。 = She performed very well. || Ona wystąpiła bardzo dobrze."
     },
     {
       "hanzi": "别的",
       "pinyin": "biéde",
-      "meaning": "(pronoun) other",
-      "sentence": "这件衣服太贵了，我们看看别的吧。 = These clothes are too expensive; let’s look at something else."
+      "meaning": "(pronoun) other | (zaim.) inny; inne",
+      "sentence": "我要别的。 = I want something else. || Chcę coś innego."
     },
     {
       "hanzi": "别人",
       "pinyin": "biérén",
-      "meaning": "(pronoun) other people",
-      "sentence": "不要打断别人说话。 = Don’t interrupt other people when they are speaking."
+      "meaning": "(pronoun) other people | (zaim.) inni; inne osoby",
+      "sentence": "不要打扰别人。 = Don’t disturb others. || Nie przeszkadzaj innym."
     },
     {
       "hanzi": "宾馆",
       "pinyin": "bīnguǎn",
-      "meaning": "(noun) hotel",
-      "sentence": "我们在火车站附近找了一家宾馆。 = We found a hotel near the train station."
+      "meaning": "(noun) hotel | (rzecz.) hotel",
+      "sentence": "我住在宾馆。 = I stay at a hotel. || Mieszkam w hotelu."
     },
     {
       "hanzi": "冰",
       "pinyin": "bīng",
-      "meaning": "(noun/verb) ice; (to freeze)",
-      "sentence": "他决定明天冰，今天先做好准备。 = He has decided to ice tomorrow and is getting ready today."
+      "meaning": "(noun/verb) ice; to freeze | (rzecz./czas.) lód; zamrażać",
+      "sentence": "水变成了冰。 = Water turned into ice. || Woda zamieniła się w lód."
     },
     {
       "hanzi": "冰激凌",
       "pinyin": "bīngjīlíng",
-      "meaning": "(noun) ice cream",
-      "sentence": "天气热的时候，孩子们喜欢吃冰激凌。 = When it’s hot, children like eating ice cream."
+      "meaning": "(noun) ice cream | (rzecz.) lody",
+      "sentence": "孩子吃冰激凌。 = The child eats ice cream. || Dziecko je lody."
     },
     {
       "hanzi": "冰箱",
       "pinyin": "bīngxiāng",
-      "meaning": "(noun) refrigerator",
-      "sentence": "大家吃饭的时候都谈到了冰箱。 = Everyone talked about a refrigerator over a meal.",
-      "etymology": "冰 = ice, cold; 箱 = box, cabinet"
+      "meaning": "(noun) refrigerator | (rzecz.) lodówka",
+      "sentence": "牛奶在冰箱里。 = The milk is in the fridge. || Mleko jest w lodówce.",
+      "etymology": "冰 = ice, cold; 箱 = box, cabinet || 冰 = lód, zimno; 箱 = skrzynia, szafa"
     },
     {
       "hanzi": "病人",
       "pinyin": "bìngrén",
-      "meaning": "(noun) patient",
-      "sentence": "我们班有一位病人，大家都很喜欢他。 = There is a patient in our class, and everyone likes him.",
-      "etymology": "病 = illness; 人 = person"
+      "meaning": "(noun) patient | (rzecz.) pacjent; chory",
+      "sentence": "病人需要休息。 = The patient needs rest. || Pacjent potrzebuje odpoczynku.",
+      "etymology": "病 = illness; 人 = person || 病 = choroba; 人 = osoba"
     },
     {
       "hanzi": "不但",
       "pinyin": "búdàn",
-      "meaning": "(conjunction) not only",
-      "sentence": "他不但会说汉语，而且会说英语。 = He can speak not only Chinese but also English.",
-      "etymology": "不但 = not only"
+      "meaning": "(conjunction) not only | (spój.) nie tylko",
+      "sentence": "他不但聪明，而且努力。 = He is not only smart but also hardworking. || On jest nie tylko mądry, ale też pracowity.",
+      "etymology": "不但 = not only || 不但 = nie tylko"
     },
     {
       "hanzi": "不见",
       "pinyin": "bújiàn",
-      "meaning": "(verb) to disappear, to not see",
-      "sentence": "他决定明天不见，今天先做好准备。 = He has decided to disappear tomorrow and is getting ready today."
+      "meaning": "(verb) to disappear, not to see | (czas.) znikać; nie widzieć",
+      "sentence": "我的钥匙不见了。 = My keys disappeared. || Zniknęły moje klucze."
     },
     {
       "hanzi": "不久",
       "pinyin": "bùjiǔ",
-      "meaning": "(adjective) soon, not long after",
-      "sentence": "不久以后，公共汽车就到了。 = The bus arrived soon afterward."
+      "meaning": "(adjective) soon, not long after | (przym.) wkrótce; niedługo",
+      "sentence": "不久他就来了。 = Soon he came. || Wkrótce przyszedł."
     },
     {
       "hanzi": "不同",
       "pinyin": "bùtóng",
-      "meaning": "(adjective) different",
-      "sentence": "这两家饭店的菜很不同。 = The food at these two restaurants is quite different."
+      "meaning": "(adjective) different | (przym.) różny; inny",
+      "sentence": "这两个很不同。 = These two are very different. || Te dwa są bardzo różne."
     },
     {
       "hanzi": "不行",
       "pinyin": "bùxíng",
-      "meaning": "(verb/adjective) not allowed, won’t do; not good",
-      "sentence": "这个办法不行，我们再想一个。 = This plan won’t work; let’s think of another one."
+      "meaning": "(verb/adjective) not allowed, won’t do; not good | (czas./przym.) nie można; nie w porządku",
+      "sentence": "这个办法不行。 = This plan won’t work. || Ten sposób nie zadziała."
     },
     {
       "hanzi": "不用",
       "pinyin": "búyòng",
-      "meaning": "(adverb) need not",
-      "sentence": "我们先把这件事说清楚，再用不用造句。 = Let’s clarify this matter first, then make a sentence using need not."
+      "meaning": "(adverb) need not | (przysł.) nie trzeba; nie musieć",
+      "sentence": "你不用来。 = You don’t need to come. || Nie musisz przychodzić."
     },
     {
       "hanzi": "才",
       "pinyin": "cái",
-      "meaning": "(adverb) just, only",
-      "sentence": "他今天早上九点才起床。 = He didn’t get up until nine this morning."
+      "meaning": "(adverb) just, only | (przysł.) dopiero; tylko",
+      "sentence": "他八点才来。 = He didn’t come until eight. || Przyszedł dopiero o ósmej."
     },
     {
       "hanzi": "菜单",
       "pinyin": "càidān",
-      "meaning": "(noun) menu",
-      "sentence": "我把菜单放在桌子上，出门时再拿。 = I put a menu on the table and take it when I leave.",
-      "etymology": "菜 = dish; 单 = list"
+      "meaning": "(noun) menu | (rzecz.) menu; jadłospis",
+      "sentence": "请给我菜单。 = Please give me the menu. || Proszę podać mi menu.",
+      "etymology": "菜 = dish; 单 = list || 菜 = danie; 单 = lista"
     },
     {
       "hanzi": "参加",
       "pinyin": "cānjiā",
-      "meaning": "(verb) to join, to attend",
-      "sentence": "他决定明天参加，今天先做好准备。 = He has decided to join tomorrow and is getting ready today."
+      "meaning": "(verb) to join, to attend | (czas.) brać udział; uczestniczyć",
+      "sentence": "我参加比赛。 = I take part in the competition. || Biorę udział w konkursie."
     },
     {
       "hanzi": "草",
       "pinyin": "cǎo",
-      "meaning": "(noun) grass",
-      "sentence": "春天来了，地上的草都绿了。 = Spring has arrived, and the grass has turned green."
+      "meaning": "(noun) grass | (rzecz.) trawa",
+      "sentence": "草是绿的。 = The grass is green. || Trawa jest zielona."
     },
     {
       "hanzi": "草地",
       "pinyin": "cǎodì",
-      "meaning": "(noun) grassland",
-      "sentence": "孩子们在草地上踢足球。 = The children are playing soccer on the grass.",
-      "etymology": "草 = grass; 地 = ground"
+      "meaning": "(noun) grassland | (rzecz.) trawnik; łąka",
+      "sentence": "孩子在草地上玩。 = The child plays on the grass. || Dziecko bawi się na trawie.",
+      "etymology": "草 = grass; 地 = ground || 草 = trawa; 地 = ziemia, teren"
     },
     {
       "hanzi": "层",
       "pinyin": "céng",
-      "meaning": "(classifier) measure word for layer, floor",
-      "sentence": "我住在这栋楼的第十二层。 = I live on the twelfth floor of this building."
+      "meaning": "(classifier) measure word for layer, floor | (klasyf.) piętro; warstwa",
+      "sentence": "我住在十二层。 = I live on the twelfth floor. || Mieszkam na dwunastym piętrze."
     },
     {
       "hanzi": "查",
       "pinyin": "chá",
-      "meaning": "(verb) to check",
-      "sentence": "他决定明天查，今天先做好准备。 = He has decided to check tomorrow and is getting ready today."
+      "meaning": "(verb) to check | (czas.) sprawdzać",
+      "sentence": "我查字典。 = I check the dictionary. || Sprawdzam w słowniku."
     },
     {
       "hanzi": "差",
       "pinyin": "chà",
-      "meaning": "(adjective/verb) bad, poor; to lack",
-      "sentence": "今天的天气不太好，风也很大。 = The weather isn’t very good today, and it’s quite windy."
+      "meaning": "(adjective/verb) bad, poor; to lack | (przym./czas.) zły, słaby; brakować",
+      "sentence": "天气很差。 = The weather is bad. || Pogoda jest zła."
     },
     {
       "hanzi": "差不多",
       "pinyin": "chàbuduō",
-      "meaning": "(adjective/adverb) almost, similar; nearly",
-      "sentence": "我们差不多九点到家。 = We’ll get home at about nine."
+      "meaning": "(adjective/adverb) almost, similar; nearly | (przym./przysł.) prawie; podobny",
+      "sentence": "差不多九点。 = It’s about nine. || Jest około dziewiątej."
     },
     {
       "hanzi": "尝",
       "pinyin": "cháng",
-      "meaning": "(verb) to taste",
-      "sentence": "他决定明天尝，今天先做好准备。 = He has decided to taste tomorrow and is getting ready today."
+      "meaning": "(verb) to taste | (czas.) próbować; smakować",
+      "sentence": "请尝一尝。 = Please taste it. || Proszę spróbować."
     },
     {
       "hanzi": "常",
       "pinyin": "cháng",
-      "meaning": "(adverb) often, frequent",
-      "sentence": "他常去那家书店看书。 = He often goes to that bookstore to read."
+      "meaning": "(adverb) often, frequent | (przysł.) często",
+      "sentence": "我常去那里。 = I often go there. || Często tam chodzę."
     },
     {
       "hanzi": "常常",
       "pinyin": "chángcháng",
-      "meaning": "(adverb) often",
-      "sentence": "我们常常周末一起打篮球。 = We often play basketball together on weekends."
+      "meaning": "(adverb) often | (przysł.) często",
+      "sentence": "我常常喝茶。 = I often drink tea. || Często piję herbatę."
     },
     {
       "hanzi": "常见",
       "pinyin": "chángjiàn",
-      "meaning": "(adjective) common",
-      "sentence": "这种花在公园里很常见。 = This kind of flower is common in the park.",
-      "etymology": "常 = often; 见 = to encounter"
+      "meaning": "(adjective) common | (przym.) częsty; powszechny",
+      "sentence": "这很常见。 = This is common. || To jest częste.",
+      "etymology": "常 = often; 见 = to encounter || 常 = często; 见 = spotykać"
     },
     {
       "hanzi": "常用",
       "pinyin": "chángyòng",
-      "meaning": "(adjective) commonly used",
-      "sentence": "这是一本常用的汉语词典。 = This is a commonly used Chinese dictionary."
+      "meaning": "(adjective) commonly used | (przym.) często używany",
+      "sentence": "这是常用词。 = This is a commonly used word. || To często używane słowo."
     },
     {
       "hanzi": "衬衫",
       "pinyin": "chènshān",
-      "meaning": "(noun) shirt",
-      "sentence": "这件白色衬衫是我昨天买的。 = I bought this white shirt yesterday."
+      "meaning": "(noun) shirt | (rzecz.) koszula",
+      "sentence": "我买了一件衬衫。 = I bought a shirt. || Kupiłem/kupiłam koszulę."
     },
     {
       "hanzi": "成绩",
       "pinyin": "chéngjì",
-      "meaning": "(noun) score, grade, achievement",
-      "sentence": "她这学期的成绩比以前好多了。 = Her grades this semester are much better than before."
+      "meaning": "(noun) score, grade, achievement | (rzecz.) wynik; ocena; osiągnięcie",
+      "sentence": "他的成绩很好。 = His grades are good. || Jego wyniki są dobre."
     },
     {
       "hanzi": "城市",
       "pinyin": "chéngshì",
-      "meaning": "(noun) city",
-      "sentence": "这个城市的公共汽车很方便。 = Public transportation in this city is very convenient.",
-      "etymology": "城 = city wall, city; 市 = town, market"
+      "meaning": "(noun) city | (rzecz.) miasto",
+      "sentence": "这个城市很大。 = This city is big. || To miasto jest duże.",
+      "etymology": "城 = city wall, city; 市 = town, market || 城 = mur miejski, miasto; 市 = miasto, targ"
     },
     {
       "hanzi": "迟到",
       "pinyin": "chídào",
-      "meaning": "(verb) to be late",
-      "sentence": "他决定明天迟到，今天先做好准备。 = He has decided to be late tomorrow and is getting ready today."
+      "meaning": "(verb) to be late | (czas.) spóźniać się",
+      "sentence": "他迟到了。 = He is late. || On się spóźnił."
     },
     {
       "hanzi": "出发",
       "pinyin": "chūfā",
-      "meaning": "(verb) to set out, to leave",
-      "sentence": "他决定明天出发，今天先做好准备。 = He has decided to set out tomorrow and is getting ready today.",
-      "etymology": "出 = to set out; 发 = to depart, begin"
+      "meaning": "(verb) to set out, to leave | (czas.) wyruszać; wyjeżdżać",
+      "sentence": "我们八点出发。 = We set out at eight. || Wyruszamy o ósmej.",
+      "etymology": "出 = to set out; 发 = to depart, begin || 出 = wychodzić; 发 = wyruszać, zaczynać"
     },
     {
       "hanzi": "出生",
       "pinyin": "chūshēng",
-      "meaning": "(verb) to be born",
-      "sentence": "他决定明天出生，今天先做好准备。 = He has decided to be born tomorrow and is getting ready today.",
-      "etymology": "出 = to come forth; 生 = to be born, life"
+      "meaning": "(verb) to be born | (czas.) urodzić się",
+      "sentence": "我出生在北京。 = I was born in Beijing. || Urodziłem/urodziłam się w Pekinie.",
+      "etymology": "出 = to come forth; 生 = to be born, life || 出 = wychodzić; 生 = rodzić się, życie"
     },
     {
       "hanzi": "出院",
       "pinyin": "chūyuàn",
-      "meaning": "(verb) to be discharged from hospital",
-      "sentence": "他决定明天出院，今天先做好准备。 = He has decided to be discharged from hospital tomorrow and is getting ready today.",
-      "etymology": "出 = to leave; 院 = hospital, institution"
+      "meaning": "(verb) to be discharged from hospital | (czas.) wyjść ze szpitala",
+      "sentence": "他明天出院。 = He leaves the hospital tomorrow. || Jutro wychodzi ze szpitala.",
+      "etymology": "出 = to leave; 院 = hospital, institution || 出 = wychodzić; 院 = szpital, instytucja"
     },
     {
       "hanzi": "初中",
       "pinyin": "chūzhōng",
-      "meaning": "(noun) junior high school",
-      "sentence": "我下班以后常去初中买东西。 = I often go to a junior high school to shop after work."
+      "meaning": "(noun) junior high school | (rzecz.) gimnazjum; szkoła średnia I stopnia",
+      "sentence": "我弟弟上初中。 = My younger brother is in junior high school. || Mój młodszy brat chodzi do gimnazjum."
     },
     {
       "hanzi": "除了",
       "pinyin": "chúle",
-      "meaning": "(preposition) except, besides",
-      "sentence": "除了星期天以外，我每天都去学校。 = I go to school every day except Sunday.",
-      "etymology": "除了 = except"
+      "meaning": "(preposition) except, besides | (przyim.) oprócz; poza",
+      "sentence": "除了他，我们都去了。 = Except him, we all went. || Oprócz niego wszyscy poszliśmy.",
+      "etymology": "除了 = except || 除了 = oprócz"
     },
     {
       "hanzi": "船",
       "pinyin": "chuán",
-      "meaning": "(noun) boat",
-      "sentence": "大家吃饭的时候都谈到了船。 = Everyone talked about a boat over a meal."
+      "meaning": "(noun) boat | (rzecz.) łódź; statek",
+      "sentence": "船在河上。 = The boat is on the river. || Łódź jest na rzece."
     },
     {
       "hanzi": "春天",
       "pinyin": "chūntiān",
-      "meaning": "(noun) spring",
-      "sentence": "春天的时候，街上有很多人。 = There are many people in the street during spring.",
-      "etymology": "春 = spring; 天 = day, season"
+      "meaning": "(noun) spring | (rzecz.) wiosna",
+      "sentence": "春天很暖和。 = Spring is warm. || Wiosną jest ciepło.",
+      "etymology": "春 = spring; 天 = day, season || 春 = wiosna; 天 = dzień, pora roku"
     },
     {
       "hanzi": "词典",
       "pinyin": "cídiǎn",
-      "meaning": "(noun) dictionary",
-      "sentence": "遇到不认识的词，我就查词典。 = When I come across a word I don’t know, I look it up in the dictionary.",
-      "etymology": "词 = word; 典 = reference work"
+      "meaning": "(noun) dictionary | (rzecz.) słownik",
+      "sentence": "我用词典。 = I use a dictionary. || Używam słownika.",
+      "etymology": "词 = word; 典 = reference work || 词 = słowo; 典 = dzieło referencyjne"
     },
     {
       "hanzi": "聪明",
       "pinyin": "cōngmíng",
-      "meaning": "(adjective) smart, clever",
-      "sentence": "这个办法很聪明，我们就这样做吧。 = This solution is smart, so let’s do it this way."
+      "meaning": "(adjective) smart, clever | (przym.) mądry; bystry",
+      "sentence": "他很聪明。 = He is smart. || On jest mądry."
     },
     {
       "hanzi": "打扫",
       "pinyin": "dǎsǎo",
-      "meaning": "(verb) to clean",
-      "sentence": "他决定明天打扫，今天先做好准备。 = He has decided to clean tomorrow and is getting ready today.",
-      "etymology": "打扫 = to clean, sweep; the whole compound has this modern meaning"
+      "meaning": "(verb) to clean | (czas.) sprzątać; zamiatać",
+      "sentence": "我打扫房间。 = I clean the room. || Sprzątam pokój.",
+      "etymology": "打扫 = to clean, sweep || 打扫 = sprzątać, zamiatać"
     },
     {
       "hanzi": "打算",
       "pinyin": "dǎsuàn",
-      "meaning": "(verb/noun) to plan, intend; plan",
-      "sentence": "他决定明天打算，今天先做好准备。 = He has decided to plan tomorrow and is getting ready today."
+      "meaning": "(verb/noun) to plan, intend; plan | (czas./rzecz.) planować; plan",
+      "sentence": "我打算回家。 = I plan to go home. || Planuję wrócić do domu."
     },
     {
       "hanzi": "大概",
       "pinyin": "dàgài",
-      "meaning": "(adjective/adverb/noun) general, rough; probably, approximately; (general idea)",
-      "sentence": "这个办法很大概，我们就这样做吧。 = This solution is general, so let’s do it this way."
+      "meaning": "(adjective/adverb/noun) general, rough; probably, approximately; general idea | (przym./przysł./rzecz.) ogólny; prawdopodobnie, około; ogólne pojęcie",
+      "sentence": "大概三点。 = About three o’clock. || Około trzeciej."
     },
     {
       "hanzi": "大人",
       "pinyin": "dàren",
-      "meaning": "(noun) adult",
-      "sentence": "我们班有一位大人，大家都很喜欢他。 = There is a adult in our class, and everyone likes him.",
-      "etymology": "大 = adult, grown; 人 = person"
+      "meaning": "(noun) adult | (rzecz.) dorosły",
+      "sentence": "大人很多。 = There are many adults. || Jest wielu dorosłych.",
+      "etymology": "大 = adult, grown; 人 = person || 大 = dorosły; 人 = osoba"
     },
     {
       "hanzi": "大小",
       "pinyin": "dàxiǎo",
-      "meaning": "(noun) size",
-      "sentence": "大家吃饭的时候都谈到了大小。 = Everyone talked about a size over a meal."
+      "meaning": "(noun) size | (rzecz.) rozmiar; wielkość",
+      "sentence": "这个大小合适。 = This size is suitable. || Ten rozmiar jest odpowiedni."
     },
     {
       "hanzi": "大熊猫",
       "pinyin": "dàxióngmāo",
-      "meaning": "(noun) giant panda",
-      "sentence": "孩子们在动物园看见了大熊猫。 = The children saw a giant panda at the zoo.",
-      "etymology": "大 = giant; 熊猫 = panda"
+      "meaning": "(noun) giant panda | (rzecz.) panda wielka",
+      "sentence": "大熊猫很可爱。 = The giant panda is cute. || Panda wielka jest urocza.",
+      "etymology": "大 = giant; 熊猫 = panda || 大 = wielki; 熊猫 = panda"
     },
     {
       "hanzi": "大衣",
       "pinyin": "dàyī",
-      "meaning": "(noun) coat",
-      "sentence": "外面很冷，出门要穿大衣。 = It’s cold outside, so wear a coat when you go out."
+      "meaning": "(noun) coat | (rzecz.) płaszcz",
+      "sentence": "我穿大衣。 = I wear a coat. || Noszę płaszcz."
     },
     {
       "hanzi": "带",
       "pinyin": "dài",
-      "meaning": "(verb/noun) to bring, to take; (belt)",
-      "sentence": "她准备带一些东西回家。 = She is going to bring some things home."
+      "meaning": "(verb/noun) to bring, to take; belt | (czas./rzecz.) przynosić, brać; pasek",
+      "sentence": "我带书。 = I bring a book. || Przynoszę książkę."
     },
     {
       "hanzi": "担心",
       "pinyin": "dānxīn",
-      "meaning": "(verb) to worry",
-      "sentence": "他决定明天担心，今天先做好准备。 = He has decided to worry tomorrow and is getting ready today.",
-      "etymology": "担 = to carry, bear; 心 = heart, mind"
+      "meaning": "(verb) to worry | (czas.) martwić się",
+      "sentence": "别担心。 = Don’t worry. || Nie martw się.",
+      "etymology": "担 = to carry, bear; 心 = heart, mind || 担 = nieść, dźwigać; 心 = serce, umysł"
     },
     {
       "hanzi": "蛋糕",
       "pinyin": "dàngāo",
-      "meaning": "(noun) cake",
-      "sentence": "生日的时候，朋友给我买了一个蛋糕。 = My friend bought me a cake for my birthday.",
-      "etymology": "蛋 = egg; 糕 = cake"
+      "meaning": "(noun) cake | (rzecz.) ciasto; tort",
+      "sentence": "我吃蛋糕。 = I eat cake. || Jem ciasto.",
+      "etymology": "蛋 = egg; 糕 = cake || 蛋 = jajko; 糕 = ciasto"
     },
     {
       "hanzi": "当然",
       "pinyin": "dāngrán",
-      "meaning": "(adverb) of course",
-      "sentence": "我们先把这件事说清楚，再用当然造句。 = Let’s clarify this matter first, then make a sentence using of course."
+      "meaning": "(adverb) of course | (przysł.) oczywiście",
+      "sentence": "当然可以。 = Of course you can. || Oczywiście, że można."
     },
     {
       "hanzi": "到处",
       "pinyin": "dàochù",
-      "meaning": "(adverb) everywhere",
-      "sentence": "我们先把这件事说清楚，再用到处造句。 = Let’s clarify this matter first, then make a sentence using everywhere.",
-      "etymology": "到 = to reach; 处 = place"
+      "meaning": "(adverb) everywhere | (przysł.) wszędzie",
+      "sentence": "到处都是人。 = There are people everywhere. || Wszędzie są ludzie.",
+      "etymology": "到 = to reach; 处 = place || 到 = docierać; 处 = miejsce"
     },
     {
       "hanzi": "得到",
       "pinyin": "dédào",
-      "meaning": "(verb) to get, to obtain",
-      "sentence": "他决定明天得到，今天先做好准备。 = He has decided to get tomorrow and is getting ready today."
+      "meaning": "(verb) to get, to obtain | (czas.) dostawać; otrzymywać",
+      "sentence": "我得到了礼物。 = I got a gift. || Dostałem/dostałam prezent."
     },
     {
       "hanzi": "得分",
       "pinyin": "défēn",
-      "meaning": "(verb/noun) to score; score",
-      "sentence": "他决定明天得分，今天先做好准备。 = He has decided to score tomorrow and is getting ready today."
+      "meaning": "(verb/noun) to score; score | (czas./rzecz.) zdobywać punkty; wynik",
+      "sentence": "他得了两分。 = He scored two points. || Zdobył dwa punkty."
     },
     {
       "hanzi": "的话",
       "pinyin": "dehuà",
-      "meaning": "(auxiliary) particle used after a condition clause, if…",
-      "sentence": "你有时间的话，我们一起去吃晚饭。 = If you have time, let’s have dinner together.",
-      "etymology": "的话 = particle used after a condition clause"
+      "meaning": "(particle) particle used after a condition clause, if… | (partykuła) partykuła po zdaniu warunkowym, jeśli…",
+      "sentence": "如果下雨的话，我们不去。 = If it rains, we won’t go. || Jeśli będzie padać, nie pójdziemy.",
+      "etymology": "的话 = particle used after a condition clause || 的话 = partykuła po zdaniu warunkowym"
     },
     {
       "hanzi": "灯",
       "pinyin": "dēng",
-      "meaning": "(noun) lamp, light",
-      "sentence": "大家吃饭的时候都谈到了灯。 = Everyone talked about a lamp over a meal."
+      "meaning": "(noun) lamp, light | (rzecz.) lampa; światło",
+      "sentence": "灯亮了。 = The light is on. || Światło się zapaliło."
     },
     {
       "hanzi": "地点",
       "pinyin": "dìdiǎn",
-      "meaning": "(noun) place, location",
-      "sentence": "我们约好在学校门口见面。 = We agreed to meet at the school entrance.",
-      "etymology": "地 = place, ground; 点 = point"
+      "meaning": "(noun) place, location | (rzecz.) miejsce; lokalizacja",
+      "sentence": "请告诉我地点。 = Please tell me the place. || Proszę podać mi miejsce.",
+      "etymology": "地 = place, ground; 点 = point || 地 = miejsce, ziemia; 点 = punkt"
     },
     {
       "hanzi": "地方",
       "pinyin": "dìfang",
-      "meaning": "(noun) place",
-      "sentence": "这个地方离火车站很近。 = This place is very close to the train station."
+      "meaning": "(noun) place | (rzecz.) miejsce",
+      "sentence": "这个地方很好。 = This place is good. || To miejsce jest dobre."
     },
     {
       "hanzi": "地图",
       "pinyin": "dìtú",
-      "meaning": "(noun) map",
-      "sentence": "我在手机上看地图，找到了饭店。 = I looked at the map on my phone and found the restaurant.",
-      "etymology": "地 = land; 图 = map, diagram"
+      "meaning": "(noun) map | (rzecz.) mapa",
+      "sentence": "我看地图。 = I look at the map. || Patrzę na mapę.",
+      "etymology": "地 = land; 图 = map, diagram || 地 = ziemia; 图 = mapa, diagram"
     },
     {
       "hanzi": "电",
       "pinyin": "diàn",
-      "meaning": "(noun/verb) electricity; (to give an electric shock)",
-      "sentence": "他决定明天电，今天先做好准备。 = He has decided to electricity tomorrow and is getting ready today."
+      "meaning": "(noun/verb) electricity; to give an electric shock | (rzecz./czas.) elektryczność; porazić prądem",
+      "sentence": "电很重要。 = Electricity is important. || Elektryczność jest ważna."
     },
     {
       "hanzi": "电梯",
       "pinyin": "diàntī",
-      "meaning": "(noun) elevator",
-      "sentence": "电梯坏了，我们只好走楼梯上去。 = The elevator is broken, so we have to take the stairs.",
-      "etymology": "电 = electricity; 梯 = stairs, lift"
+      "meaning": "(noun) elevator | (rzecz.) winda",
+      "sentence": "电梯坏了。 = The elevator is broken. || Winda jest zepsuta.",
+      "etymology": "电 = electricity; 梯 = stairs, lift || 电 = elektryczność; 梯 = schody, winda"
     },
     {
       "hanzi": "电子书",
       "pinyin": "diànzǐshū",
-      "meaning": "(noun) e-book",
-      "sentence": "我把电子书放在桌子上，出门时再拿。 = I put an e-book on the table and take it when I leave.",
-      "etymology": "电子 = electronic; 书 = book"
+      "meaning": "(noun) e-book | (rzecz.) e-book",
+      "sentence": "我看电子书。 = I read an e-book. || Czytam e-booka.",
+      "etymology": "电子 = electronic; 书 = book || 电子 = elektroniczny; 书 = książka"
     },
     {
       "hanzi": "丢",
       "pinyin": "diū",
-      "meaning": "(verb) to lose, to throw away",
-      "sentence": "他决定明天丢，今天先做好准备。 = He has decided to lose tomorrow and is getting ready today."
+      "meaning": "(verb) to lose, to throw away | (czas.) gubić; wyrzucać",
+      "sentence": "我丢了钥匙。 = I lost my keys. || Zgubiłem/zgubiłam klucze."
     },
     {
       "hanzi": "东",
       "pinyin": "dōng",
-      "meaning": "(noun) east",
-      "sentence": "我们一直往东走，就能看到河。 = If we keep walking east, we’ll see the river."
+      "meaning": "(noun) east | (rzecz.) wschód",
+      "sentence": "东边有河。 = There is a river in the east. || Na wschodzie jest rzeka."
     },
     {
       "hanzi": "东北",
       "pinyin": "dōngběi",
-      "meaning": "(noun) northeast",
-      "sentence": "从这里一直往东北走，就能看到车站。 = Walk toward northeast from here and you’ll see the station.",
-      "etymology": "东 = east; 北 = north"
+      "meaning": "(noun) northeast | (rzecz.) północny wschód",
+      "sentence": "东北很冷。 = The northeast is cold. || Północny wschód jest zimny.",
+      "etymology": "东 = east; 北 = north || 东 = wschód; 北 = północ"
     },
     {
       "hanzi": "东方",
       "pinyin": "dōngfāng",
-      "meaning": "(noun) east",
-      "sentence": "太阳从东方升起来。 = The sun rises in the east."
+      "meaning": "(noun) east | (rzecz.) wschód",
+      "sentence": "太阳从东方升起。 = The sun rises in the east. || Słońce wschodzi na wschodzie."
     },
     {
       "hanzi": "东南",
       "pinyin": "dōngnán",
-      "meaning": "(noun) southeast",
-      "sentence": "从这里一直往东南走，就能看到车站。 = Walk toward southeast from here and you’ll see the station.",
-      "etymology": "东 = east; 南 = south"
+      "meaning": "(noun) southeast | (rzecz.) południowy wschód",
+      "sentence": "东南有海。 = There is sea in the southeast. || Na południowym wschodzie jest morze.",
+      "etymology": "东 = east; 南 = south || 东 = wschód; 南 = południe"
     },
     {
       "hanzi": "冬天",
       "pinyin": "dōngtiān",
-      "meaning": "(noun) winter",
-      "sentence": "冬天的时候，街上有很多人。 = There are many people in the street during winter.",
-      "etymology": "冬 = winter; 天 = day, season"
+      "meaning": "(noun) winter | (rzecz.) zima",
+      "sentence": "冬天很冷。 = Winter is cold. || Zima jest zimna.",
+      "etymology": "冬 = winter; 天 = day, season || 冬 = zima; 天 = dzień, pora roku"
     },
     {
       "hanzi": "懂得",
       "pinyin": "dǒngde",
-      "meaning": "(verb) to understand",
-      "sentence": "他决定明天懂得，今天先做好准备。 = He has decided to understand tomorrow and is getting ready today."
+      "meaning": "(verb) to understand | (czas.) rozumieć",
+      "sentence": "我懂得你的意思。 = I understand your meaning. || Rozumiem, co masz na myśli."
     },
     {
       "hanzi": "动物",
       "pinyin": "dòngwù",
-      "meaning": "(noun) animal",
-      "sentence": "我妹妹很喜欢动物，家里养了一只猫。 = My younger sister loves animals and has a cat at home.",
-      "etymology": "动 = living, moving; 物 = creature, thing"
+      "meaning": "(noun) animal | (rzecz.) zwierzę",
+      "sentence": "我喜欢动物。 = I like animals. || Lubię zwierzęta.",
+      "etymology": "动 = living, moving; 物 = creature, thing || 动 = żywy, ruchomy; 物 = stworzenie, rzecz"
     },
     {
       "hanzi": "动物园",
       "pinyin": "dòngwùyuán",
-      "meaning": "(noun) zoo",
-      "sentence": "星期天我们带孩子去动物园看动物。 = We’re taking the children to the zoo to see the animals on Sunday."
+      "meaning": "(noun) zoo | (rzecz.) zoo",
+      "sentence": "我们去动物园。 = We go to the zoo. || Idziemy do zoo."
     },
     {
       "hanzi": "短",
       "pinyin": "duǎn",
-      "meaning": "(adjective) short",
-      "sentence": "这条路比较短，走过去只要十分钟。 = This road is short; it takes only ten minutes to walk there."
+      "meaning": "(adjective) short | (przym.) krótki",
+      "sentence": "这条路很短。 = This road is short. || Ta droga jest krótka."
     },
     {
       "hanzi": "短裤",
       "pinyin": "duǎnkù",
-      "meaning": "(noun) shorts",
-      "sentence": "天气热的时候，他喜欢穿短裤。 = When it’s hot, he likes to wear shorts.",
-      "etymology": "短 = short; 裤 = trousers"
+      "meaning": "(noun) shorts | (rzecz.) szorty",
+      "sentence": "他穿短裤。 = He wears shorts. || On nosi szorty.",
+      "etymology": "短 = short; 裤 = trousers || 短 = krótki; 裤 = spodnie"
     },
     {
       "hanzi": "段",
       "pinyin": "duàn",
-      "meaning": "(classifier) measure word of segment, paragraph",
-      "sentence": "这段路很安静，走起来也安全。 = This stretch of road is quiet and safe to walk along."
+      "meaning": "(classifier) measure word of segment, paragraph | (klasyf.) odcinek; fragment",
+      "sentence": "这段路很短。 = This stretch of road is short. || Ten odcinek drogi jest krótki."
     },
     {
       "hanzi": "锻炼",
       "pinyin": "duànliàn",
-      "meaning": "(verb) to exercise",
-      "sentence": "他决定明天锻炼，今天先做好准备。 = He has decided to exercise tomorrow and is getting ready today."
+      "meaning": "(verb) to exercise | (czas.) ćwiczyć; trenować",
+      "sentence": "我每天锻炼。 = I exercise every day. || Codziennie ćwiczę."
     },
     {
       "hanzi": "对话",
       "pinyin": "duìhuà",
-      "meaning": "(verb) dialogue, conversation",
-      "sentence": "他决定明天对话，今天先做好准备。 = He has decided to dialogue tomorrow and is getting ready today."
+      "meaning": "(verb/noun) dialogue, conversation | (czas./rzecz.) rozmawiać; dialog",
+      "sentence": "我们对话。 = We have a dialogue. || Rozmawiamy."
     },
     {
       "hanzi": "饿",
       "pinyin": "è",
-      "meaning": "(adjective) hungry",
-      "sentence": "听到这个消息以后，我觉得很饿。 = I felt hungry after hearing the news."
+      "meaning": "(adjective) hungry | (przym.) głodny",
+      "sentence": "我饿了。 = I am hungry. || Jestem głodny/głodna."
     },
     {
       "hanzi": "而且",
       "pinyin": "érqiě",
-      "meaning": "(conjunction) and, moreover",
-      "sentence": "这家饭店的菜很好吃，而且不贵。 = The food at this restaurant is delicious, and it isn’t expensive.",
-      "etymology": "而且 = and"
+      "meaning": "(conjunction) and, moreover | (spój.) i; ponadto",
+      "sentence": "他聪明而且努力。 = He is smart and hardworking. || On jest mądry i pracowity.",
+      "etymology": "而且 = and || 而且 = i, ponadto"
     },
     {
       "hanzi": "耳朵",
       "pinyin": "ěrduo",
-      "meaning": "(noun) ear",
-      "sentence": "我耳朵有点儿疼，想去医院看看。 = My ear hurts a little, so I’d like to see a doctor."
+      "meaning": "(noun) ear | (rzecz.) ucho",
+      "sentence": "我的耳朵疼。 = My ear hurts. || Boli mnie ucho."
     },
     {
       "hanzi": "耳机",
       "pinyin": "ěrjī",
-      "meaning": "(noun) earphone",
-      "sentence": "我把耳机放在桌子上，出门时再拿。 = I put an earphone on the table and take it when I leave.",
-      "etymology": "耳 = ear; 机 = device"
+      "meaning": "(noun) earphone | (rzecz.) słuchawki",
+      "sentence": "我用耳机。 = I use earphones. || Używam słuchawek.",
+      "etymology": "耳 = ear; 机 = device || 耳 = ucho; 机 = urządzenie"
     },
     {
       "hanzi": "发",
       "pinyin": "fā",
-      "meaning": "(verb) to send, to issue",
-      "sentence": "他决定明天发，今天先做好准备。 = He has decided to send tomorrow and is getting ready today."
+      "meaning": "(verb) to send, to issue | (czas.) wysyłać; wydawać",
+      "sentence": "我发邮件。 = I send an email. || Wysyłam e-mail."
     },
     {
       "hanzi": "发烧",
       "pinyin": "fāshāo",
-      "meaning": "(verb) to have a fever",
-      "sentence": "他决定明天发烧，今天先做好准备。 = He has decided to have a fever tomorrow and is getting ready today.",
-      "etymology": "发 = to develop; 烧 = fever, burn"
+      "meaning": "(verb) to have a fever | (czas.) mieć gorączkę",
+      "sentence": "他发烧了。 = He has a fever. || On ma gorączkę.",
+      "etymology": "发 = to develop; 烧 = fever, burn || 发 = rozwijać; 烧 = gorączka, palić"
     },
     {
       "hanzi": "发生",
       "pinyin": "fāshēng",
-      "meaning": "(verb) to happen",
-      "sentence": "他决定明天发生，今天先做好准备。 = He has decided to happen tomorrow and is getting ready today."
+      "meaning": "(verb) to happen | (czas.) wydarzać się; mieć miejsce",
+      "sentence": "这件事发生了。 = This happened. || To się wydarzyło."
     },
     {
       "hanzi": "发现",
       "pinyin": "fāxiàn",
-      "meaning": "(verb) to find, to discover",
-      "sentence": "他决定明天发现，今天先做好准备。 = He has decided to find tomorrow and is getting ready today.",
-      "etymology": "发 = to bring forth; 现 = to appear, become apparent"
+      "meaning": "(verb) to find, to discover | (czas.) znajdować; odkrywać",
+      "sentence": "我发现了一个问题。 = I found a problem. || Znalazłem/znalazłam problem.",
+      "etymology": "发 = to bring forth; 现 = to appear, become apparent || 发 = wydobywać; 现 = pojawiać się, stawać się widocznym"
     },
     {
       "hanzi": "发展",
       "pinyin": "fāzhǎn",
-      "meaning": "(verb) to develop",
-      "sentence": "这个城市发展得很快，交通也方便了。 = The city is developing quickly, and transportation has improved."
+      "meaning": "(verb) to develop | (czas.) rozwijać się",
+      "sentence": "城市发展很快。 = The city develops quickly. || Miasto szybko się rozwija."
     },
     {
       "hanzi": "方便",
       "pinyin": "fāngbiàn",
-      "meaning": "(adjective) convenient",
-      "sentence": "坐地铁去机场很方便。 = It’s convenient to take the subway to the airport."
+      "meaning": "(adjective) convenient | (przym.) wygodny; dogodny",
+      "sentence": "这里很方便。 = It is convenient here. || Tutaj jest wygodnie."
     },
     {
       "hanzi": "方便面",
       "pinyin": "fāngbiànmiàn",
-      "meaning": "(noun) instant noodles",
-      "sentence": "我回家太晚了，只好煮了一碗方便面。 = I got home too late, so I had to make a bowl of instant noodles."
+      "meaning": "(noun) instant noodles | (rzecz.) zupka instant",
+      "sentence": "我吃方便面。 = I eat instant noodles. || Jem zupkę instant."
     },
     {
       "hanzi": "方法",
       "pinyin": "fāngfǎ",
-      "meaning": "(noun) method",
-      "sentence": "老师教了我们一个学习汉语的好方法。 = The teacher taught us a good way to study Chinese.",
-      "etymology": "方 = way, direction; 法 = method"
+      "meaning": "(noun) method | (rzecz.) metoda; sposób",
+      "sentence": "这是一个好方法。 = This is a good method. || To dobry sposób.",
+      "etymology": "方 = way, direction; 法 = method || 方 = sposób, kierunek; 法 = metoda"
     },
     {
       "hanzi": "方向",
       "pinyin": "fāngxiàng",
-      "meaning": "(noun) direction",
-      "sentence": "请问，去机场应该往哪个方向走？ = Which direction should I go to get to the airport?",
-      "etymology": "方 = direction; 向 = direction, toward"
+      "meaning": "(noun) direction | (rzecz.) kierunek",
+      "sentence": "你走错方向了。 = You went the wrong direction. || Idziesz w złym kierunku.",
+      "etymology": "方 = direction; 向 = direction, toward || 方 = kierunek; 向 = kierunek, w stronę"
     },
     {
       "hanzi": "房子",
       "pinyin": "fángzi",
-      "meaning": "(noun) house",
-      "sentence": "他们在学校附近买了一套房子。 = They bought a house near the school.",
-      "etymology": "房 = house; 子 = noun suffix"
+      "meaning": "(noun) house | (rzecz.) dom",
+      "sentence": "这是他的房子。 = This is his house. || To jego dom.",
+      "etymology": "房 = house; 子 = noun suffix || 房 = dom; 子 = przyrostek rzeczownikowy"
     },
     {
       "hanzi": "放",
       "pinyin": "fàng",
-      "meaning": "(verb) to put, to place",
-      "sentence": "她准备放一些东西回家。 = She is going to put some things home."
+      "meaning": "(verb) to put, to place | (czas.) kłaść; stawiać",
+      "sentence": "请把书放在桌上。 = Please put the book on the table. || Proszę położyć książkę na stole."
     },
     {
       "hanzi": "放假",
       "pinyin": "fàngjià",
-      "meaning": "(verb) to have a holiday",
-      "sentence": "他决定明天放假，今天先做好准备。 = He has decided to have a holiday tomorrow and is getting ready today.",
-      "etymology": "放 = to have, grant; 假 = holiday"
+      "meaning": "(verb) to have a holiday | (czas.) mieć wolne; mieć urlop",
+      "sentence": "我们明天放假。 = We have a holiday tomorrow. || Jutro mamy wolne.",
+      "etymology": "放 = to have, grant; 假 = holiday || 放 = dawać, udzielać; 假 = urlop, wolne"
     },
     {
       "hanzi": "放心",
       "pinyin": "fàngxīn",
-      "meaning": "(verb) to relax, to feel at ease",
-      "sentence": "他决定明天放心，今天先做好准备。 = He has decided to relax tomorrow and is getting ready today.",
-      "etymology": "放 = to set aside; 心 = heart, mind"
+      "meaning": "(verb) to relax, to feel at ease | (czas.) uspokoić się; być spokojnym",
+      "sentence": "请放心。 = Please don’t worry. || Proszę się nie martwić.",
+      "etymology": "放 = to set aside; 心 = heart, mind || 放 = odłożyć; 心 = serce, umysł"
     },
     {
       "hanzi": "放学",
       "pinyin": "fàngxué",
-      "meaning": "(verb) school is over",
-      "sentence": "他决定明天放学，今天先做好准备。 = He has decided to school is over tomorrow and is getting ready today."
+      "meaning": "(verb) school is over | (czas.) kończyć szkołę; kończyć lekcje",
+      "sentence": "学生放学了。 = School is over. || Uczniowie skończyli szkołę."
     },
     {
       "hanzi": "分开",
       "pinyin": "fēnkāi",
-      "meaning": "(verb) to separate",
-      "sentence": "他决定明天分开，今天先做好准备。 = He has decided to separate tomorrow and is getting ready today."
+      "meaning": "(verb) to separate | (czas.) rozdzielać; rozstawać się",
+      "sentence": "我们分开走。 = We go separately. || Idziemy osobno."
     },
     {
       "hanzi": "风",
       "pinyin": "fēng",
-      "meaning": "(noun) wind",
-      "sentence": "今天风很大，骑自行车要小心。 = It’s very windy today, so be careful when riding a bicycle."
+      "meaning": "(noun) wind | (rzecz.) wiatr",
+      "sentence": "风很大。 = The wind is strong. || Wiatr jest silny."
     },
     {
       "hanzi": "封",
       "pinyin": "fēng",
-      "meaning": "(classifier/verb) measure word for letters; (to seal)",
-      "sentence": "我昨天给朋友寄了一封信。 = I mailed a letter to my friend yesterday."
+      "meaning": "(classifier/verb) measure word for letters; to seal | (klasyf./czas.) klasyfikator listów; pieczętować",
+      "sentence": "一封信。 = A letter. || List."
     },
     {
       "hanzi": "夫妻",
       "pinyin": "fūqī",
-      "meaning": "(noun) husband and wife"
+      "meaning": "(noun) husband and wife | (rzecz.) małżeństwo; mąż i żona"
     },
     {
       "hanzi": "服务",
       "pinyin": "fúwù",
-      "meaning": "(verb) to serve",
-      "sentence": "他决定明天服务，今天先做好准备。 = He has decided to serve tomorrow and is getting ready today."
+      "meaning": "(verb) to serve | (czas.) obsługiwać; służyć",
+      "sentence": "这里服务很好。 = The service here is good. || Obsługa tutaj jest dobra."
     },
     {
       "hanzi": "附近",
       "pinyin": "fùjìn",
-      "meaning": "(noun) nearby",
-      "sentence": "大家吃饭的时候都谈到了附近。 = Everyone talked about a nearby over a meal.",
-      "etymology": "附 = near, attached; 近 = near"
+      "meaning": "(noun) nearby | (rzecz.) okolica; pobliże",
+      "sentence": "我家在附近。 = My home is nearby. || Mój dom jest w pobliżu.",
+      "etymology": "附 = near, attached; 近 = near || 附 = blisko, przyłączony; 近 = blisko"
     },
     {
       "hanzi": "复习",
       "pinyin": "fùxí",
-      "meaning": "(verb) to review",
-      "sentence": "我每天晚上都复习一个小时。 = I review for an hour every evening."
+      "meaning": "(verb) to review | (czas.) powtarzać; uczyć się",
+      "sentence": "我复习汉语。 = I review Chinese. || Powtarzam chiński."
     },
     {
       "hanzi": "该",
       "pinyin": "gāi",
-      "meaning": "(verb) should",
-      "sentence": "天已经很晚了，我们该回家了。 = It’s already late; we should go home."
+      "meaning": "(verb) should | (czas.) powinien; powinno się",
+      "sentence": "我该走了。 = I should go. || Powinienem/powinnam już iść."
     },
     {
       "hanzi": "干净",
       "pinyin": "gānjìng",
-      "meaning": "(adjective) clean",
-      "sentence": "厨房打扫得很干净。 = The kitchen has been cleaned very well."
+      "meaning": "(adjective) clean | (przym.) czysty",
+      "sentence": "房间很干净。 = The room is clean. || Pokój jest czysty."
     },
     {
       "hanzi": "感到",
       "pinyin": "gǎndào",
-      "meaning": "(verb) to feel",
-      "sentence": "他决定明天感到，今天先做好准备。 = He has decided to feel tomorrow and is getting ready today."
+      "meaning": "(verb) to feel | (czas.) czuć; odczuwać",
+      "sentence": "我感到很高兴。 = I feel happy. || Czuję się szczęśliwy/szczęśliwa."
     },
     {
       "hanzi": "感冒",
       "pinyin": "gǎnmào",
-      "meaning": "(noun/verb) cold; to catch a cold",
-      "sentence": "他决定明天感冒，今天先做好准备。 = He has decided to cold tomorrow and is getting ready today.",
-      "etymology": "感 = to feel, catch; 冒 = cold, in this word"
+      "meaning": "(noun/verb) cold; to catch a cold | (rzecz./czas.) przeziębienie; przeziębić się",
+      "sentence": "我感冒了。 = I caught a cold. || Przeziębiłem/przeziębiłam się.",
+      "etymology": "感 = to feel, catch; 冒 = cold, in this word || 感 = czuć, łapać; 冒 = przeziębienie"
     },
     {
       "hanzi": "感兴趣",
       "pinyin": "gǎnxìngqù",
-      "meaning": "(verb) to be interested in",
-      "sentence": "他决定明天感兴趣，今天先做好准备。 = He has decided to be interested in tomorrow and is getting ready today."
+      "meaning": "(verb) to be interested in | (czas.) interesować się",
+      "sentence": "我对汉语感兴趣。 = I am interested in Chinese. || Interesuję się chińskim."
     },
     {
       "hanzi": "干",
       "pinyin": "gàn",
-      "meaning": "(verb) to do, to work",
-      "sentence": "他决定明天干，今天先做好准备。 = He has decided to do tomorrow and is getting ready today."
+      "meaning": "(verb) to do, to work | (czas.) robić; pracować",
+      "sentence": "你在干什么？ = What are you doing? || Co robisz?"
     },
     {
       "hanzi": "刚",
       "pinyin": "gāng",
-      "meaning": "(adverb) just, just now",
-      "sentence": "我们先把这件事说清楚，再用刚造句。 = Let’s clarify this matter first, then make a sentence using just."
+      "meaning": "(adverb) just, just now | (przysł.) właśnie; dopiero co",
+      "sentence": "我刚到家。 = I just got home. || Właśnie wróciłem/wróciłam do domu."
     },
     {
       "hanzi": "刚才",
       "pinyin": "gāngcái",
-      "meaning": "(noun) just now",
-      "sentence": "刚才有人给你打电话了。 = Someone called you just now."
+      "meaning": "(noun) just now | (rzecz.) przed chwilą",
+      "sentence": "刚才他来了。 = He came just now. || Właśnie przyszedł."
     },
     {
       "hanzi": "刚刚",
       "pinyin": "gānggāng",
-      "meaning": "(adverb) just now, a moment ago",
-      "sentence": "我刚刚到家，你就打电话来了。 = I had just gotten home when you called."
+      "meaning": "(adverb) just now, a moment ago | (przysł.) przed chwilą",
+      "sentence": "我刚刚到家。 = I just got home. || Właśnie wróciłem/wróciłam do domu."
     },
     {
       "hanzi": "高铁",
       "pinyin": "gāotiě",
-      "meaning": "(noun) high-speed rail",
-      "sentence": "坐高铁从这里到北京只要两个小时。 = It takes only two hours to get to Beijing by high-speed train.",
-      "etymology": "高 = high-speed; 铁 = rail"
+      "meaning": "(noun) high-speed rail | (rzecz.) kolej dużych prędkości",
+      "sentence": "我坐高铁。 = I take the high-speed train. || Jadę pociągiem szybkobieżnym.",
+      "etymology": "高 = high-speed; 铁 = rail || 高 = szybki; 铁 = szyna"
     },
     {
       "hanzi": "根据",
       "pinyin": "gēnjù",
-      "meaning": "(verb/preposition/noun) to base on; according to; (basis)",
-      "sentence": "根据天气预报，明天可能会下雨。 = According to the weather forecast, it may rain tomorrow.",
-      "etymology": "根据 = base on"
+      "meaning": "(verb/preposition/noun) to base on; according to; basis | (czas./przyim./rzecz.) opierać na; według; podstawa",
+      "sentence": "根据天气，明天会下雨。 = According to the weather, it will rain tomorrow. || Według pogody jutro będzie padać.",
+      "etymology": "根据 = base on || 根据 = opierać na"
     },
     {
       "hanzi": "更",
       "pinyin": "gèng",
-      "meaning": "(adverb) more",
-      "sentence": "坐地铁比坐公共汽车更快。 = Taking the subway is faster than taking the bus."
+      "meaning": "(adverb) more | (przysł.) bardziej; jeszcze",
+      "sentence": "这个更好。 = This is better. || Ten jest lepszy."
     },
     {
       "hanzi": "工作日",
       "pinyin": "gōngzuòrì",
-      "meaning": "(noun) workday",
-      "sentence": "工作日早上，地铁里总是有很多人。 = There are always many people on the subway on workdays.",
-      "etymology": "工作 = work; 日 = day"
+      "meaning": "(noun) workday | (rzecz.) dzień roboczy",
+      "sentence": "工作日我很忙。 = I am busy on workdays. || W dni robocze jestem zajęty/zajęta.",
+      "etymology": "工作 = work; 日 = day || 工作 = praca; 日 = dzień"
     },
     {
       "hanzi": "公斤",
       "pinyin": "gōngjīn",
-      "meaning": "(classifier) kilogram",
-      "sentence": "这袋苹果有两公斤。 = This bag of apples weighs two kilograms.",
-      "etymology": "公斤 = kilogram"
+      "meaning": "(classifier) kilogram | (klasyf.) kilogram",
+      "sentence": "两公斤苹果。 = Two kilograms of apples. || Dwa kilogramy jabłek.",
+      "etymology": "公斤 = kilogram || 公斤 = kilogram"
     },
     {
       "hanzi": "公园",
       "pinyin": "gōngyuán",
-      "meaning": "(noun) park",
-      "sentence": "天气好的时候，很多人在公园里散步。 = Many people walk in the park when the weather is nice.",
-      "etymology": "公 = public; 园 = garden, park"
+      "meaning": "(noun) park | (rzecz.) park",
+      "sentence": "我去公园。 = I go to the park. || Idę do parku.",
+      "etymology": "公 = public; 园 = garden, park || 公 = publiczny; 园 = ogród, park"
     },
     {
       "hanzi": "故事",
       "pinyin": "gùshi",
-      "meaning": "(noun) story",
-      "sentence": "爷爷每天晚上给孩子们讲故事。 = Grandpa tells the children stories every evening."
+      "meaning": "(noun) story | (rzecz.) historia; opowieść",
+      "sentence": "他讲故事。 = He tells a story. || On opowiada historię."
     },
     {
       "hanzi": "刮",
       "pinyin": "guā",
-      "meaning": "(verb) to scrape, to blow",
-      "sentence": "他决定明天刮，今天先做好准备。 = He has decided to scrape tomorrow and is getting ready today."
+      "meaning": "(verb) to scrape, to blow | (czas.) skrobać; wiać",
+      "sentence": "风刮得很大。 = The wind is blowing hard. || Wiatr wieje mocno."
     },
     {
       "hanzi": "关",
       "pinyin": "guān",
-      "meaning": "(verb/noun) to close, to turn off; pass",
-      "sentence": "出门以前，请记得关好门。 = Please remember to close the door before leaving."
+      "meaning": "(verb/noun) to close, to turn off; pass | (czas./rzecz.) zamykać, wyłączać; przełęcz",
+      "sentence": "请关门。 = Please close the door. || Proszę zamknąć drzwi."
     },
     {
       "hanzi": "关机",
       "pinyin": "guānjī",
-      "meaning": "(verb) to turn off device",
-      "sentence": "睡觉以前，我会把手机关机。 = I turn off my phone before going to bed.",
-      "etymology": "关 = to turn off; 机 = device"
+      "meaning": "(verb) to turn off device | (czas.) wyłączać urządzenie",
+      "sentence": "请关机。 = Please turn off the device. || Proszę wyłączyć urządzenie.",
+      "etymology": "关 = to turn off; 机 = device || 关 = wyłączać; 机 = urządzenie"
     },
     {
       "hanzi": "关系",
       "pinyin": "guānxì",
-      "meaning": "(noun/verb) relationship; (to relate)",
-      "sentence": "她和同事的关系一直很好。 = She has always had a good relationship with her colleagues.",
-      "etymology": "关 = connection; 系 = tie, relation"
+      "meaning": "(noun/verb) relationship; to relate | (rzecz./czas.) relacja, związek; dotyczyć",
+      "sentence": "我们关系很好。 = We have a good relationship. || Mamy dobre relacje.",
+      "etymology": "关 = connection; 系 = tie, relation || 关 = połączenie; 系 = więź, relacja"
     },
     {
       "hanzi": "关心",
       "pinyin": "guānxīn",
-      "meaning": "(verb) to care about, to be concerned",
-      "sentence": "他决定明天关心，今天先做好准备。 = He has decided to care about tomorrow and is getting ready today."
+      "meaning": "(verb) to care about, to be concerned | (czas.) troszczyć się; interesować się",
+      "sentence": "我关心你。 = I care about you. || Troszczę się o ciebie."
     },
     {
       "hanzi": "关于",
       "pinyin": "guānyú",
-      "meaning": "(preposition) about, regarding",
-      "sentence": "老师给我们讲了一个关于动物的故事。 = The teacher told us a story about animals.",
-      "etymology": "关于 = about"
+      "meaning": "(preposition) about, regarding | (przyim.) o; dotyczący",
+      "sentence": "关于这个问题，我们明天说。 = About this problem, we’ll talk tomorrow. || O tym problemie porozmawiamy jutro.",
+      "etymology": "关于 = about || 关于 = o, dotyczący"
     },
     {
       "hanzi": "关注",
       "pinyin": "guānzhù",
-      "meaning": "(verb) to pay attention to, to follow",
-      "sentence": "他决定明天关注，今天先做好准备。 = He has decided to pay attention to tomorrow and is getting ready today."
+      "meaning": "(verb) to pay attention to, to follow | (czas.) zwracać uwagę; śledzić",
+      "sentence": "我关注新闻。 = I follow the news. || Śledzę wiadomości."
     },
     {
       "hanzi": "国家",
       "pinyin": "guójiā",
-      "meaning": "(noun) country",
-      "sentence": "中国是一个很大的国家。 = China is a very large country.",
-      "etymology": "国 = country; 家 = family, home"
+      "meaning": "(noun) country | (rzecz.) kraj; państwo",
+      "sentence": "中国是一个国家。 = China is a country. || Chiny to kraj.",
+      "etymology": "国 = country; 家 = family, home || 国 = kraj; 家 = rodzina, dom"
     },
     {
       "hanzi": "过节",
       "pinyin": "guòjié",
-      "meaning": "(verb) to celebrate a festival",
-      "sentence": "他决定明天过节，今天先做好准备。 = He has decided to celebrate a festival tomorrow and is getting ready today.",
-      "etymology": "过 = to celebrate, spend; 节 = festival"
+      "meaning": "(verb) to celebrate a festival | (czas.) obchodzić święto",
+      "sentence": "我们过节。 = We celebrate the festival. || Obchodzimy święto.",
+      "etymology": "过 = to celebrate, spend; 节 = festival || 过 = obchodzić, spędzać; 节 = święto"
     },
     {
       "hanzi": "海",
       "pinyin": "hǎi",
-      "meaning": "(noun) sea",
-      "sentence": "假期我们准备去海边住几天。 = We plan to stay by the sea for a few days during the vacation."
+      "meaning": "(noun) sea | (rzecz.) morze",
+      "sentence": "海很大。 = The sea is big. || Morze jest duże."
     },
     {
       "hanzi": "害怕",
       "pinyin": "hàipà",
-      "meaning": "(verb) to be afraid",
-      "sentence": "他决定明天害怕，今天先做好准备。 = He has decided to be afraid tomorrow and is getting ready today."
+      "meaning": "(verb) to be afraid | (czas.) bać się",
+      "sentence": "我害怕狗。 = I am afraid of dogs. || Boję się psów."
     },
     {
       "hanzi": "好多",
       "pinyin": "hǎoduō",
-      "meaning": "(number) many, a lot",
-      "sentence": "今天公园里有好多人在散步。 = There are lots of people taking a walk in the park today."
+      "meaning": "(number) many, a lot | (licz.) dużo; wiele",
+      "sentence": "好多人。 = Many people. || Dużo ludzi."
     },
     {
       "hanzi": "好久",
       "pinyin": "hǎojiǔ",
-      "meaning": "(adjective) a long time",
-      "sentence": "这个办法很好久，我们就这样做吧。 = This solution is a long time, so let’s do it this way."
+      "meaning": "(adjective) a long time | (przym.) długo",
+      "sentence": "好久不见。 = Long time no see. || Dawno się nie widzieliśmy."
     },
     {
       "hanzi": "好像",
       "pinyin": "hǎoxiàng",
-      "meaning": "(verb/adverb) to seem, as if; perhaps",
-      "sentence": "他决定明天好像，今天先做好准备。 = He has decided to seem tomorrow and is getting ready today."
+      "meaning": "(verb/adverb) to seem, as if; perhaps | (czas./przysł.) wyglądać na; jakby; chyba",
+      "sentence": "他好像是老师。 = He seems to be a teacher. || On wygląda na nauczyciela."
     },
     {
       "hanzi": "号码",
       "pinyin": "hàomǎ",
-      "meaning": "(noun) number, code",
-      "sentence": "大家吃饭的时候都谈到了号码。 = Everyone talked about a number over a meal.",
-      "etymology": "号 = number; 码 = code"
+      "meaning": "(noun) number, code | (rzecz.) numer; kod",
+      "sentence": "你的电话号码是多少？ = What is your phone number? || Jaki jest twój numer telefonu?",
+      "etymology": "号 = number; 码 = code || 号 = numer; 码 = kod"
     },
     {
       "hanzi": "合适",
       "pinyin": "héshì",
-      "meaning": "(adjective) suitable",
-      "sentence": "这件衣服大小正合适。 = This piece of clothing is just the right size.",
-      "etymology": "合 = to fit; 适 = suitable"
+      "meaning": "(adjective) suitable | (przym.) odpowiedni; pasujący",
+      "sentence": "这件衣服很合适。 = This clothing fits well. || To ubranie jest odpowiednie.",
+      "etymology": "合 = to fit; 适 = suitable || 合 = pasować; 适 = odpowiedni"
     },
     {
       "hanzi": "河",
       "pinyin": "hé",
-      "meaning": "(noun) river",
-      "sentence": "河边有一条很安静的小路。 = There is a quiet path by the river."
+      "meaning": "(noun) river | (rzecz.) rzeka",
+      "sentence": "河很长。 = The river is long. || Rzeka jest długa."
     },
     {
       "hanzi": "黑板",
       "pinyin": "hēibǎn",
-      "meaning": "(noun) blackboard",
-      "sentence": "我把黑板放在桌子上，出门时再拿。 = I put a blackboard on the table and take it when I leave.",
-      "etymology": "黑 = black; 板 = board"
+      "meaning": "(noun) blackboard | (rzecz.) tablica",
+      "sentence": "黑板上有字。 = There are characters on the blackboard. || Na tablicy są znaki.",
+      "etymology": "黑 = black; 板 = board || 黑 = czarny; 板 = tablica"
     },
     {
       "hanzi": "红绿灯",
       "pinyin": "hóng-lǜdēng",
-      "meaning": "(noun) traffic light",
-      "sentence": "大家吃饭的时候都谈到了红绿灯。 = Everyone talked about a traffic light over a meal.",
-      "etymology": "红绿 = red and green; 灯 = light"
+      "meaning": "(noun) traffic light | (rzecz.) światła drogowe",
+      "sentence": "前面有红绿灯。 = There is a traffic light ahead. || Z przodu są światła drogowe.",
+      "etymology": "红绿 = red and green; 灯 = light || 红绿 = czerwony i zielony; 灯 = światło"
     },
     {
       "hanzi": "后来",
       "pinyin": "hòulái",
-      "meaning": "(noun) later, afterwards",
-      "sentence": "大家吃饭的时候都谈到了后来。 = Everyone talked about a later over a meal."
+      "meaning": "(noun) later, afterwards | (rzecz.) później; potem",
+      "sentence": "后来他来了。 = Later he came. || Później przyszedł."
     },
     {
       "hanzi": "后年",
       "pinyin": "hòunián",
-      "meaning": "(noun) the year after next",
-      "sentence": "后年我妹妹就要上中学了。 = My younger sister will start middle school the year after next.",
-      "etymology": "后 = after, next; 年 = year"
+      "meaning": "(noun) the year after next | (rzecz.) za dwa lata",
+      "sentence": "后年我毕业。 = I graduate the year after next. || Za dwa lata kończę studia.",
+      "etymology": "后 = after, next; 年 = year || 后 = po, następny; 年 = rok"
     },
     {
       "hanzi": "后天",
       "pinyin": "hòutiān",
-      "meaning": "(noun) the day after tomorrow",
-      "sentence": "后天我们坐火车去上海。 = We’re taking the train to Shanghai the day after tomorrow.",
-      "etymology": "后 = after, next; 天 = day"
+      "meaning": "(noun) the day after tomorrow | (rzecz.) pojutrze",
+      "sentence": "后天见。 = See you the day after tomorrow. || Do zobaczenia pojutrze.",
+      "etymology": "后 = after, next; 天 = day || 后 = po, następny; 天 = dzień"
     },
     {
       "hanzi": "护照",
       "pinyin": "hùzhào",
-      "meaning": "(noun) passport",
-      "sentence": "出国以前，别忘了带护照。 = Don’t forget your passport before going abroad.",
-      "etymology": "护 = to protect, travel; 照 = document, photograph"
+      "meaning": "(noun) passport | (rzecz.) paszport",
+      "sentence": "这是我的护照。 = This is my passport. || To mój paszport.",
+      "etymology": "护 = to protect, travel; 照 = document, photograph || 护 = chronić, podróżować; 照 = dokument, zdjęcie"
     },
     {
       "hanzi": "花园",
       "pinyin": "huāyuán",
-      "meaning": "(noun) garden",
-      "sentence": "我下班以后常去花园买东西。 = I often go to a garden to shop after work.",
-      "etymology": "花 = flower; 园 = garden"
+      "meaning": "(noun) garden | (rzecz.) ogród",
+      "sentence": "花园很美。 = The garden is beautiful. || Ogród jest piękny.",
+      "etymology": "花 = flower; 园 = garden || 花 = kwiat; 园 = ogród"
     },
     {
       "hanzi": "画家",
       "pinyin": "huàjiā",
-      "meaning": "(noun) painter, artist",
-      "sentence": "大家吃饭的时候都谈到了画家。 = Everyone talked about a painter over a meal."
+      "meaning": "(noun) painter, artist | (rzecz.) malarz; artysta",
+      "sentence": "他是画家。 = He is a painter. || On jest malarzem."
     },
     {
       "hanzi": "欢迎",
       "pinyin": "huānyíng",
-      "meaning": "(verb) to welcome",
-      "sentence": "他决定明天欢迎，今天先做好准备。 = He has decided to welcome tomorrow and is getting ready today."
+      "meaning": "(verb) to welcome | (czas.) witać; witać się",
+      "sentence": "欢迎你来。 = Welcome. || Witamy."
     },
     {
       "hanzi": "环境",
       "pinyin": "huánjìng",
-      "meaning": "(noun) environment",
-      "sentence": "这家饭店环境很好，窗外就是公园。 = This restaurant has a lovely setting, with a park just outside the window."
+      "meaning": "(noun) environment | (rzecz.) środowisko; otoczenie",
+      "sentence": "这里环境很好。 = The environment here is good. || Otoczenie tutaj jest dobre."
     },
     {
       "hanzi": "换",
       "pinyin": "huàn",
-      "meaning": "(verb) to exchange, to change",
-      "sentence": "她准备换一些东西回家。 = She is going to exchange some things home."
+      "meaning": "(verb) to exchange, to change | (czas.) wymieniać; zmieniać",
+      "sentence": "我想换钱。 = I want to exchange money. || Chcę wymienić pieniądze."
     },
     {
       "hanzi": "黄色",
       "pinyin": "huángsè",
-      "meaning": "(noun) yellow",
-      "sentence": "大家吃饭的时候都谈到了黄色。 = Everyone talked about a yellow over a meal."
+      "meaning": "(noun) yellow | (rzecz.) żółty; żółć",
+      "sentence": "我喜欢黄色。 = I like yellow. || Lubię żółty."
     },
     {
       "hanzi": "回答",
       "pinyin": "huídá",
-      "meaning": "(verb) to answer",
-      "sentence": "我有一个问题想回答老师。 = I have a question I’d like to answer the teacher."
+      "meaning": "(verb) to answer | (czas.) odpowiadać",
+      "sentence": "请回答我。 = Please answer me. || Proszę mi odpowiedzieć."
     },
     {
       "hanzi": "会议",
       "pinyin": "huìyì",
-      "meaning": "(noun) meeting",
-      "sentence": "会议九点开始，请大家早点儿到。 = The meeting starts at nine; please arrive early.",
-      "etymology": "会 = to meet; 议 = to discuss"
+      "meaning": "(noun) meeting | (rzecz.) spotkanie; konferencja",
+      "sentence": "会议开始了。 = The meeting started. || Spotkanie się zaczęło.",
+      "etymology": "会 = to meet; 议 = to discuss || 会 = spotykać się; 议 = dyskutować"
     },
     {
       "hanzi": "或",
       "pinyin": "huò",
-      "meaning": "(conjunction/adverb) or; (perhaps, maybe)",
-      "sentence": "晚饭我们吃米饭或面条都可以。 = We can have rice or noodles for dinner."
+      "meaning": "(conjunction/adverb) or; perhaps | (spój./przysł.) lub; może",
+      "sentence": "茶或咖啡都可以。 = Tea or coffee is fine. || Herbata lub kawa jest w porządku."
     },
     {
       "hanzi": "或者",
       "pinyin": "huòzhě",
-      "meaning": "(conjunction) or",
-      "sentence": "你可以坐地铁或者坐公共汽车去。 = You can take the subway or the bus to get there.",
-      "etymology": "或者 = or"
+      "meaning": "(conjunction) or | (spój.) lub; albo",
+      "sentence": "你坐地铁或者坐公交。 = You take the subway or the bus. || Jedź metrem albo autobusem.",
+      "etymology": "或者 = or || 或者 = lub, albo"
     },
     {
       "hanzi": "几乎",
       "pinyin": "jīhū",
-      "meaning": "(adverb) almost",
-      "sentence": "我几乎每天都在家做晚饭。 = I cook dinner at home almost every day."
+      "meaning": "(adverb) almost | (przysł.) prawie",
+      "sentence": "我几乎每天都来。 = I come almost every day. || Przychodzę prawie codziennie."
     },
     {
       "hanzi": "机会",
       "pinyin": "jīhuì",
-      "meaning": "(noun) opportunity",
-      "sentence": "这次旅行让我有机会认识很多新朋友。 = This trip gave me a chance to meet many new friends.",
-      "etymology": "机 = opportunity; 会 = occasion"
+      "meaning": "(noun) opportunity | (rzecz.) okazja; możliwość",
+      "sentence": "这是一个好机会。 = This is a good opportunity. || To dobra okazja.",
+      "etymology": "机 = opportunity; 会 = occasion || 机 = okazja; 会 = sposobność"
     },
     {
       "hanzi": "鸡",
       "pinyin": "jī",
-      "meaning": "(noun) chicken",
-      "sentence": "奶奶在院子里养了几只鸡。 = Grandma keeps a few chickens in the yard."
+      "meaning": "(noun) chicken | (rzecz.) kurczak; kura",
+      "sentence": "我吃鸡。 = I eat chicken. || Jem kurczaka."
     },
     {
       "hanzi": "极",
       "pinyin": "jí",
-      "meaning": "(adverb) extremely",
-      "sentence": "这家店的冰激凌特别好吃。 = The ice cream at this shop is extremely delicious."
+      "meaning": "(adverb) extremely | (przysł.) niezwykle; bardzo",
+      "sentence": "这个极好。 = This is extremely good. || To jest niezwykle dobre."
     },
     {
       "hanzi": "急",
       "pinyin": "jí",
-      "meaning": "(adjective/verb) urgent; (to worry)",
-      "sentence": "这个办法很急，我们就这样做吧。 = This solution is urgent, so let’s do it this way."
+      "meaning": "(adjective/verb) urgent; to worry | (przym./czas.) pilny; spieszyć się",
+      "sentence": "我很急。 = I am in a hurry. || Spieszę się."
     },
     {
       "hanzi": "记",
       "pinyin": "jì",
-      "meaning": "(verb) to remember",
-      "sentence": "我每天晚上都记一个小时。 = I remember for an hour every evening."
+      "meaning": "(verb) to remember | (czas.) pamiętać; zapamiętywać",
+      "sentence": "我记生词。 = I memorize new words. || Zapamiętuję nowe słowa."
     },
     {
       "hanzi": "季",
       "pinyin": "jì",
-      "meaning": "(noun) season",
-      "sentence": "中国北方一年有四季。 = Northern China has four seasons."
+      "meaning": "(noun) season | (rzecz.) pora roku; sezon",
+      "sentence": "一年有四季。 = A year has four seasons. || Rok ma cztery pory roku."
     },
     {
       "hanzi": "季节",
       "pinyin": "jìjié",
-      "meaning": "(noun) season",
-      "sentence": "春天是我最喜欢的季节。 = Spring is my favorite season.",
-      "etymology": "季 = season; 节 = period"
+      "meaning": "(noun) season | (rzecz.) pora roku; sezon",
+      "sentence": "春天是好季节。 = Spring is a good season. || Wiosna to dobra pora roku.",
+      "etymology": "季 = season; 节 = period || 季 = pora roku; 节 = okres"
     },
     {
       "hanzi": "加",
       "pinyin": "jiā",
-      "meaning": "(verb) to add",
-      "sentence": "他决定明天加，今天先做好准备。 = He has decided to add tomorrow and is getting ready today."
+      "meaning": "(verb) to add | (czas.) dodawać",
+      "sentence": "请加一点水。 = Please add a little water. || Proszę dodać trochę wody."
     },
     {
       "hanzi": "假期",
       "pinyin": "jiàqī",
-      "meaning": "(noun) vacation",
-      "sentence": "假期我们打算去海边住几天。 = We plan to stay by the sea for a few days during the vacation.",
-      "etymology": "假 = holiday; 期 = period"
+      "meaning": "(noun) vacation | (rzecz.) wakacje; urlop",
+      "sentence": "假期我休息。 = I rest during vacation. || W czasie wakacji odpoczywam.",
+      "etymology": "假 = holiday; 期 = period || 假 = urlop; 期 = okres"
     },
     {
       "hanzi": "坚持",
       "pinyin": "jiānchí",
-      "meaning": "(verb) to persist",
-      "sentence": "他决定明天坚持，今天先做好准备。 = He has decided to persist tomorrow and is getting ready today."
+      "meaning": "(verb) to persist | (czas.) wytrwać; upierać się",
+      "sentence": "我坚持学习。 = I persist in studying. || Uczę się wytrwale."
     },
     {
       "hanzi": "检查",
       "pinyin": "jiǎnchá",
-      "meaning": "(verb) to check, to inspect",
-      "sentence": "他决定明天检查，今天先做好准备。 = He has decided to check tomorrow and is getting ready today.",
-      "etymology": "检 = to inspect; 查 = to check"
+      "meaning": "(verb) to check, to inspect | (czas.) sprawdzać; badać",
+      "sentence": "我检查作业。 = I check my homework. || Sprawdzam zadanie.",
+      "etymology": "检 = to inspect; 查 = to check || 检 = kontrolować; 查 = sprawdzać"
     },
     {
       "hanzi": "检票",
       "pinyin": "jiǎnpiào",
-      "meaning": "(verb) ticket checking",
-      "sentence": "他决定明天检票，今天先做好准备。 = He has decided to ticket checking tomorrow and is getting ready today."
+      "meaning": "(verb) ticket checking | (czas.) kontrola biletów",
+      "sentence": "请检票。 = Please show your ticket. || Proszę okazać bilet."
     },
     {
       "hanzi": "简单",
       "pinyin": "jiǎndān",
-      "meaning": "(adjective) simple",
-      "sentence": "这道题很简单，我很快就做完了。 = This question is simple, and I finished it quickly.",
-      "etymology": "简 = simple; 单 = single, uncomplicated"
+      "meaning": "(adjective) simple | (przym.) prosty; łatwy",
+      "sentence": "这很简单。 = This is simple. || To jest proste.",
+      "etymology": "简 = simple; 单 = single, uncomplicated || 简 = prosty; 单 = pojedynczy, nieskomplikowany"
     },
     {
       "hanzi": "见面",
       "pinyin": "jiànmiàn",
-      "meaning": "(verb) to meet",
-      "sentence": "他决定明天见面，今天先做好准备。 = He has decided to meet tomorrow and is getting ready today.",
-      "etymology": "见 = to meet; 面 = face"
+      "meaning": "(verb) to meet | (czas.) spotykać się",
+      "sentence": "我们明天见面。 = We meet tomorrow. || Spotykamy się jutro.",
+      "etymology": "见 = to meet; 面 = face || 见 = spotykać; 面 = twarz"
     },
     {
       "hanzi": "健康",
       "pinyin": "jiànkāng",
-      "meaning": "(adjective) healthy",
-      "sentence": "每天走路对身体健康有好处。 = Walking every day is good for your health.",
-      "etymology": "健 = healthy; 康 = well-being"
+      "meaning": "(adjective) healthy | (przym.) zdrowy",
+      "sentence": "他很健康。 = He is healthy. || On jest zdrowy.",
+      "etymology": "健 = healthy; 康 = well-being || 健 = zdrowy; 康 = dobre samopoczucie"
     },
     {
       "hanzi": "讲",
       "pinyin": "jiǎng",
-      "meaning": "(verb) to speak, to talk",
-      "sentence": "他决定明天讲，今天先做好准备。 = He has decided to speak tomorrow and is getting ready today."
+      "meaning": "(verb) to speak, to talk | (czas.) mówić; opowiadać",
+      "sentence": "老师讲课。 = The teacher teaches. || Nauczyciel prowadzi lekcję."
     },
     {
       "hanzi": "角",
       "pinyin": "jiǎo",
-      "meaning": "(classifier) measure word for fractions, angle, currency",
-      "sentence": "这个苹果八元五角。 = This apple costs eight yuan and fifty cents."
+      "meaning": "(classifier) measure word for fractions, angle, currency | (klasyf.) jiao; kąt; ułamek",
+      "sentence": "五角。 = Fifty cents. || Pięć jiao."
     },
     {
       "hanzi": "脚",
       "pinyin": "jiǎo",
-      "meaning": "(noun) foot",
-      "sentence": "我的脚有点儿疼，今天不去跑步了。 = My foot hurts a little, so I’m not going running today."
+      "meaning": "(noun) foot | (rzecz.) stopa",
+      "sentence": "我的脚疼。 = My foot hurts. || Boli mnie stopa."
     },
     {
       "hanzi": "接",
       "pinyin": "jiē",
-      "meaning": "(verb) to pick up, to receive",
-      "sentence": "他决定明天接，今天先做好准备。 = He has decided to pick up tomorrow and is getting ready today."
+      "meaning": "(verb) to pick up, to receive | (czas.) odbierać; przyjmować",
+      "sentence": "我去接他。 = I pick him up. || Idę go odebrać."
     },
     {
       "hanzi": "街",
       "pinyin": "jiē",
-      "meaning": "(noun) street",
-      "sentence": "这条街上有很多饭店和商店。 = There are many restaurants and shops on this street."
+      "meaning": "(noun) street | (rzecz.) ulica",
+      "sentence": "街上人很多。 = There are many people on the street. || Na ulicy jest dużo ludzi."
     },
     {
       "hanzi": "节",
       "pinyin": "jié",
-      "meaning": "(classifier/noun/verb) measure word for segments, sections, lessons; festival, joint; (to save, to control)",
-      "sentence": "我们今天有三节课，下午就可以回家。 = We have three classes today and can go home in the afternoon."
+      "meaning": "(classifier/noun/verb) measure word for segments, lessons; festival, joint; to save | (klasyf./rzecz./czas.) lekcja; odcinek; święto; oszczędzać",
+      "sentence": "今天有三节课。 = There are three classes today. || Dziś są trzy lekcje."
     },
     {
       "hanzi": "节目",
       "pinyin": "jiémù",
-      "meaning": "(noun) program",
-      "sentence": "这个电视节目很有意思，我每周都看。 = This TV program is interesting, and I watch it every week.",
-      "etymology": "节 = section, item; 目 = item, program"
+      "meaning": "(noun) program | (rzecz.) program",
+      "sentence": "这个节目很好看。 = This program is good. || Ten program jest dobry.",
+      "etymology": "节 = section, item; 目 = item, program || 节 = część, pozycja; 目 = pozycja, program"
     },
     {
       "hanzi": "节日",
       "pinyin": "jiérì",
-      "meaning": "(noun) festival",
-      "sentence": "大家吃饭的时候都谈到了节日。 = Everyone talked about a festival over a meal.",
-      "etymology": "节 = festival; 日 = day"
+      "meaning": "(noun) festival | (rzecz.) święto",
+      "sentence": "节日很快乐。 = The festival is happy. || Święto jest radosne.",
+      "etymology": "节 = festival; 日 = day || 节 = święto; 日 = dzień"
     },
     {
       "hanzi": "结婚",
       "pinyin": "jiéhūn",
-      "meaning": "(verb) to marry",
-      "sentence": "他决定明天结婚，今天先做好准备。 = He has decided to marry tomorrow and is getting ready today."
+      "meaning": "(verb) to marry | (czas.) żenić się; wychodzić za mąż",
+      "sentence": "他们结婚了。 = They got married. || Oni się pobrali."
     },
     {
       "hanzi": "结束",
       "pinyin": "jiéshù",
-      "meaning": "(verb) to end",
-      "sentence": "会议结束以后，我们一起去吃饭。 = After the meeting ended, we went to eat together."
+      "meaning": "(verb) to end | (czas.) kończyć się",
+      "sentence": "会议结束了。 = The meeting ended. || Spotkanie się skończyło."
     },
     {
       "hanzi": "姐妹",
       "pinyin": "jiěmèi",
-      "meaning": "(noun) sister"
+      "meaning": "(noun) sisters | (rzecz.) siostry"
     },
     {
       "hanzi": "解决",
       "pinyin": "jiějué",
-      "meaning": "(verb) to solve",
-      "sentence": "他决定明天解决，今天先做好准备。 = He has decided to solve tomorrow and is getting ready today.",
-      "etymology": "解 = to untie, resolve; 决 = to settle, decide"
+      "meaning": "(verb) to solve | (czas.) rozwiązywać",
+      "sentence": "我解决问题。 = I solve the problem. || Rozwiązuję problem.",
+      "etymology": "解 = to untie, resolve; 决 = to settle, decide || 解 = rozwiązywać; 决 = rozstrzygać"
     },
     {
       "hanzi": "借",
       "pinyin": "jiè",
-      "meaning": "(verb) to borrow",
-      "sentence": "她准备借一些东西回家。 = She is going to borrow some things home."
+      "meaning": "(verb) to borrow | (czas.) pożyczać; wypożyczać",
+      "sentence": "我借一本书。 = I borrow a book. || Pożyczam książkę."
     },
     {
       "hanzi": "斤",
       "pinyin": "jīn",
-      "meaning": "(classifier) catty",
-      "sentence": "我买了两斤苹果，准备带回家。 = I bought a kilogram of apples to take home."
+      "meaning": "(classifier) catty | (klasyf.) jin; pół kilograma",
+      "sentence": "一斤苹果。 = One jin of apples. || Pół kilograma jabłek."
     },
     {
       "hanzi": "经过",
       "pinyin": "jīngguò",
-      "meaning": "(verb/noun) to pass; process",
-      "sentence": "他决定明天经过，今天先做好准备。 = He has decided to pass tomorrow and is getting ready today."
+      "meaning": "(verb/noun) to pass; process | (czas./rzecz.) przechodzić; proces",
+      "sentence": "我经过学校。 = I pass by the school. || Przechodzę obok szkoły."
     },
     {
       "hanzi": "经理",
       "pinyin": "jīnglǐ",
-      "meaning": "(noun) manager",
-      "sentence": "我们班有一位经理，大家都很喜欢他。 = There is a manager in our class, and everyone likes him."
+      "meaning": "(noun) manager | (rzecz.) menedżer; kierownik",
+      "sentence": "经理在办公室。 = The manager is in the office. || Menedżer jest w biurze."
     },
     {
       "hanzi": "久",
       "pinyin": "jiǔ",
-      "meaning": "(adjective) long",
-      "sentence": "这个办法很久，我们就这样做吧。 = This solution is long, so let’s do it this way."
+      "meaning": "(adjective) long | (przym.) długi; długo",
+      "sentence": "好久不见。 = Long time no see. || Dawno się nie widzieliśmy."
     },
     {
       "hanzi": "酒",
       "pinyin": "jiǔ",
-      "meaning": "(noun) alcohol",
-      "sentence": "周末我喜欢和朋友一起吃酒。 = I like eating alcohol with my friends on weekends."
+      "meaning": "(noun) alcohol | (rzecz.) alkohol",
+      "sentence": "他喝酒。 = He drinks alcohol. || On pije alkohol."
     },
     {
       "hanzi": "旧",
       "pinyin": "jiù",
-      "meaning": "(adjective) old",
-      "sentence": "这个办法很旧，我们就这样做吧。 = This solution is old, so let’s do it this way."
+      "meaning": "(adjective) old | (przym.) stary",
+      "sentence": "这是旧书。 = This is an old book. || To stara książka."
     },
     {
       "hanzi": "句",
       "pinyin": "jù",
-      "meaning": "(classifier) measure word of sentence",
-      "sentence": "请用这个词说一句完整的话。 = Please use this word to say one complete sentence."
+      "meaning": "(classifier) measure word of sentence | (klasyf.) klasyfikator zdań",
+      "sentence": "请说一句话。 = Please say one sentence. || Proszę powiedzieć jedno zdanie."
     },
     {
       "hanzi": "句子",
       "pinyin": "jùzi",
-      "meaning": "(noun) sentence",
-      "sentence": "大家吃饭的时候都谈到了句子。 = Everyone talked about a sentence over a meal."
+      "meaning": "(noun) sentence | (rzecz.) zdanie",
+      "sentence": "这个句子很长。 = This sentence is long. || To zdanie jest długie."
     },
     {
       "hanzi": "决定",
       "pinyin": "juédìng",
-      "meaning": "(verb/noun) to decide; decision",
-      "sentence": "他决定明天决定，今天先做好准备。 = He has decided to decide tomorrow and is getting ready today."
+      "meaning": "(verb/noun) to decide; decision | (czas./rzecz.) decydować; decyzja",
+      "sentence": "我决定回家。 = I decide to go home. || Decyduję się wrócić do domu."
     },
     {
       "hanzi": "卡",
       "pinyin": "kǎ",
-      "meaning": "(noun) card",
-      "sentence": "我把卡放在桌子上，出门时再拿。 = I put a card on the table and take it when I leave."
+      "meaning": "(noun) card | (rzecz.) karta",
+      "sentence": "这是我的卡。 = This is my card. || To moja karta."
     },
     {
       "hanzi": "开花",
       "pinyin": "kāihuā",
-      "meaning": "(verb) to bloom",
-      "sentence": "他决定明天开花，今天先做好准备。 = He has decided to bloom tomorrow and is getting ready today."
+      "meaning": "(verb) to bloom | (czas.) kwitnąć",
+      "sentence": "花开了。 = The flower bloomed. || Kwiat zakwitł."
     },
     {
       "hanzi": "开会",
       "pinyin": "kāihuì",
-      "meaning": "(verb) to have a meeting",
-      "sentence": "他决定明天开会，今天先做好准备。 = He has decided to have a meeting tomorrow and is getting ready today."
+      "meaning": "(verb) to have a meeting | (czas.) mieć spotkanie; obradować",
+      "sentence": "我们在开会。 = We are having a meeting. || Mamy spotkanie."
     },
     {
       "hanzi": "开机",
       "pinyin": "kāijī",
-      "meaning": "(verb) to turn on device",
-      "sentence": "请先开机，再输入密码。 = Please turn on the computer before entering the password."
+      "meaning": "(verb) to turn on device | (czas.) włączać urządzenie",
+      "sentence": "请开机。 = Please turn on the device. || Proszę włączyć urządzenie."
     },
     {
       "hanzi": "开心",
       "pinyin": "kāixīn",
-      "meaning": "(adjective) happy",
-      "sentence": "听到这个消息以后，我觉得很开心。 = I felt happy after hearing the news."
+      "meaning": "(adjective) happy | (przym.) szczęśliwy; wesoły",
+      "sentence": "我很开心。 = I am happy. || Jestem szczęśliwy/szczęśliwa."
     },
     {
       "hanzi": "看来",
       "pinyin": "kànlái",
-      "meaning": "(verb) it seems, it appears",
-      "sentence": "他决定明天看来，今天先做好准备。 = He has decided to it seems tomorrow and is getting ready today."
+      "meaning": "(verb) it seems, it appears | (czas.) wygląda na to; zdaje się",
+      "sentence": "看来他生气了。 = It seems he is angry. || Wygląda na to, że się zdenerwował."
     },
     {
       "hanzi": "可",
       "pinyin": "kě",
-      "meaning": "(conjunction/adverb) but; (yet)",
-      "sentence": "天色已晚，可我们还没有到家。 = It’s already late, but we still haven’t arrived home."
+      "meaning": "(conjunction/adverb) but; yet | (spój./przysł.) ale; jednak",
+      "sentence": "可我没时间。 = But I have no time. || Ale nie mam czasu."
     },
     {
       "hanzi": "可爱",
       "pinyin": "kě’ài",
-      "meaning": "(adjective) lovely",
-      "sentence": "邻居家的小狗很可爱。 = Our neighbor’s puppy is very cute."
+      "meaning": "(adjective) lovely | (przym.) uroczy; kochany",
+      "sentence": "这只猫很可爱。 = This cat is cute. || Ten kot jest uroczy."
     },
     {
       "hanzi": "可是",
       "pinyin": "kěshì",
-      "meaning": "(conjunction) but",
-      "sentence": "我想去看电影，可是今天要上班。 = I want to go to the movies, but I have to work today.",
-      "etymology": "可是 = but"
+      "meaning": "(conjunction) but | (spój.) ale",
+      "sentence": "我想去，可是没时间。 = I want to go, but I have no time. || Chcę iść, ale nie mam czasu.",
+      "etymology": "可是 = but || 可是 = ale"
     },
     {
       "hanzi": "渴",
       "pinyin": "kě",
-      "meaning": "(adjective) thirsty",
-      "sentence": "听到这个消息以后，我觉得很渴。 = I felt thirsty after hearing the news."
+      "meaning": "(adjective) thirsty | (przym.) spragniony",
+      "sentence": "我渴了。 = I am thirsty. || Jestem spragniony/spragniona."
     },
     {
       "hanzi": "刻",
       "pinyin": "kè",
-      "meaning": "(classifier/verb) quarter; to carve",
-      "sentence": "现在是下午三点一刻。 = It is a quarter past three in the afternoon."
+      "meaning": "(classifier/verb) quarter; to carve | (klasyf./czas.) kwadrans; rzeźbić",
+      "sentence": "三点一刻。 = A quarter past three. || Kwadrans po trzeciej."
     },
     {
       "hanzi": "客人",
       "pinyin": "kèrén",
-      "meaning": "(noun) guest",
-      "sentence": "我们班有一位客人，大家都很喜欢他。 = There is a guest in our class, and everyone likes him."
+      "meaning": "(noun) guest | (rzecz.) gość",
+      "sentence": "客人来了。 = The guest came. || Gość przyszedł."
     },
     {
       "hanzi": "课本",
       "pinyin": "kèběn",
-      "meaning": "(noun) textbook",
-      "sentence": "我把课本放在桌子上，出门时再拿。 = I put a textbook on the table and take it when I leave.",
-      "etymology": "课 = lesson; 本 = book"
+      "meaning": "(noun) textbook | (rzecz.) podręcznik",
+      "sentence": "这是课本。 = This is a textbook. || To podręcznik.",
+      "etymology": "课 = lesson; 本 = book || 课 = lekcja; 本 = książka"
     },
     {
       "hanzi": "课文",
       "pinyin": "kèwén",
-      "meaning": "(noun) text",
-      "sentence": "我把课文放在桌子上，出门时再拿。 = I put a text on the table and take it when I leave."
+      "meaning": "(noun) text | (rzecz.) tekst",
+      "sentence": "我们读课文。 = We read the text. || Czytamy tekst."
     },
     {
       "hanzi": "空调",
       "pinyin": "kōngtiáo",
-      "meaning": "(noun) air conditioner",
-      "sentence": "我把空调放在桌子上，出门时再拿。 = I put an air conditioner on the table and take it when I leave.",
-      "etymology": "空 = air; 调 = to regulate"
+      "meaning": "(noun) air conditioner | (rzecz.) klimatyzator",
+      "sentence": "空调开着。 = The air conditioner is on. || Klimatyzacja jest włączona.",
+      "etymology": "空 = air; 调 = to regulate || 空 = powietrze; 调 = regulować"
     },
     {
       "hanzi": "哭",
       "pinyin": "kū",
-      "meaning": "(verb) to cry",
-      "sentence": "他决定明天哭，今天先做好准备。 = He has decided to cry tomorrow and is getting ready today."
+      "meaning": "(verb) to cry | (czas.) płakać",
+      "sentence": "孩子哭了。 = The child cried. || Dziecko płakało."
     },
     {
       "hanzi": "筷子",
       "pinyin": "kuàizi",
-      "meaning": "(noun) chopsticks",
-      "sentence": "我把筷子放在桌子上，出门时再拿。 = I put chopsticks on the table and take it when I leave.",
-      "etymology": "筷 = chopsticks; 子 = noun suffix"
+      "meaning": "(noun) chopsticks | (rzecz.) pałeczki",
+      "sentence": "我用筷子。 = I use chopsticks. || Używam pałeczek.",
+      "etymology": "筷 = chopsticks; 子 = noun suffix || 筷 = pałeczki; 子 = przyrostek rzeczownikowy"
     },
     {
       "hanzi": "矿泉水",
       "pinyin": "kuàngquánshuǐ",
-      "meaning": "(noun) mineral water",
-      "sentence": "早饭的时候，我常常喝矿泉水。 = I often drink mineral water at breakfast.",
-      "etymology": "矿泉 = mineral spring; 水 = water"
+      "meaning": "(noun) mineral water | (rzecz.) woda mineralna",
+      "sentence": "我喝矿泉水。 = I drink mineral water. || Piję wodę mineralną.",
+      "etymology": "矿泉 = mineral spring; 水 = water || 矿泉 = źródło mineralne; 水 = woda"
     },
     {
       "hanzi": "来自",
       "pinyin": "láizì",
-      "meaning": "(verb) to come from",
-      "sentence": "他决定明天来自，今天先做好准备。 = He has decided to come from tomorrow and is getting ready today."
+      "meaning": "(verb) to come from | (czas.) pochodzić z",
+      "sentence": "我来自中国。 = I come from China. || Pochodzę z Chin."
     },
     {
       "hanzi": "蓝",
       "pinyin": "lán",
-      "meaning": "(adjective) blue",
-      "sentence": "天很蓝，远处的山也看得很清楚。 = The sky is blue, and the mountains in the distance are easy to see."
+      "meaning": "(adjective) blue | (przym.) niebieski",
+      "sentence": "天很蓝。 = The sky is blue. || Niebo jest niebieskie."
     },
     {
       "hanzi": "老",
       "pinyin": "lǎo",
-      "meaning": "(adjective/prefix/adverb) old, aged; prefix indicating seniority or endearment; (always, constantly)",
-      "sentence": "这家老饭店开了很多年，味道一直很好。 = This old restaurant has been open for many years, and the food is still very good."
+      "meaning": "(adjective/prefix/adverb) old; senior prefix; always | (przym./przedrostek/przysł.) stary; starszy; zawsze",
+      "sentence": "他是老人。 = He is an old person. || On jest starszym człowiekiem."
     },
     {
       "hanzi": "老人",
       "pinyin": "lǎorén",
-      "meaning": "(noun) elderly person",
-      "sentence": "我们班有一位老人，大家都很喜欢他。 = There is a elderly person in our class, and everyone likes him.",
-      "etymology": "老 = elderly; 人 = person"
+      "meaning": "(noun) elderly person | (rzecz.) starsza osoba; starzec",
+      "sentence": "老人需要帮助。 = Old people need help. || Starsze osoby potrzebują pomocy.",
+      "etymology": "老 = elderly; 人 = person || 老 = starszy; 人 = osoba"
     },
     {
       "hanzi": "离开",
       "pinyin": "líkāi",
-      "meaning": "(verb) to leave",
-      "sentence": "他决定明天离开，今天先做好准备。 = He has decided to leave tomorrow and is getting ready today.",
-      "etymology": "离 = to leave; 开 = to depart"
+      "meaning": "(verb) to leave | (czas.) opuszczać; wychodzić",
+      "sentence": "他离开了。 = He left. || On wyszedł.",
+      "etymology": "离 = to leave; 开 = to depart || 离 = opuszczać; 开 = odchodzić"
     },
     {
       "hanzi": "礼物",
       "pinyin": "lǐwù",
-      "meaning": "(noun) gift",
-      "sentence": "我给妈妈买了一份生日礼物。 = I bought Mom a birthday present.",
-      "etymology": "礼 = courtesy, gift; 物 = thing"
+      "meaning": "(noun) gift | (rzecz.) prezent",
+      "sentence": "这是礼物。 = This is a gift. || To prezent.",
+      "etymology": "礼 = courtesy, gift; 物 = thing || 礼 = uprzejmość, prezent; 物 = rzecz"
     },
     {
       "hanzi": "历史",
       "pinyin": "lìshǐ",
-      "meaning": "(noun) history",
-      "sentence": "这座城市有很长的历史。 = This city has a long history."
+      "meaning": "(noun) history | (rzecz.) historia",
+      "sentence": "我喜欢历史。 = I like history. || Lubię historię."
     },
     {
       "hanzi": "脸",
       "pinyin": "liǎn",
-      "meaning": "(noun) face",
-      "sentence": "外面很冷，他的脸都冻红了。 = It’s cold outside, and his face has turned red."
+      "meaning": "(noun) face | (rzecz.) twarz",
+      "sentence": "他的脸红了。 = His face turned red. || Jego twarz poczerwieniała."
     },
     {
       "hanzi": "练",
       "pinyin": "liàn",
-      "meaning": "(verb) to practice",
-      "sentence": "我每天晚上都练一个小时。 = I practice for an hour every evening."
+      "meaning": "(verb) to practice | (czas.) ćwiczyć",
+      "sentence": "我练汉语。 = I practice Chinese. || Ćwiczę chiński."
     },
     {
       "hanzi": "练习",
       "pinyin": "liànxí",
-      "meaning": "(verb/noun) to practice; exercise",
-      "sentence": "我每天晚上都练习一个小时。 = I practice for an hour every evening.",
-      "etymology": "练 = to practice; 习 = practice"
+      "meaning": "(verb/noun) to practice; exercise | (czas./rzecz.) ćwiczyć; ćwiczenie",
+      "sentence": "我练习写字。 = I practice writing. || Ćwiczę pisanie.",
+      "etymology": "练 = to practice; 习 = practice || 练 = ćwiczyć; 习 = ćwiczenie"
     },
     {
       "hanzi": "凉快",
       "pinyin": "liángkuai",
-      "meaning": "(adjective) cool",
-      "sentence": "晚上比白天凉快，出去散步正合适。 = It’s cooler in the evening than during the day, perfect for a walk.",
-      "etymology": "凉 = cool; 快 = pleasant, refreshing"
+      "meaning": "(adjective) cool | (przym.) chłodny; chłodno",
+      "sentence": "今天很凉快。 = It is cool today. || Dziś jest chłodno.",
+      "etymology": "凉 = cool; 快 = pleasant, refreshing || 凉 = chłodny; 快 = przyjemny, orzeźwiający"
     },
     {
       "hanzi": "辆",
       "pinyin": "liàng",
-      "meaning": "(classifier) measure word for vehicles",
-      "sentence": "门口停着一辆出租车。 = A taxi is parked at the entrance."
+      "meaning": "(classifier) measure word for vehicles | (klasyf.) klasyfikator pojazdów",
+      "sentence": "一辆车。 = One car. || Jeden samochód."
     },
     {
       "hanzi": "聊",
       "pinyin": "liáo",
-      "meaning": "(verb) to chat",
-      "sentence": "他决定明天聊，今天先做好准备。 = He has decided to chat tomorrow and is getting ready today."
+      "meaning": "(verb) to chat | (czas.) rozmawiać",
+      "sentence": "我们聊天。 = We chat. || Rozmawiamy."
     },
     {
       "hanzi": "聊天儿",
       "pinyin": "liáotiānr",
-      "meaning": "(verb) to chat",
-      "sentence": "他决定明天聊天儿，今天先做好准备。 = He has decided to chat tomorrow and is getting ready today."
+      "meaning": "(verb) to chat | (czas.) rozmawiać; gawędzić",
+      "sentence": "我们聊天儿。 = We chat. || Rozmawiamy."
     },
     {
       "hanzi": "了解",
       "pinyin": "liǎojiě",
-      "meaning": "(verb) to understand",
-      "sentence": "他决定明天了解，今天先做好准备。 = He has decided to understand tomorrow and is getting ready today."
+      "meaning": "(verb) to understand | (czas.) rozumieć; znać",
+      "sentence": "我了解他。 = I understand him. || Rozumiem go."
     },
     {
       "hanzi": "邻居",
       "pinyin": "línjū",
-      "meaning": "(noun) neighbor",
-      "sentence": "大家吃饭的时候都谈到了邻居。 = Everyone talked about a neighbor over a meal.",
-      "etymology": "邻 = neighboring; 居 = to live"
+      "meaning": "(noun) neighbor | (rzecz.) sąsiad",
+      "sentence": "他是我的邻居。 = He is my neighbor. || On jest moim sąsiadem.",
+      "etymology": "邻 = neighboring; 居 = to live || 邻 = sąsiedni; 居 = mieszkać"
     },
     {
       "hanzi": "留学",
       "pinyin": "liúxué",
-      "meaning": "(verb) to study abroad",
-      "sentence": "他决定明天留学，今天先做好准备。 = He has decided to study abroad tomorrow and is getting ready today.",
-      "etymology": "留 = to stay; 学 = to study"
+      "meaning": "(verb) to study abroad | (czas.) studiować za granicą",
+      "sentence": "我想留学。 = I want to study abroad. || Chcę studiować za granicą.",
+      "etymology": "留 = to stay; 学 = to study || 留 = przebywać; 学 = uczyć się"
     },
     {
       "hanzi": "留学生",
       "pinyin": "liúxuéshēng",
-      "meaning": "(noun) overseas student",
-      "sentence": "我们班有一位留学生，大家都很喜欢他。 = There is a overseas student in our class, and everyone likes him."
+      "meaning": "(noun) overseas student | (rzecz.) student zagraniczny",
+      "sentence": "他是留学生。 = He is an overseas student. || On jest studentem zagranicznym."
     },
     {
       "hanzi": "楼梯",
       "pinyin": "lóutī",
-      "meaning": "(noun) stairs",
-      "sentence": "老人走楼梯的时候要小心。 = Elderly people should be careful when taking the stairs.",
-      "etymology": "楼 = building, floor; 梯 = stairs"
+      "meaning": "(noun) stairs | (rzecz.) schody",
+      "sentence": "我走楼梯。 = I take the stairs. || Idę po schodach.",
+      "etymology": "楼 = building, floor; 梯 = stairs || 楼 = budynek, piętro; 梯 = schody"
     },
     {
       "hanzi": "路边",
       "pinyin": "lùbiān",
-      "meaning": "(noun) roadside",
-      "sentence": "我们在路边的小店买了水。 = We bought water at a small shop by the road.",
-      "etymology": "路 = road; 边 = side"
+      "meaning": "(noun) roadside | (rzecz.) pobocze; przy drodze",
+      "sentence": "我在路边等。 = I wait by the road. || Czekam przy drodze.",
+      "etymology": "路 = road; 边 = side || 路 = droga; 边 = strona"
     },
     {
       "hanzi": "路口",
       "pinyin": "lùkǒu",
-      "meaning": "(noun) intersection",
-      "sentence": "在前面的路口向左走。 = Turn left at the intersection ahead.",
-      "etymology": "路 = road; 口 = opening, intersection"
+      "meaning": "(noun) intersection | (rzecz.) skrzyżowanie",
+      "sentence": "前面有路口。 = There is an intersection ahead. || Z przodu jest skrzyżowanie.",
+      "etymology": "路 = road; 口 = opening, intersection || 路 = droga; 口 = otwór, skrzyżowanie"
     },
     {
       "hanzi": "马",
       "pinyin": "mǎ",
-      "meaning": "(noun) horse",
-      "sentence": "孩子第一次骑马，特别高兴。 = The child was especially happy to ride a horse for the first time."
+      "meaning": "(noun) horse | (rzecz.) koń",
+      "sentence": "马很大。 = The horse is big. || Koń jest duży."
     },
     {
       "hanzi": "马路",
       "pinyin": "mǎlù",
-      "meaning": "(noun) road",
-      "sentence": "过马路以前，请先看看有没有车。 = Before crossing the road, check whether there are any cars."
+      "meaning": "(noun) road | (rzecz.) ulica; droga",
+      "sentence": "过马路要小心。 = Be careful crossing the road. || Przechodząc przez ulicę, uważaj."
     },
     {
       "hanzi": "马上",
       "pinyin": "mǎshàng",
-      "meaning": "(adverb) immediately",
-      "sentence": "我们先把这件事说清楚，再用马上造句。 = Let’s clarify this matter first, then make a sentence using immediately."
+      "meaning": "(adverb) immediately | (przysł.) natychmiast; zaraz",
+      "sentence": "我马上来。 = I’m coming right away. || Zaraz przyjdę."
     },
     {
       "hanzi": "满意",
       "pinyin": "mǎnyì",
-      "meaning": "(verb) satisfied",
-      "sentence": "他决定明天满意，今天先做好准备。 = He has decided to satisfied tomorrow and is getting ready today."
+      "meaning": "(verb) satisfied | (czas.) być zadowolonym",
+      "sentence": "我很满意。 = I am satisfied. || Jestem zadowolony/zadowolona."
     },
     {
       "hanzi": "毛",
       "pinyin": "máo",
-      "meaning": "(classifier/noun) measure word for money; (hair)",
-      "sentence": "这支笔三元五角，我付了五元。 = This pen costs three yuan and fifty cents; I paid five yuan."
+      "meaning": "(classifier/noun) measure word for money; hair | (klasyf./rzecz.) jiao; włos",
+      "sentence": "五毛。 = Fifty cents. || Pięć jiao."
     },
     {
       "hanzi": "米",
       "pinyin": "mǐ",
-      "meaning": "(classifier) meter",
-      "sentence": "从我家到车站大约有五百米。 = It’s about five hundred meters from my home to the station."
+      "meaning": "(classifier) meter | (klasyf.) metr",
+      "sentence": "一百米。 = One hundred meters. || Sto metrów."
     },
     {
       "hanzi": "面前",
       "pinyin": "miànqián",
-      "meaning": "(noun) in front of",
-      "sentence": "老师面前放着一叠作业。 = A stack of homework is in front of the teacher."
+      "meaning": "(noun) in front of | (rzecz.) przed; w obecności",
+      "sentence": "他在我面前。 = He is in front of me. || On jest przede mną."
     },
     {
       "hanzi": "名单",
       "pinyin": "míngdān",
-      "meaning": "(noun) name list",
-      "sentence": "我把名单放在桌子上，出门时再拿。 = I put a name list on the table and take it when I leave.",
-      "etymology": "名 = name; 单 = list"
+      "meaning": "(noun) name list | (rzecz.) lista nazwisk",
+      "sentence": "这是名单。 = This is the name list. || To lista nazwisk.",
+      "etymology": "名 = name; 单 = list || 名 = imię; 单 = lista"
     },
     {
       "hanzi": "名人",
       "pinyin": "míngrén",
-      "meaning": "(noun) famous person",
-      "sentence": "我们班有一位名人，大家都很喜欢他。 = There is a famous person in our class, and everyone likes him."
+      "meaning": "(noun) famous person | (rzecz.) znana osoba",
+      "sentence": "他是名人。 = He is a famous person. || On jest znaną osobą."
     },
     {
       "hanzi": "明白",
       "pinyin": "míngbai",
-      "meaning": "(adjective/verb) to understand; clear",
-      "sentence": "这个办法很明白，我们就这样做吧。 = This solution is understand, so let’s do it this way."
+      "meaning": "(adjective/verb) clear; to understand | (przym./czas.) jasny; rozumieć",
+      "sentence": "我明白了。 = I understand. || Rozumiem."
     },
     {
       "hanzi": "男人",
       "pinyin": "nánrén",
-      "meaning": "(noun) man",
-      "sentence": "我们班有一位男人，大家都很喜欢他。 = There is a man in our class, and everyone likes him.",
-      "etymology": "男 = male; 人 = person"
+      "meaning": "(noun) man | (rzecz.) mężczyzna",
+      "sentence": "那个男人很高。 = That man is tall. || Ten mężczyzna jest wysoki.",
+      "etymology": "男 = male; 人 = person || 男 = męski; 人 = osoba"
     },
     {
       "hanzi": "男生",
       "pinyin": "nánshēng",
-      "meaning": "(noun) boy student",
-      "sentence": "我们班有一位男生，大家都很喜欢他。 = There is a boy student in our class, and everyone likes him.",
-      "etymology": "男 = male; 生 = student"
+      "meaning": "(noun) boy student | (rzecz.) uczeń; chłopiec",
+      "sentence": "他是男生。 = He is a boy student. || On jest uczniem.",
+      "etymology": "男 = male; 生 = student || 男 = męski; 生 = uczeń"
     },
     {
       "hanzi": "南",
       "pinyin": "nán",
-      "meaning": "(noun) south",
-      "sentence": "从这儿往南走就是火车站。 = The train station is south of here."
+      "meaning": "(noun) south | (rzecz.) południe",
+      "sentence": "南边很暖和。 = The south is warm. || Południe jest ciepłe."
     },
     {
       "hanzi": "南方",
       "pinyin": "nánfāng",
-      "meaning": "(noun) south",
-      "sentence": "冬天南方的天气比北方暖和。 = The weather in the south is warmer than in the north in winter.",
-      "etymology": "南 = south; 方 = direction, region"
+      "meaning": "(noun) south | (rzecz.) południe; region południowy",
+      "sentence": "南方下雨多。 = It rains a lot in the south. || Na południu dużo pada.",
+      "etymology": "南 = south; 方 = direction, region || 南 = południe; 方 = kierunek, region"
     },
     {
       "hanzi": "难",
       "pinyin": "nán",
-      "meaning": "(adjective/verb) difficult; (to make difficult)",
-      "sentence": "这道题有点儿难，我需要再想一想。 = This question is a little difficult; I need to think about it some more."
+      "meaning": "(adjective/verb) difficult; to make difficult | (przym./czas.) trudny; utrudniać",
+      "sentence": "这道题很难。 = This question is difficult. || To pytanie jest trudne."
     },
     {
       "hanzi": "难过",
       "pinyin": "nánguò",
-      "meaning": "(adjective) sad",
-      "sentence": "听到这个消息以后，我觉得很难过。 = I felt sad after hearing the news."
+      "meaning": "(adjective) sad | (przym.) smutny",
+      "sentence": "我很难过。 = I am sad. || Jestem smutny/smutna."
     },
     {
       "hanzi": "难看",
       "pinyin": "nánkàn",
-      "meaning": "(adjective) ugly",
-      "sentence": "这件衣服颜色太深，穿起来不好看。 = The color of this piece of clothing is too dark, and it doesn’t look good."
+      "meaning": "(adjective) ugly | (przym.) brzydki",
+      "sentence": "这件衣服很难看。 = This clothing is ugly. || To ubranie jest brzydkie."
     },
     {
       "hanzi": "难题",
       "pinyin": "nántí",
-      "meaning": "(noun) difficult problem",
-      "sentence": "大家吃饭的时候都谈到了难题。 = Everyone talked about a difficult problem over a meal.",
-      "etymology": "难 = difficult; 题 = problem, question"
+      "meaning": "(noun) difficult problem | (rzecz.) trudny problem",
+      "sentence": "这是一个难题。 = This is a difficult problem. || To trudny problem.",
+      "etymology": "难 = difficult; 题 = problem, question || 难 = trudny; 题 = problem, pytanie"
     },
     {
       "hanzi": "难听",
       "pinyin": "nántīng",
-      "meaning": "(adjective) unpleasant to hear",
-      "sentence": "这个办法很难听，我们就这样做吧。 = This solution is unpleasant to hear, so let’s do it this way."
+      "meaning": "(adjective) unpleasant to hear | (przym.) nieprzyjemny dla ucha",
+      "sentence": "这首歌很难听。 = This song sounds bad. || Ta piosenka brzmi źle."
     },
     {
       "hanzi": "年级",
       "pinyin": "niánjí",
-      "meaning": "(noun) grade",
-      "sentence": "大家吃饭的时候都谈到了年级。 = Everyone talked about a grade over a meal.",
-      "etymology": "年 = school year; 级 = grade, level"
+      "meaning": "(noun) grade | (rzecz.) klasa; rocznik",
+      "sentence": "我上三年级。 = I am in third grade. || Jestem w trzeciej klasie.",
+      "etymology": "年 = school year; 级 = grade, level || 年 = rok szkolny; 级 = klasa, poziom"
     },
     {
       "hanzi": "年轻",
       "pinyin": "niánqīng",
-      "meaning": "(adjective) young",
-      "sentence": "她虽然年轻，但是工作经验很多。 = Although she is young, she has a lot of work experience."
+      "meaning": "(adjective) young | (przym.) młody",
+      "sentence": "她很年轻。 = She is young. || Ona jest młoda."
     },
     {
       "hanzi": "牛",
       "pinyin": "niú",
-      "meaning": "(noun/adjective) cow; (awesome)",
-      "sentence": "我们在农场看见了很多牛。 = We saw many cows on the farm."
+      "meaning": "(noun/adjective) cow; awesome | (rzecz./przym.) krowa; wspaniały",
+      "sentence": "牛在吃草。 = The cow is eating grass. || Krowa je trawę."
     },
     {
       "hanzi": "努力",
       "pinyin": "nǔlì",
-      "meaning": "(verb/adjective) to work hard; hardworking",
-      "sentence": "他努力学习汉语，进步很快。 = He studies Chinese hard and is making quick progress."
+      "meaning": "(verb/adjective) to work hard; hardworking | (czas./przym.) starać się; pracowity",
+      "sentence": "我努力学习。 = I study hard. || Uczę się pilnie."
     },
     {
       "hanzi": "女人",
       "pinyin": "nǚrén",
-      "meaning": "(noun) woman",
-      "sentence": "我们班有一位女人，大家都很喜欢他。 = There is a woman in our class, and everyone likes him.",
-      "etymology": "女 = female; 人 = person"
+      "meaning": "(noun) woman | (rzecz.) kobieta",
+      "sentence": "那个女人是老师。 = That woman is a teacher. || Ta kobieta jest nauczycielką.",
+      "etymology": "女 = female; 人 = person || 女 = żeński; 人 = osoba"
     },
     {
       "hanzi": "女生",
       "pinyin": "nǚshēng",
-      "meaning": "(noun) girl student",
-      "sentence": "我们班有一位女生，大家都很喜欢他。 = There is a girl student in our class, and everyone likes him.",
-      "etymology": "女 = female; 生 = student"
+      "meaning": "(noun) girl student | (rzecz.) uczennica; dziewczyna",
+      "sentence": "她是女生。 = She is a girl student. || Ona jest uczennicą.",
+      "etymology": "女 = female; 生 = student || 女 = żeński; 生 = uczeń"
     },
     {
       "hanzi": "爬",
       "pinyin": "pá",
-      "meaning": "(verb) to climb",
-      "sentence": "天气好的时候，我们去山上爬山。 = When the weather is nice, we go climbing in the mountains."
+      "meaning": "(verb) to climb | (czas.) wspinać się; pełzać",
+      "sentence": "我爬山。 = I climb a mountain. || Wchodzę na górę."
     },
     {
       "hanzi": "怕",
       "pinyin": "pà",
-      "meaning": "(verb/adverb) to fear; (perhaps)",
-      "sentence": "他决定明天怕，今天先做好准备。 = He has decided to fear tomorrow and is getting ready today."
+      "meaning": "(verb/adverb) to fear; perhaps | (czas./przysł.) bać się; może",
+      "sentence": "我怕狗。 = I am afraid of dogs. || Boję się psów."
     },
     {
       "hanzi": "拍照",
       "pinyin": "pāizhào",
-      "meaning": "(verb) to take a photo",
-      "sentence": "他决定明天拍照，今天先做好准备。 = He has decided to take a photo tomorrow and is getting ready today.",
-      "etymology": "拍 = to take; 照 = photo"
+      "meaning": "(verb) to take a photo | (czas.) robić zdjęcie",
+      "sentence": "我拍照。 = I take a photo. || Robię zdjęcie.",
+      "etymology": "拍 = to take; 照 = photo || 拍 = robić; 照 = zdjęcie"
     },
     {
       "hanzi": "盘子",
       "pinyin": "pánzi",
-      "meaning": "(noun) plate",
-      "sentence": "我把盘子放在桌子上，出门时再拿。 = I put a plate on the table and take it when I leave.",
-      "etymology": "盘 = plate; 子 = noun suffix"
+      "meaning": "(noun) plate | (rzecz.) talerz",
+      "sentence": "盘子在桌上。 = The plate is on the table. || Talerz jest na stole.",
+      "etymology": "盘 = plate; 子 = noun suffix || 盘 = talerz; 子 = przyrostek rzeczownikowy"
     },
     {
       "hanzi": "胖",
       "pinyin": "pàng",
-      "meaning": "(adjective) fat",
-      "sentence": "这只猫很胖，整天都在睡觉。 = This cat is fat and sleeps all day."
+      "meaning": "(adjective) fat | (przym.) gruby; pulchny",
+      "sentence": "这只猫很胖。 = This cat is fat. || Ten kot jest gruby."
     },
     {
       "hanzi": "啤酒",
       "pinyin": "píjiǔ",
-      "meaning": "(noun) beer",
-      "sentence": "吃晚饭的时候，他喝了一瓶啤酒。 = He had a bottle of beer with dinner."
+      "meaning": "(noun) beer | (rzecz.) piwo",
+      "sentence": "他喝啤酒。 = He drinks beer. || On pije piwo."
     },
     {
       "hanzi": "平时",
       "pinyin": "píngshí",
-      "meaning": "(noun) usually",
-      "sentence": "大家吃饭的时候都谈到了平时。 = Everyone talked about an usually over a meal."
+      "meaning": "(noun) usually | (rzecz.) zwykle; na co dzień",
+      "sentence": "平时我很忙。 = I am usually busy. || Zwykle jestem zajęty/zajęta."
     },
     {
       "hanzi": "瓶子",
       "pinyin": "píngzi",
-      "meaning": "(noun) bottle",
-      "sentence": "我把瓶子放在桌子上，出门时再拿。 = I put a bottle on the table and take it when I leave.",
-      "etymology": "瓶 = bottle; 子 = noun suffix"
+      "meaning": "(noun) bottle | (rzecz.) butelka",
+      "sentence": "瓶子在桌上。 = The bottle is on the table. || Butelka jest na stole.",
+      "etymology": "瓶 = bottle; 子 = noun suffix || 瓶 = butelka; 子 = przyrostek rzeczownikowy"
     },
     {
       "hanzi": "其实",
       "pinyin": "qíshí",
-      "meaning": "(adverb) actually",
-      "sentence": "我以为他不喜欢茶，其实他每天都喝。 = I thought he didn’t like tea, but actually he drinks it every day."
+      "meaning": "(adverb) actually | (przysł.) właściwie; w rzeczywistości",
+      "sentence": "其实他不忙。 = Actually, he is not busy. || Właściwie on nie jest zajęty."
     },
     {
       "hanzi": "其他",
       "pinyin": "qítā",
-      "meaning": "(pronoun) other",
-      "sentence": "我先拿这些书，其他的放在桌上吧。 = I’ll take these books first; put the others on the table."
+      "meaning": "(pronoun) other | (zaim.) inny; pozostały",
+      "sentence": "其他人来了。 = Other people came. || Inni przyszli."
     },
     {
       "hanzi": "奇怪",
       "pinyin": "qíguài",
-      "meaning": "(adjective) strange",
-      "sentence": "今天外面很安静，有点儿奇怪。 = It’s unusually quiet outside today."
+      "meaning": "(adjective) strange | (przym.) dziwny",
+      "sentence": "这很奇怪。 = This is strange. || To jest dziwne."
     },
     {
       "hanzi": "骑",
       "pinyin": "qí",
-      "meaning": "(verb) to ride",
-      "sentence": "我每天骑自行车去上学。 = I ride my bicycle to school every day."
+      "meaning": "(verb) to ride | (czas.) jeździć; jechać",
+      "sentence": "我骑车。 = I ride a bike. || Jeżdżę na rowerze."
     },
     {
       "hanzi": "起",
       "pinyin": "qǐ",
-      "meaning": "(verb/classifier) to rise, to get up; (measure word for events)",
-      "sentence": "这次旅行一共去了十个人。 = A total of ten people went on this trip."
+      "meaning": "(verb/classifier) to rise, to get up; measure word for events | (czas./klasyf.) wstawać; klasyfikator wydarzeń",
+      "sentence": "我七点起。 = I get up at seven. || Wstaję o siódmej."
     },
     {
       "hanzi": "起飞",
       "pinyin": "qǐfēi",
-      "meaning": "(verb) to take off",
-      "sentence": "他决定明天起飞，今天先做好准备。 = He has decided to take off tomorrow and is getting ready today."
+      "meaning": "(verb) to take off | (czas.) startować",
+      "sentence": "飞机起飞了。 = The plane took off. || Samolot wystartował."
     },
     {
       "hanzi": "汽车",
       "pinyin": "qìchē",
-      "meaning": "(noun) car",
-      "sentence": "下雨的时候我们开汽车去超市。 = When it rains, we drive to the supermarket."
+      "meaning": "(noun) car | (rzecz.) samochód",
+      "sentence": "这是汽车。 = This is a car. || To samochód."
     },
     {
       "hanzi": "铅笔",
       "pinyin": "qiānbǐ",
-      "meaning": "(noun) pencil",
-      "sentence": "大家吃饭的时候都谈到了铅笔。 = Everyone talked about a pencil over a meal."
+      "meaning": "(noun) pencil | (rzecz.) ołówek",
+      "sentence": "我用铅笔。 = I use a pencil. || Używam ołówka."
     },
     {
       "hanzi": "前年",
       "pinyin": "qiánnián",
-      "meaning": "(noun) the year before last",
-      "sentence": "前年我在北京住了半年。 = I lived in Beijing for half a year the year before last.",
-      "etymology": "前 = before, previous; 年 = year"
+      "meaning": "(noun) the year before last | (rzecz.) przed dwoma laty",
+      "sentence": "前年我去了北京。 = I went to Beijing the year before last. || Przed dwoma laty pojechałem/pojechałam do Pekinu.",
+      "etymology": "前 = before, previous; 年 = year || 前 = przed, poprzedni; 年 = rok"
     },
     {
       "hanzi": "前天",
       "pinyin": "qiántiān",
-      "meaning": "(noun) the day before yesterday",
-      "sentence": "前天晚上我们一起吃了晚饭。 = We had dinner together the evening before last.",
-      "etymology": "前 = before, previous; 天 = day"
+      "meaning": "(noun) the day before yesterday | (rzecz.) przedwczoraj",
+      "sentence": "前天我休息。 = I rested the day before yesterday. || Przedwczoraj odpoczywałem/odpoczywałam.",
+      "etymology": "前 = before, previous; 天 = day || 前 = przed, poprzedni; 天 = dzień"
     },
     {
       "hanzi": "清楚",
       "pinyin": "qīngchu",
-      "meaning": "(adjective/verb) clear, obvious; to understand",
-      "sentence": "这个办法很清楚，我们就这样做吧。 = This solution is clear, so let’s do it this way.",
-      "etymology": "清 = clear; 楚 = clear, distinct"
+      "meaning": "(adjective/verb) clear; to understand | (przym./czas.) jasny, wyraźny; rozumieć",
+      "sentence": "我听清楚了。 = I heard clearly. || Usłyszałem/usłyszałam wyraźnie.",
+      "etymology": "清 = clear; 楚 = clear, distinct || 清 = jasny; 楚 = wyraźny"
     },
     {
       "hanzi": "请假",
       "pinyin": "qǐngjià",
-      "meaning": "(verb) to ask for leave",
-      "sentence": "他决定明天请假，今天先做好准备。 = He has decided to ask for leave tomorrow and is getting ready today.",
-      "etymology": "请 = to request; 假 = leave, time off"
+      "meaning": "(verb) to ask for leave | (czas.) prosić o urlop; brać wolne",
+      "sentence": "我明天请假。 = I ask for leave tomorrow. || Jutro biorę wolne.",
+      "etymology": "请 = to request; 假 = leave, time off || 请 = prosić; 假 = urlop, wolne"
     },
     {
       "hanzi": "请客",
       "pinyin": "qǐngkè",
-      "meaning": "(verb) to invite guests, to treat someone",
-      "sentence": "他决定明天请客，今天先做好准备。 = He has decided to invite guests tomorrow and is getting ready today."
+      "meaning": "(verb) to invite guests, to treat someone | (czas.) zapraszać; stawiać",
+      "sentence": "今天我请客。 = I treat today. || Dziś ja stawiam."
     },
     {
       "hanzi": "秋天",
       "pinyin": "qiūtiān",
-      "meaning": "(noun) autumn",
-      "sentence": "秋天的时候，街上有很多人。 = There are many people in the street during autumn.",
-      "etymology": "秋 = autumn; 天 = day, season"
+      "meaning": "(noun) autumn | (rzecz.) jesień",
+      "sentence": "秋天很凉快。 = Autumn is cool. || Jesienią jest chłodno.",
+      "etymology": "秋 = autumn; 天 = day, season || 秋 = jesień; 天 = dzień, pora roku"
     },
     {
       "hanzi": "球场",
       "pinyin": "qiúchǎng",
-      "meaning": "(noun) sports field, court",
-      "sentence": "孩子们在球场上踢足球。 = The children are playing soccer on the field.",
-      "etymology": "球 = ball, sport; 场 = field, court"
+      "meaning": "(noun) sports field, court | (rzecz.) boisko; kort",
+      "sentence": "孩子在球场玩。 = The children play on the court. || Dzieci bawią się na boisku.",
+      "etymology": "球 = ball, sport; 场 = field, court || 球 = piłka, sport; 场 = boisko, kort"
     },
     {
       "hanzi": "裙子",
       "pinyin": "qúnzi",
-      "meaning": "(noun) skirt",
-      "sentence": "她穿了一条新裙子去参加晚会。 = She wore a new skirt to the party."
+      "meaning": "(noun) skirt | (rzecz.) spódnica",
+      "sentence": "她穿裙子。 = She wears a skirt. || Ona nosi spódnicę."
     },
     {
       "hanzi": "然后",
       "pinyin": "ránhòu",
-      "meaning": "(conjunction) then, afterwards",
-      "sentence": "我们先吃晚饭，然后去看电影。 = We’ll have dinner first and then go to a movie.",
-      "etymology": "然后 = then"
+      "meaning": "(conjunction) then, afterwards | (spój.) potem; następnie",
+      "sentence": "我先吃饭，然后回家。 = I eat first, then go home. || Najpierw jem, potem wracam do domu.",
+      "etymology": "然后 = then || 然后 = potem"
     },
     {
       "hanzi": "热情",
       "pinyin": "rèqíng",
-      "meaning": "(adjective) enthusiastic",
-      "sentence": "饭店的服务员很热情，帮我们找了座位。 = The restaurant’s server was very welcoming and found us a table."
+      "meaning": "(adjective) enthusiastic | (przym.) entuzjastyczny; serdeczny",
+      "sentence": "他很热情。 = He is enthusiastic. || On jest entuzjastyczny."
     },
     {
       "hanzi": "认得",
       "pinyin": "rènde",
-      "meaning": "(verb) to recognize, to know",
-      "sentence": "他决定明天认得，今天先做好准备。 = He has decided to recognize tomorrow and is getting ready today."
+      "meaning": "(verb) to recognize, to know | (czas.) rozpoznawać; znać",
+      "sentence": "我认得他。 = I recognize him. || Rozpoznaję go."
     },
     {
       "hanzi": "认为",
       "pinyin": "rènwéi",
-      "meaning": "(verb) to think, to consider",
-      "sentence": "他决定明天认为，今天先做好准备。 = He has decided to think tomorrow and is getting ready today."
+      "meaning": "(verb) to think, to consider | (czas.) uważać; sądzić",
+      "sentence": "我认为很好。 = I think it is good. || Uważam, że to dobre."
     },
     {
       "hanzi": "认真",
       "pinyin": "rènzhēn",
-      "meaning": "(adjective) serious, earnest",
-      "sentence": "她认真地听老师讲课。 = She listens carefully to the teacher’s lesson."
+      "meaning": "(adjective) serious, earnest | (przym.) poważny; sumienny",
+      "sentence": "他学习很认真。 = He studies seriously. || On uczy się poważnie."
     },
     {
       "hanzi": "容易",
       "pinyin": "róngyì",
-      "meaning": "(adjective) easy",
-      "sentence": "这道题很容易，大家都会做。 = This question is easy; everyone can do it."
+      "meaning": "(adjective) easy | (przym.) łatwy",
+      "sentence": "这很容易。 = This is easy. || To jest łatwe."
     },
     {
       "hanzi": "如果",
       "pinyin": "rúguǒ",
-      "meaning": "(conjunction) if",
-      "sentence": "如果明天不下雨，我们就去公园。 = If it doesn’t rain tomorrow, we’ll go to the park.",
-      "etymology": "如果 = if"
+      "meaning": "(conjunction) if | (spój.) jeśli; gdyby",
+      "sentence": "如果下雨，我不去。 = If it rains, I won’t go. || Jeśli będzie padać, nie pójdę.",
+      "etymology": "如果 = if || 如果 = jeśli"
     },
     {
       "hanzi": "伞",
       "pinyin": "sǎn",
-      "meaning": "(noun) umbrella",
-      "sentence": "我把伞放在桌子上，出门时再拿。 = I put an umbrella on the table and take it when I leave."
+      "meaning": "(noun) umbrella | (rzecz.) parasol",
+      "sentence": "我带伞。 = I bring an umbrella. || Biorę parasol."
     },
     {
       "hanzi": "扫",
       "pinyin": "sǎo",
-      "meaning": "(verb) to sweep",
-      "sentence": "他决定明天扫，今天先做好准备。 = He has decided to sweep tomorrow and is getting ready today."
+      "meaning": "(verb) to sweep | (czas.) zamiatać",
+      "sentence": "我扫地。 = I sweep the floor. || Zamiatam podłogę."
     },
     {
       "hanzi": "沙发",
       "pinyin": "shāfā",
-      "meaning": "(noun) sofa",
-      "sentence": "我把沙发放在桌子上，出门时再拿。 = I put a sofa on the table and take it when I leave."
+      "meaning": "(noun) sofa | (rzecz.) sofa",
+      "sentence": "沙发很舒服。 = The sofa is comfortable. || Sofa jest wygodna."
     },
     {
       "hanzi": "山",
       "pinyin": "shān",
-      "meaning": "(noun) mountain",
-      "sentence": "大家吃饭的时候都谈到了山。 = Everyone talked about a mountain over a meal."
+      "meaning": "(noun) mountain | (rzecz.) góra",
+      "sentence": "山很高。 = The mountain is high. || Góra jest wysoka."
     },
     {
       "hanzi": "上衣",
       "pinyin": "shàngyī",
-      "meaning": "(noun) jacket, top garment",
-      "sentence": "这件上衣颜色很好看，也很便宜。 = This top is a nice color and is inexpensive.",
-      "etymology": "上 = upper; 衣 = clothing"
+      "meaning": "(noun) jacket, top garment | (rzecz.) bluzka; góra ubrania",
+      "sentence": "这件上衣很好看。 = This top is pretty. || Ta bluzka jest ładna.",
+      "etymology": "上 = upper; 衣 = clothing || 上 = górny; 衣 = ubranie"
     },
     {
       "hanzi": "勺子",
       "pinyin": "sháozi",
-      "meaning": "(noun) spoon",
-      "sentence": "大家吃饭的时候都谈到了勺子。 = Everyone talked about a spoon over a meal."
+      "meaning": "(noun) spoon | (rzecz.) łyżka",
+      "sentence": "我用勺子。 = I use a spoon. || Używam łyżki."
     },
     {
       "hanzi": "身边",
       "pinyin": "shēnbiān",
-      "meaning": "(noun) by one’s side",
-      "sentence": "有朋友在身边，我觉得很安心。 = Having friends by my side makes me feel at ease."
+      "meaning": "(noun) by one’s side | (rzecz.) przy sobie; obok",
+      "sentence": "他在我身边。 = He is by my side. || On jest przy mnie."
     },
     {
       "hanzi": "身高",
       "pinyin": "shēngāo",
-      "meaning": "(noun) height",
-      "sentence": "他的身高是一米八。 = He is 1.8 meters tall.",
-      "etymology": "身 = body; 高 = height, tall"
+      "meaning": "(noun) height | (rzecz.) wzrost",
+      "sentence": "他的身高是一米八。 = He is 1.8 meters tall. || Jego wzrost to 1,8 metra.",
+      "etymology": "身 = body; 高 = height, tall || 身 = ciało; 高 = wzrost, wysoki"
     },
     {
       "hanzi": "生活",
       "pinyin": "shēnghuó",
-      "meaning": "(noun/verb) life; to live",
-      "sentence": "她喜欢现在的生活，每天都很忙。 = She likes her life now and is busy every day.",
-      "etymology": "生 = life; 活 = to live"
+      "meaning": "(noun/verb) life; to live | (rzecz./czas.) życie; żyć",
+      "sentence": "生活很好。 = Life is good. || Życie jest dobre.",
+      "etymology": "生 = life; 活 = to live || 生 = życie; 活 = żyć"
     },
     {
       "hanzi": "生气",
       "pinyin": "shēngqì",
-      "meaning": "(verb) to get angry",
-      "sentence": "他决定明天生气，今天先做好准备。 = He has decided to get angry tomorrow and is getting ready today."
+      "meaning": "(verb) to get angry | (czas.) złościć się; denerwować się",
+      "sentence": "他生气了。 = He got angry. || On się zdenerwował."
     },
     {
       "hanzi": "声",
       "pinyin": "shēng",
-      "meaning": "(noun/classifier) sound, voice; measure word for sounds",
-      "sentence": "听见门外有声音，我就出去看了看。 = I heard a sound outside the door, so I went to look."
+      "meaning": "(noun/classifier) sound, voice; measure word for sounds | (rzecz./klasyf.) dźwięk, głos; klasyfikator dźwięków",
+      "sentence": "我听见一声。 = I heard a sound. || Usłyszałem/usłyszałam dźwięk."
     },
     {
       "hanzi": "声音",
       "pinyin": "shēngyīn",
-      "meaning": "(noun) sound",
-      "sentence": "你说话的声音太小，我没听见。 = Your voice is so quiet that I couldn’t hear you.",
-      "etymology": "声 = sound; 音 = sound, tone"
+      "meaning": "(noun) sound | (rzecz.) dźwięk; głos",
+      "sentence": "声音很大。 = The sound is loud. || Dźwięk jest głośny.",
+      "etymology": "声 = sound; 音 = sound, tone || 声 = dźwięk; 音 = dźwięk, ton"
     },
     {
       "hanzi": "世界",
       "pinyin": "shìjiè",
-      "meaning": "(noun) world",
-      "sentence": "我希望有一天能去看看世界。 = I hope I can travel around the world someday.",
-      "etymology": "世界 = world; This is a fixed modern compound; its meaning is not a literal sum of the characters."
+      "meaning": "(noun) world | (rzecz.) świat",
+      "sentence": "世界很大。 = The world is big. || Świat jest duży.",
+      "etymology": "世界 = world || 世界 = świat"
     },
     {
       "hanzi": "市",
       "pinyin": "shì",
-      "meaning": "(noun) city",
-      "sentence": "大家吃饭的时候都谈到了市。 = Everyone talked about a city over a meal."
+      "meaning": "(noun) city | (rzecz.) miasto",
+      "sentence": "这个市很大。 = This city is big. || To miasto jest duże."
     },
     {
       "hanzi": "试",
       "pinyin": "shì",
-      "meaning": "(verb) to try",
-      "sentence": "他决定明天试，今天先做好准备。 = He has decided to try tomorrow and is getting ready today."
+      "meaning": "(verb) to try | (czas.) próbować",
+      "sentence": "我试一试。 = I’ll try. || Spróbuję."
     },
     {
       "hanzi": "室",
       "pinyin": "shì",
-      "meaning": "(noun) room",
-      "sentence": "大家吃饭的时候都谈到了室。 = Everyone talked about a room over a meal."
+      "meaning": "(noun) room | (rzecz.) pokój; sala",
+      "sentence": "这是教室。 = This is a classroom. || To klasa."
     },
     {
       "hanzi": "收",
       "pinyin": "shōu",
-      "meaning": "(verb) to receive",
-      "sentence": "他决定明天收，今天先做好准备。 = He has decided to receive tomorrow and is getting ready today."
+      "meaning": "(verb) to receive | (czas.) otrzymywać; odbierać",
+      "sentence": "我收礼物。 = I receive a gift. || Otrzymuję prezent."
     },
     {
       "hanzi": "收到",
       "pinyin": "shōudào",
-      "meaning": "(verb) to receive",
-      "sentence": "他决定明天收到，今天先做好准备。 = He has decided to receive tomorrow and is getting ready today."
+      "meaning": "(verb) to receive | (czas.) otrzymywać; odbierać",
+      "sentence": "我收到邮件了。 = I received the email. || Otrzymałem/otrzymałam e-mail."
     },
     {
       "hanzi": "受",
       "pinyin": "shòu",
-      "meaning": "(verb) to receive, to be affected",
-      "sentence": "他决定明天受，今天先做好准备。 = He has decided to receive tomorrow and is getting ready today."
+      "meaning": "(verb) to receive, to be affected | (czas.) otrzymywać; podlegać",
+      "sentence": "我受到帮助。 = I received help. || Otrzymałem/otrzymałam pomoc."
     },
     {
       "hanzi": "受到",
       "pinyin": "shòudào",
-      "meaning": "(verb) to receive, to be subjected to",
-      "sentence": "他决定明天受到，今天先做好准备。 = He has decided to receive tomorrow and is getting ready today."
+      "meaning": "(verb) to receive, to be subjected to | (czas.) otrzymywać; doświadczać",
+      "sentence": "他受到表扬。 = He received praise. || Otrzymał pochwałę."
     },
     {
       "hanzi": "瘦",
       "pinyin": "shòu",
-      "meaning": "(adjective) thin, slim",
-      "sentence": "她最近瘦了一些，身体也更好了。 = She has lost some weight recently and is feeling better."
+      "meaning": "(adjective) thin, slim | (przym.) szczupły; chudy",
+      "sentence": "她很瘦。 = She is thin. || Ona jest szczupła."
     },
     {
       "hanzi": "叔叔",
       "pinyin": "shūshu",
-      "meaning": "(noun) uncle"
+      "meaning": "(noun) uncle | (rzecz.) wujek"
     },
     {
       "hanzi": "树",
       "pinyin": "shù",
-      "meaning": "(noun) tree",
-      "sentence": "这棵树下面有一张桌子。 = There is a table under this tree."
+      "meaning": "(noun) tree | (rzecz.) drzewo",
+      "sentence": "树很高。 = The tree is tall. || Drzewo jest wysokie."
     },
     {
       "hanzi": "数学",
       "pinyin": "shùxué",
-      "meaning": "(noun) mathematics",
-      "sentence": "大家吃饭的时候都谈到了数学。 = Everyone talked about mathematics over a meal.",
-      "etymology": "数 = number; 学 = study, subject"
+      "meaning": "(noun) mathematics | (rzecz.) matematyka",
+      "sentence": "我喜欢数学。 = I like math. || Lubię matematykę.",
+      "etymology": "数 = number; 学 = study, subject || 数 = liczba; 学 = nauka, przedmiot"
     },
     {
       "hanzi": "刷",
       "pinyin": "shuā",
-      "meaning": "(verb) to brush, to scrub",
-      "sentence": "他决定明天刷，今天先做好准备。 = He has decided to brush tomorrow and is getting ready today."
+      "meaning": "(verb) to brush, to scrub | (czas.) szczotkować; czyścić",
+      "sentence": "我刷牙。 = I brush my teeth. || Myję zęby."
     },
     {
       "hanzi": "双",
       "pinyin": "shuāng",
-      "meaning": "(classifier) pair, measure word for pairs",
-      "sentence": "我想买一双舒服的鞋。 = I’d like to buy a comfortable pair of shoes."
+      "meaning": "(classifier) pair, measure word for pairs | (klasyf.) para",
+      "sentence": "一双鞋。 = A pair of shoes. || Para butów."
     },
     {
       "hanzi": "水平",
       "pinyin": "shuǐpíng",
-      "meaning": "(noun) level, standard",
-      "sentence": "他每天练习，现在汉语水平提高了很多。 = He practices every day, and his Chinese level has improved a lot.",
-      "etymology": "水 = level, surface; 平 = flat, level"
+      "meaning": "(noun) level, standard | (rzecz.) poziom; standard",
+      "sentence": "他的汉语水平很高。 = His Chinese level is high. || Jego poziom chińskiego jest wysoki.",
+      "etymology": "水 = level, surface; 平 = flat, level || 水 = poziom, powierzchnia; 平 = płaski, równy"
     },
     {
       "hanzi": "司机",
       "pinyin": "sījī",
-      "meaning": "(noun) driver",
-      "sentence": "我们班有一位司机，大家都很喜欢他。 = There is a driver in our class, and everyone likes him.",
-      "etymology": "司 = to manage; 机 = vehicle, machine"
+      "meaning": "(noun) driver | (rzecz.) kierowca",
+      "sentence": "他是司机。 = He is a driver. || On jest kierowcą.",
+      "etymology": "司 = to manage; 机 = vehicle, machine || 司 = kierować; 机 = pojazd, maszyna"
     },
     {
       "hanzi": "四季",
       "pinyin": "sìjì",
-      "meaning": "(noun) four seasons",
-      "sentence": "这个地方四季都很漂亮。 = This place is beautiful in all four seasons.",
-      "etymology": "四 = four; 季 = seasons"
+      "meaning": "(noun) four seasons | (rzecz.) cztery pory roku",
+      "sentence": "这里有四季。 = There are four seasons here. || Tutaj są cztery pory roku.",
+      "etymology": "四 = four; 季 = seasons || 四 = cztery; 季 = pory roku"
     },
     {
       "hanzi": "太阳",
       "pinyin": "tàiyáng",
-      "meaning": "(noun) sun",
-      "sentence": "今天的太阳很好，大家都出来散步了。 = The sun is nice today, so everyone came out for a walk.",
-      "etymology": "太 = great, supreme; 阳 = sun, sunshine"
+      "meaning": "(noun) sun | (rzecz.) słońce",
+      "sentence": "太阳出来了。 = The sun came out. || Słońce wyszło.",
+      "etymology": "太 = great, supreme; 阳 = sun, sunshine || 太 = wielki, najwyższy; 阳 = słońce, światło słoneczne"
     },
     {
       "hanzi": "糖",
       "pinyin": "táng",
-      "meaning": "(noun) candy, sugar",
-      "sentence": "周末我喜欢和朋友一起吃糖。 = I like eating candy with my friends on weekends."
+      "meaning": "(noun) candy, sugar | (rzecz.) cukierek; cukier",
+      "sentence": "孩子吃糖。 = The child eats candy. || Dziecko je cukierka."
     },
     {
       "hanzi": "特别",
       "pinyin": "tèbié",
-      "meaning": "(adjective/adverb) special; particularly",
-      "sentence": "今天的天气特别好，我们出去走走吧。 = The weather is especially nice today; let’s go for a walk."
+      "meaning": "(adjective/adverb) special; particularly | (przym./przysł.) specjalny; szczególnie",
+      "sentence": "今天特别冷。 = It is especially cold today. || Dziś jest szczególnie zimno."
     },
     {
       "hanzi": "提高",
       "pinyin": "tígāo",
-      "meaning": "(verb) to raise, to improve",
-      "sentence": "他决定明天提高，今天先做好准备。 = He has decided to raise tomorrow and is getting ready today."
+      "meaning": "(verb) to raise, to improve | (czas.) podnosić; poprawiać",
+      "sentence": "我提高汉语水平。 = I improve my Chinese level. || Poprawiam swój poziom chińskiego."
     },
     {
       "hanzi": "体育",
       "pinyin": "tǐyù",
-      "meaning": "(noun) physical education",
-      "sentence": "我最喜欢的体育运动是篮球。 = My favorite sport is basketball.",
-      "etymology": "体 = body; 育 = education, cultivation"
+      "meaning": "(noun) physical education | (rzecz.) wychowanie fizyczne; sport",
+      "sentence": "我喜欢体育。 = I like PE. || Lubię wychowanie fizyczne.",
+      "etymology": "体 = body; 育 = education, cultivation || 体 = ciało; 育 = edukacja, kształcenie"
     },
     {
       "hanzi": "体育馆",
       "pinyin": "tǐyùguǎn",
-      "meaning": "(noun) gymnasium",
-      "sentence": "比赛在学校的体育馆举行。 = The game is being held in the school gymnasium.",
-      "etymology": "体育 = physical education, sports; 馆 = venue, building"
+      "meaning": "(noun) gymnasium | (rzecz.) hala sportowa",
+      "sentence": "比赛在体育馆。 = The match is in the gym. || Mecz jest w hali sportowej.",
+      "etymology": "体育 = physical education, sports; 馆 = venue, building || 体育 = wychowanie fizyczne, sport; 馆 = obiekt, budynek"
     },
     {
       "hanzi": "甜",
       "pinyin": "tián",
-      "meaning": "(adjective) sweet",
-      "sentence": "这个西瓜很甜，大家都喜欢吃。 = This watermelon is sweet, and everyone likes it."
+      "meaning": "(adjective) sweet | (przym.) słodki",
+      "sentence": "西瓜很甜。 = The watermelon is sweet. || Arbuz jest słodki."
     },
     {
       "hanzi": "跳",
       "pinyin": "tiào",
-      "meaning": "(verb) to jump",
-      "sentence": "听到喜欢的歌，她高兴地跳了起来。 = She happily jumped up when she heard a song she liked."
+      "meaning": "(verb) to jump | (czas.) skakać",
+      "sentence": "孩子跳得很高。 = The child jumps high. || Dziecko skacze wysoko."
     },
     {
       "hanzi": "听说",
       "pinyin": "tīngshuō",
-      "meaning": "(verb) to hear said",
-      "sentence": "他决定明天听说，今天先做好准备。 = He has decided to hear said tomorrow and is getting ready today."
+      "meaning": "(verb) to hear said | (czas.) słyszeć; podobno",
+      "sentence": "我听说他结婚了。 = I heard he got married. || Słyszałem/słyszałam, że się ożenił."
     },
     {
       "hanzi": "挺",
       "pinyin": "tǐng",
-      "meaning": "(adverb/verb) quite, rather; (to endure)",
-      "sentence": "这家饭店的面条挺好吃。 = The noodles at this restaurant are quite tasty."
+      "meaning": "(adverb/verb) quite, rather; to endure | (przysł./czas.) całkiem; wytrzymywać",
+      "sentence": "这个挺好。 = This is quite good. || To jest całkiem dobre."
     },
     {
       "hanzi": "同事",
       "pinyin": "tóngshì",
-      "meaning": "(noun) colleague",
-      "sentence": "我们班有一位同事，大家都很喜欢他。 = There is a colleague in our class, and everyone likes him.",
-      "etymology": "同 = same; 事 = work, task"
+      "meaning": "(noun) colleague | (rzecz.) kolega z pracy",
+      "sentence": "他是我的同事。 = He is my colleague. || On jest moim kolegą z pracy.",
+      "etymology": "同 = same; 事 = work, task || 同 = ten sam; 事 = praca, zadanie"
     },
     {
       "hanzi": "同意",
       "pinyin": "tóngyì",
-      "meaning": "(verb) to agree",
-      "sentence": "他决定明天同意，今天先做好准备。 = He has decided to agree tomorrow and is getting ready today."
+      "meaning": "(verb) to agree | (czas.) zgadzać się",
+      "sentence": "我同意。 = I agree. || Zgadzam się."
     },
     {
       "hanzi": "头发",
       "pinyin": "tóufa",
-      "meaning": "(noun) hair",
-      "sentence": "她刚剪了头发，看起来很精神。 = She just got her hair cut and looks very lively.",
-      "etymology": "头 = head; 发 = hair"
+      "meaning": "(noun) hair | (rzecz.) włosy",
+      "sentence": "她的头发很长。 = Her hair is long. || Ona ma długie włosy.",
+      "etymology": "头 = head; 发 = hair || 头 = głowa; 发 = włosy"
     },
     {
       "hanzi": "突然",
       "pinyin": "tūrán",
-      "meaning": "(adjective) sudden",
-      "sentence": "天突然下起雨来，大家赶快跑进商店。 = It suddenly started to rain, so everyone hurried into the shop."
+      "meaning": "(adjective) sudden | (przym.) nagły; nagle",
+      "sentence": "天突然下雨了。 = It suddenly rained. || Nagle zaczęło padać."
     },
     {
       "hanzi": "图书馆",
       "pinyin": "túshūguǎn",
-      "meaning": "(noun) library",
-      "sentence": "我每天下午都去图书馆学习。 = I go to the library to study every afternoon.",
-      "etymology": "图书 = books; 馆 = building, institution"
+      "meaning": "(noun) library | (rzecz.) biblioteka",
+      "sentence": "我去图书馆。 = I go to the library. || Idę do biblioteki.",
+      "etymology": "图书 = books; 馆 = building, institution || 图书 = książki; 馆 = budynek, instytucja"
     },
     {
       "hanzi": "腿",
       "pinyin": "tuǐ",
-      "meaning": "(noun) leg",
-      "sentence": "我走了一天，腿有点儿疼。 = I walked all day, and my legs hurt a little."
+      "meaning": "(noun) leg | (rzecz.) noga",
+      "sentence": "我的腿疼。 = My leg hurts. || Boli mnie noga."
     },
     {
       "hanzi": "外地",
       "pinyin": "wàidì",
-      "meaning": "(noun) other place",
-      "sentence": "他从外地来北京工作。 = He came to Beijing from another place to work."
+      "meaning": "(noun) other place | (rzecz.) inne miejsce; zagranica kraju",
+      "sentence": "他来自外地。 = He comes from another place. || On pochodzi z innego miejsca."
     },
     {
       "hanzi": "外卖",
       "pinyin": "wàimài",
-      "meaning": "(verb/noun) takeaway; to order takeout",
-      "sentence": "他决定明天外卖，今天先做好准备。 = He has decided to takeaway tomorrow and is getting ready today.",
-      "etymology": "外 = outside, takeout; 卖 = to sell"
+      "meaning": "(verb/noun) takeaway; to order takeout | (czas./rzecz.) jedzenie na wynos; zamawiać na wynos",
+      "sentence": "我叫外卖。 = I order takeout. || Zamawiam jedzenie na wynos.",
+      "etymology": "外 = outside, takeout; 卖 = to sell || 外 = na zewnątrz, na wynos; 卖 = sprzedawać"
     },
     {
       "hanzi": "外语",
       "pinyin": "wàiyǔ",
-      "meaning": "(noun) foreign language",
-      "sentence": "她在大学学习外语。 = She studies a foreign language at university.",
-      "etymology": "外 = foreign; 语 = language"
+      "meaning": "(noun) foreign language | (rzecz.) język obcy",
+      "sentence": "我学外语。 = I study a foreign language. || Uczę się języka obcego.",
+      "etymology": "外 = foreign; 语 = language || 外 = obcy; 语 = język"
     },
     {
       "hanzi": "完成",
       "pinyin": "wánchéng",
-      "meaning": "(verb) to complete",
-      "sentence": "他决定明天完成，今天先做好准备。 = He has decided to complete tomorrow and is getting ready today."
+      "meaning": "(verb) to complete | (czas.) kończyć; ukończyć",
+      "sentence": "我完成作业了。 = I finished my homework. || Skończyłem/skończyłam zadanie."
     },
     {
       "hanzi": "晚点",
       "pinyin": "wǎndiǎn",
-      "meaning": "(verb) to be late",
-      "sentence": "他决定明天晚点，今天先做好准备。 = He has decided to be late tomorrow and is getting ready today."
+      "meaning": "(verb) to be late | (czas.) spóźniać się",
+      "sentence": "火车晚点了。 = The train is late. || Pociąg się spóźnia."
     },
     {
       "hanzi": "晚会",
       "pinyin": "wǎnhuì",
-      "meaning": "(noun) evening party",
-      "sentence": "大家吃饭的时候都谈到了晚会。 = Everyone talked about an evening party over a meal."
+      "meaning": "(noun) evening party | (rzecz.) wieczorek; przyjęcie wieczorne",
+      "sentence": "晚会开始了。 = The evening party started. || Przyjęcie wieczorne się zaczęło."
     },
     {
       "hanzi": "碗",
       "pinyin": "wǎn",
-      "meaning": "(noun) bowl",
-      "sentence": "我把碗放在桌子上，出门时再拿。 = I put a bowl on the table and take it when I leave."
+      "meaning": "(noun) bowl | (rzecz.) miska",
+      "sentence": "碗在桌上。 = The bowl is on the table. || Miska jest na stole."
     },
     {
       "hanzi": "网球",
       "pinyin": "wǎngqiú",
-      "meaning": "(noun) tennis",
-      "sentence": "周末我们去球场打网球。 = We’re going to the court to play tennis this weekend."
+      "meaning": "(noun) tennis | (rzecz.) tenis",
+      "sentence": "我打网球。 = I play tennis. || Gram w tenisa."
     },
     {
       "hanzi": "网站",
       "pinyin": "wǎngzhàn",
-      "meaning": "(noun) website",
-      "sentence": "这个网站上有很多学习汉语的资料。 = This website has a lot of material for learning Chinese."
+      "meaning": "(noun) website | (rzecz.) strona internetowa",
+      "sentence": "这个网站很好。 = This website is good. || Ta strona internetowa jest dobra."
     },
     {
       "hanzi": "忘记",
       "pinyin": "wàngjì",
-      "meaning": "(verb) to forget",
-      "sentence": "我每天晚上都忘记一个小时。 = I forget for an hour every evening."
+      "meaning": "(verb) to forget | (czas.) zapominać",
+      "sentence": "我忘记他的名字了。 = I forgot his name. || Zapomniałem/zapomniałam jego imienia."
     },
     {
       "hanzi": "卫生间",
       "pinyin": "wèishēngjiān",
-      "meaning": "(noun) bathroom, restroom",
-      "sentence": "我下班以后常去卫生间买东西。 = I often go to a bathroom to shop after work."
+      "meaning": "(noun) bathroom, restroom | (rzecz.) łazienka; toaleta",
+      "sentence": "卫生间在那边。 = The restroom is over there. || Toaleta jest tam."
     },
     {
       "hanzi": "为",
       "pinyin": "wèi",
-      "meaning": "(preposition) for, because of, to",
-      "sentence": "我为朋友准备了一份生日礼物。 = I prepared a birthday present for my friend."
+      "meaning": "(preposition) for, because of, to | (przyim.) dla; z powodu; do",
+      "sentence": "我为你做饭。 = I cook for you. || Gotuję dla ciebie."
     },
     {
       "hanzi": "为了",
       "pinyin": "wèile",
-      "meaning": "(preposition) in order to",
-      "sentence": "为了早点儿到学校，我今天坐了地铁。 = I took the subway today in order to get to school early.",
-      "etymology": "为了 = in order to"
+      "meaning": "(preposition) in order to | (przyim.) aby; w celu",
+      "sentence": "为了考试，我每天学习。 = For the exam, I study every day. || Dla egzaminu uczę się codziennie.",
+      "etymology": "为了 = in order to || 为了 = aby, w celu"
     },
     {
       "hanzi": "文化",
       "pinyin": "wénhuà",
-      "meaning": "(noun) culture",
-      "sentence": "我对中国文化很感兴趣。 = I’m very interested in Chinese culture.",
-      "etymology": "文 = writing, culture; 化 = to develop, transform"
+      "meaning": "(noun) culture | (rzecz.) kultura",
+      "sentence": "我喜欢中国文化。 = I like Chinese culture. || Lubię chińską kulturę.",
+      "etymology": "文 = writing, culture; 化 = to develop, transform || 文 = pismo, kultura; 化 = rozwijać, przekształcać"
     },
     {
       "hanzi": "屋子",
       "pinyin": "wūzi",
-      "meaning": "(noun) room, house",
-      "sentence": "大家吃饭的时候都谈到了屋子。 = Everyone talked about a room over a meal."
+      "meaning": "(noun) room, house | (rzecz.) pokój; dom",
+      "sentence": "屋子很干净。 = The room is clean. || Pokój jest czysty."
     },
     {
       "hanzi": "西",
       "pinyin": "xī",
-      "meaning": "(noun) west",
-      "sentence": "太阳从西边落下去。 = The sun sets in the west."
+      "meaning": "(noun) west | (rzecz.) zachód",
+      "sentence": "西边有山。 = There are mountains in the west. || Na zachodzie są góry."
     },
     {
       "hanzi": "西北",
       "pinyin": "xīběi",
-      "meaning": "(noun) northwest",
-      "sentence": "从这里一直往西北走，就能看到车站。 = Walk toward northwest from here and you’ll see the station.",
-      "etymology": "西 = west; 北 = north"
+      "meaning": "(noun) northwest | (rzecz.) północny zachód",
+      "sentence": "西北很冷。 = The northwest is cold. || Północny zachód jest zimny.",
+      "etymology": "西 = west; 北 = north || 西 = zachód; 北 = północ"
     },
     {
       "hanzi": "西方",
       "pinyin": "xīfāng",
-      "meaning": "(noun) west",
-      "sentence": "太阳从西方落下去。 = The sun sets in the west."
+      "meaning": "(noun) west | (rzecz.) zachód",
+      "sentence": "太阳从西方落下。 = The sun sets in the west. || Słońce zachodzi na zachodzie."
     },
     {
       "hanzi": "西瓜",
       "pinyin": "xīguā",
-      "meaning": "(noun) watermelon",
-      "sentence": "周末我喜欢和朋友一起吃西瓜。 = I like eating watermelon with my friends on weekends."
+      "meaning": "(noun) watermelon | (rzecz.) arbuz",
+      "sentence": "我吃西瓜。 = I eat watermelon. || Jem arbuza."
     },
     {
       "hanzi": "西南",
       "pinyin": "xīnán",
-      "meaning": "(noun) southwest",
-      "sentence": "从这里一直往西南走，就能看到车站。 = Walk toward southwest from here and you’ll see the station.",
-      "etymology": "西 = west; 南 = south"
+      "meaning": "(noun) southwest | (rzecz.) południowy zachód",
+      "sentence": "西南有河。 = There is a river in the southwest. || Na południowym zachodzie jest rzeka.",
+      "etymology": "西 = west; 南 = south || 西 = zachód; 南 = południe"
     },
     {
       "hanzi": "习惯",
       "pinyin": "xíguàn",
-      "meaning": "(verb/noun) to be used to; habit",
-      "sentence": "我已经习惯早上坐地铁去上班。 = I’m already used to taking the subway to work in the morning."
+      "meaning": "(verb/noun) to be used to; habit | (czas./rzecz.) mieć zwyczaj; nawyk",
+      "sentence": "我习惯早起。 = I am used to getting up early. || Mam zwyczaj wcześnie wstawać."
     },
     {
       "hanzi": "洗衣机",
       "pinyin": "xǐyījī",
-      "meaning": "(noun) washing machine",
-      "sentence": "我下班以后常去洗衣机买东西。 = I often go to a washing machine to shop after work.",
-      "etymology": "洗 = to wash; 衣机 = clothes-washing machine"
+      "meaning": "(noun) washing machine | (rzecz.) pralka",
+      "sentence": "洗衣机在卫生间。 = The washing machine is in the bathroom. || Pralka jest w łazience.",
+      "etymology": "洗 = to wash; 衣机 = clothes-washing machine || 洗 = prać; 衣机 = maszyna do prania"
     },
     {
       "hanzi": "洗澡",
       "pinyin": "xǐzǎo",
-      "meaning": "(verb) to take a bath",
-      "sentence": "他决定明天洗澡，今天先做好准备。 = He has decided to take a bath tomorrow and is getting ready today."
+      "meaning": "(verb) to take a bath | (czas.) kąpać się; myć się",
+      "sentence": "我每天洗澡。 = I take a bath every day. || Codziennie się myję."
     },
     {
       "hanzi": "喜爱",
       "pinyin": "xǐ’ài",
-      "meaning": "(verb) to like, to love",
-      "sentence": "他决定明天喜爱，今天先做好准备。 = He has decided to like tomorrow and is getting ready today."
+      "meaning": "(verb) to like, to love | (czas.) lubić; uwielbiać",
+      "sentence": "我喜爱音乐。 = I love music. || Uwielbiam muzykę."
     },
     {
       "hanzi": "夏天",
       "pinyin": "xiàtiān",
-      "meaning": "(noun) summer",
-      "sentence": "夏天的时候，街上有很多人。 = There are many people in the street during summer."
+      "meaning": "(noun) summer | (rzecz.) lato",
+      "sentence": "夏天很热。 = Summer is hot. || Lato jest gorące."
     },
     {
       "hanzi": "先",
       "pinyin": "xiān",
-      "meaning": "(adverb) first, before",
-      "sentence": "我们先把这件事说清楚，再用先造句。 = Let’s clarify this matter first, then make a sentence using first."
+      "meaning": "(adverb) first, before | (przysł.) najpierw; przedtem",
+      "sentence": "你先走。 = You go first. || Idź pierwszy."
     },
     {
       "hanzi": "相信",
       "pinyin": "xiāngxìn",
-      "meaning": "(verb) to believe",
-      "sentence": "他决定明天相信，今天先做好准备。 = He has decided to believe tomorrow and is getting ready today."
+      "meaning": "(verb) to believe | (czas.) wierzyć",
+      "sentence": "我相信你。 = I believe you. || Wierzę ci."
     },
     {
       "hanzi": "香蕉",
       "pinyin": "xiāngjiāo",
-      "meaning": "(noun) banana",
-      "sentence": "周末我喜欢和朋友一起吃香蕉。 = I like eating banana with my friends on weekends."
+      "meaning": "(noun) banana | (rzecz.) banan",
+      "sentence": "我吃香蕉。 = I eat a banana. || Jem banana."
     },
     {
       "hanzi": "箱子",
       "pinyin": "xiāngzi",
-      "meaning": "(noun) box, case",
-      "sentence": "这个箱子太重了，我来帮你拿。 = This suitcase is too heavy; let me help you carry it."
+      "meaning": "(noun) box, case | (rzecz.) pudełko; walizka",
+      "sentence": "箱子很重。 = The box is heavy. || Pudełko jest ciężkie."
     },
     {
       "hanzi": "向",
       "pinyin": "xiàng",
-      "meaning": "(verb/preposition) to face, to turn toward; toward, to",
-      "sentence": "孩子们向老师问好，然后进了教室。 = The children greeted the teacher and then went into the classroom."
+      "meaning": "(verb/preposition) to face, to turn toward; toward, to | (czas./przyim.) zwracać się; w kierunku",
+      "sentence": "请向左走。 = Please go left. || Proszę iść w lewo."
     },
     {
       "hanzi": "相机",
       "pinyin": "xiàngjī",
-      "meaning": "(noun) camera",
-      "sentence": "我把相机放在桌子上，出门时再拿。 = I put a camera on the table and take it when I leave."
+      "meaning": "(noun) camera | (rzecz.) aparat fotograficzny",
+      "sentence": "这是我的相机。 = This is my camera. || To mój aparat."
     },
     {
       "hanzi": "像",
       "pinyin": "xiàng",
-      "meaning": "(verb/adverb/noun) to resemble, to be like; (as if, such as); (image, statue, portrait)",
-      "sentence": "这个孩子长得像妈妈。 = This child looks like his mother."
+      "meaning": "(verb/adverb/noun) to resemble; as if; image | (czas./przysł./rzecz.) przypominać; jakby; obraz",
+      "sentence": "他像他爸爸。 = He looks like his father. || On wygląda jak jego ojciec."
     },
     {
       "hanzi": "小区",
       "pinyin": "xiǎoqū",
-      "meaning": "(noun) residential community",
-      "sentence": "我下班以后常去小区买东西。 = I often go to a residential community to shop after work."
+      "meaning": "(noun) residential community | (rzecz.) osiedle",
+      "sentence": "我住在这个小区。 = I live in this residential community. || Mieszkam w tym osiedlu."
     },
     {
       "hanzi": "小心",
       "pinyin": "xiǎoxīn",
-      "meaning": "(verb/adjective) to be careful; careful",
-      "sentence": "这个办法很小心，我们就这样做吧。 = This solution is be careful, so let’s do it this way."
+      "meaning": "(verb/adjective) to be careful; careful | (czas./przym.) uważać; ostrożny",
+      "sentence": "小心车。 = Be careful of cars. || Uważaj na samochody."
     },
     {
       "hanzi": "校园",
       "pinyin": "xiàoyuán",
-      "meaning": "(noun) campus",
-      "sentence": "我下班以后常去校园买东西。 = I often go to a campus to shop after work."
+      "meaning": "(noun) campus | (rzecz.) kampus",
+      "sentence": "校园很大。 = The campus is big. || Kampus jest duży."
     },
     {
       "hanzi": "校长",
       "pinyin": "xiàozhǎng",
-      "meaning": "(noun) principal, headmaster",
-      "sentence": "我们班有一位校长，大家都很喜欢他。 = There is a principal in our class, and everyone likes him."
+      "meaning": "(noun) principal, headmaster | (rzecz.) dyrektor szkoły",
+      "sentence": "校长来了。 = The principal came. || Dyrektor przyszedł."
     },
     {
       "hanzi": "鞋",
       "pinyin": "xié",
-      "meaning": "(noun) shoe",
-      "sentence": "这双鞋很舒服，走路也不累。 = These shoes are comfortable, and they don’t make my feet tired."
+      "meaning": "(noun) shoe | (rzecz.) but",
+      "sentence": "这双鞋很好。 = These shoes are good. || Te buty są dobre."
     },
     {
       "hanzi": "心里",
       "pinyin": "xīnlǐ",
-      "meaning": "(noun) heart, mind",
-      "sentence": "听到这个消息，她心里很高兴。 = She was very happy inside when she heard the news."
+      "meaning": "(noun) heart, mind | (rzecz.) serce; wnętrze",
+      "sentence": "他心里很高兴。 = He is happy inside. || W głębi serca jest szczęśliwy."
     },
     {
       "hanzi": "新年",
       "pinyin": "xīnnián",
-      "meaning": "(noun) New Year",
-      "sentence": "新年快到了，我们准备回家过节。 = The New Year is coming, and we’re getting ready to celebrate at home.",
-      "etymology": "新 = new; 年 = year"
+      "meaning": "(noun) New Year | (rzecz.) Nowy Rok",
+      "sentence": "新年快乐。 = Happy New Year. || Szczęśliwego Nowego Roku.",
+      "etymology": "新 = new; 年 = year || 新 = nowy; 年 = rok"
     },
     {
       "hanzi": "新闻",
       "pinyin": "xīnwén",
-      "meaning": "(noun) news",
-      "sentence": "早上我一边吃早饭，一边看新闻。 = I watch the news while eating breakfast in the morning.",
-      "etymology": "新 = new; 闻 = news, information"
+      "meaning": "(noun) news | (rzecz.) wiadomości",
+      "sentence": "我看新闻。 = I watch the news. || Oglądam wiadomości.",
+      "etymology": "新 = new; 闻 = news, information || 新 = nowy; 闻 = wiadomości, informacja"
     },
     {
       "hanzi": "新鲜",
       "pinyin": "xīnxiān",
-      "meaning": "(adjective) fresh",
-      "sentence": "这个办法很新鲜，我们就这样做吧。 = This solution is fresh, so let’s do it this way."
+      "meaning": "(adjective) fresh | (przym.) świeży",
+      "sentence": "水果很新鲜。 = The fruit is fresh. || Owoce są świeże."
     },
     {
       "hanzi": "信",
       "pinyin": "xìn",
-      "meaning": "(verb/noun) to believe; letter",
-      "sentence": "我给在外地的朋友写了一封信。 = I wrote a letter to my friend who lives elsewhere."
+      "meaning": "(verb/noun) to believe; letter | (czas./rzecz.) wierzyć; list",
+      "sentence": "我写信。 = I write a letter. || Piszę list."
     },
     {
       "hanzi": "信用卡",
       "pinyin": "xìnyòngkǎ",
-      "meaning": "(noun) credit card",
-      "sentence": "我把信用卡放在桌子上，出门时再拿。 = I put a credit card on the table and take it when I leave.",
-      "etymology": "信用 = credit, trust; 卡 = card"
+      "meaning": "(noun) credit card | (rzecz.) karta kredytowa",
+      "sentence": "我用信用卡。 = I use a credit card. || Używam karty kredytowej.",
+      "etymology": "信用 = credit, trust; 卡 = card || 信用 = kredyt, zaufanie; 卡 = karta"
     },
     {
       "hanzi": "行",
       "pinyin": "xíng",
-      "meaning": "(verb/adjective) to go; okay, permissible",
-      "sentence": "现在出发也行，我们来得及。 = It’s fine to set off now; we have enough time."
+      "meaning": "(verb/adjective) to go; okay, permissible | (czas./przym.) iść; w porządku, można",
+      "sentence": "现在走行吗？ = Is it okay to go now? || Czy można już iść?"
     },
     {
       "hanzi": "行李",
       "pinyin": "xíngli",
-      "meaning": "(noun) luggage",
-      "sentence": "我把行李放在桌子上，出门时再拿。 = I put a luggage on the table and take it when I leave."
+      "meaning": "(noun) luggage | (rzecz.) bagaż",
+      "sentence": "我的行李很重。 = My luggage is heavy. || Mój bagaż jest ciężki."
     },
     {
       "hanzi": "兴趣",
       "pinyin": "xìngqù",
-      "meaning": "(noun) interest",
-      "sentence": "他对历史很有兴趣，常去图书馆看书。 = He is very interested in history and often reads at the library."
+      "meaning": "(noun) interest | (rzecz.) zainteresowanie",
+      "sentence": "我对音乐有兴趣。 = I am interested in music. || Interesuję się muzyką."
     },
     {
       "hanzi": "休假",
       "pinyin": "xiūjià",
-      "meaning": "(verb) to take a holiday",
-      "sentence": "他决定明天休假，今天先做好准备。 = He has decided to take a holiday tomorrow and is getting ready today."
+      "meaning": "(verb) to take a holiday | (czas.) brać urlop; mieć wolne",
+      "sentence": "他明天休假。 = He takes a holiday tomorrow. || Jutro bierze urlop."
     },
     {
       "hanzi": "需要",
       "pinyin": "xūyào",
-      "meaning": "(verb/noun) to need; need",
-      "sentence": "我需要先去银行取一些钱。 = I need to go to the bank to get some money first."
+      "meaning": "(verb/noun) to need; need | (czas./rzecz.) potrzebować; potrzeba",
+      "sentence": "我需要帮助。 = I need help. || Potrzebuję pomocy."
     },
     {
       "hanzi": "选",
       "pinyin": "xuǎn",
-      "meaning": "(verb) to choose",
-      "sentence": "她准备选一些东西回家。 = She is going to choose some things home."
+      "meaning": "(verb) to choose | (czas.) wybierać",
+      "sentence": "我选这个。 = I choose this. || Wybieram to."
     },
     {
       "hanzi": "选择",
       "pinyin": "xuǎnzé",
-      "meaning": "(verb) to choose",
-      "sentence": "她准备选择一些东西回家。 = She is going to choose some things home."
+      "meaning": "(verb) to choose | (czas.) wybierać",
+      "sentence": "我选择这个。 = I choose this. || Wybieram to."
     },
     {
       "hanzi": "学期",
       "pinyin": "xuéqī",
-      "meaning": "(noun) semester",
-      "sentence": "大家吃饭的时候都谈到了学期。 = Everyone talked about a semester over a meal.",
-      "etymology": "学 = school, study; 期 = term, period"
+      "meaning": "(noun) semester | (rzecz.) semestr",
+      "sentence": "这个学期我很忙。 = I am busy this semester. || W tym semestrze jestem zajęty/zajęta.",
+      "etymology": "学 = school, study; 期 = term, period || 学 = szkoła, nauka; 期 = semestr, okres"
     },
     {
       "hanzi": "牙",
       "pinyin": "yá",
-      "meaning": "(noun) tooth",
-      "sentence": "这颗牙有点儿疼，我要去看医生。 = This tooth hurts a little, so I’m going to see the doctor."
+      "meaning": "(noun) tooth | (rzecz.) ząb",
+      "sentence": "我的牙疼。 = My tooth hurts. || Boli mnie ząb."
     },
     {
       "hanzi": "牙刷",
       "pinyin": "yáshuā",
-      "meaning": "(noun) toothbrush",
-      "sentence": "我把牙刷放在桌子上，出门时再拿。 = I put a toothbrush on the table and take it when I leave.",
-      "etymology": "牙 = tooth; 刷 = brush"
+      "meaning": "(noun) toothbrush | (rzecz.) szczoteczka do zębów",
+      "sentence": "我用牙刷。 = I use a toothbrush. || Używam szczoteczki do zębów.",
+      "etymology": "牙 = tooth; 刷 = brush || 牙 = ząb; 刷 = szczotka"
     },
     {
       "hanzi": "羊",
       "pinyin": "yáng",
-      "meaning": "(noun) sheep",
-      "sentence": "山上有一群羊在吃草。 = A flock of sheep is grazing on the mountain."
+      "meaning": "(noun) sheep | (rzecz.) owca",
+      "sentence": "羊在山上。 = Sheep are on the mountain. || Owce są na górze."
     },
     {
       "hanzi": "养",
       "pinyin": "yǎng",
-      "meaning": "(verb) to raise, to keep",
-      "sentence": "他决定明天养，今天先做好准备。 = He has decided to raise tomorrow and is getting ready today."
+      "meaning": "(verb) to raise, to keep | (czas.) hodować; trzymać",
+      "sentence": "我养猫。 = I keep a cat. || Trzymam kota."
     },
     {
       "hanzi": "要求",
       "pinyin": "yāoqiú",
-      "meaning": "(verb/noun) to demand; requirement",
-      "sentence": "老师要求我们明天交作业。 = The teacher asked us to hand in our homework tomorrow."
+      "meaning": "(verb/noun) to demand; requirement | (czas./rzecz.) wymagać; wymaganie",
+      "sentence": "老师要求我们读书。 = The teacher asks us to read. || Nauczyciel wymaga, żebyśmy czytali."
     },
     {
       "hanzi": "页",
       "pinyin": "yè",
-      "meaning": "(classifier) measure word for page",
-      "sentence": "请翻到课本第三页。 = Please turn to page three of the textbook."
+      "meaning": "(classifier) measure word for page | (klasyf.) strona",
+      "sentence": "第三页。 = Page three. || Trzecia strona."
     },
     {
       "hanzi": "一般",
       "pinyin": "yìbān",
-      "meaning": "(adjective) general, ordinary",
-      "sentence": "这家饭店的菜一般，不太好吃。 = The food at this restaurant is average, not very tasty."
+      "meaning": "(adjective) general, ordinary | (przym.) ogólny; przeciętny",
+      "sentence": "这个一般。 = This is average. || To jest przeciętne."
     },
     {
       "hanzi": "一边",
       "pinyin": "yìbiān",
-      "meaning": "(adverb) at the same time",
-      "sentence": "她一边听音乐，一边做作业。 = She listens to music while doing her homework."
+      "meaning": "(adverb) at the same time | (przysł.) jednocześnie",
+      "sentence": "我一边吃饭一边看电视。 = I eat while watching TV. || Jem, jednocześnie oglądając telewizję."
     },
     {
       "hanzi": "一定",
       "pinyin": "yídìng",
-      "meaning": "(adjective/adverb) certain; certainly",
-      "sentence": "你一定要记得带护照。 = You must remember to bring your passport."
+      "meaning": "(adjective/adverb) certain; certainly | (przym./przysł.) pewny; na pewno",
+      "sentence": "我一定来。 = I will definitely come. || Na pewno przyjdę."
     },
     {
       "hanzi": "一共",
       "pinyin": "yígòng",
-      "meaning": "(adverb) altogether, in total",
-      "sentence": "我们一共买了六个苹果。 = We bought six apples in total."
+      "meaning": "(adverb) altogether, in total | (przysł.) razem; w sumie",
+      "sentence": "一共五个。 = Five in total. || Razem pięć."
     },
     {
       "hanzi": "一块儿",
       "pinyin": "yíkuàir",
-      "meaning": "(noun/adverb) the same place; together",
-      "sentence": "我们一块儿坐公共汽车去市中心。 = We’ll take the bus downtown together."
+      "meaning": "(noun/adverb) the same place; together | (rzecz./przysł.) razem; wspólnie",
+      "sentence": "我们一块儿去。 = We go together. || Idziemy razem."
     },
     {
       "hanzi": "一样",
       "pinyin": "yíyàng",
-      "meaning": "(adjective) same",
-      "sentence": "这两件衣服的颜色一样。 = These two pieces of clothing are the same color."
+      "meaning": "(adjective) same | (przym.) taki sam",
+      "sentence": "这两个一样。 = These two are the same. || Te dwa są takie same."
     },
     {
       "hanzi": "一直",
       "pinyin": "yìzhí",
-      "meaning": "(adverb) always, straight",
-      "sentence": "这条路一直走到河边。 = This road goes straight all the way to the river."
+      "meaning": "(adverb) always, straight | (przysł.) cały czas; prosto",
+      "sentence": "我一直等你。 = I waited for you all the time. || Czekałem/czekałam na ciebie cały czas."
     },
     {
       "hanzi": "以后",
       "pinyin": "yǐhòu",
-      "meaning": "(noun) later, after",
-      "sentence": "下课以后，我们一起去吃午饭。 = After class, let’s have lunch together."
+      "meaning": "(noun) later, after | (rzecz.) później; po",
+      "sentence": "以后见。 = See you later. || Do zobaczenia później."
     },
     {
       "hanzi": "以前",
       "pinyin": "yǐqián",
-      "meaning": "(noun) before",
-      "sentence": "我以前住在北京，现在住在上海。 = I used to live in Beijing; now I live in Shanghai."
+      "meaning": "(noun) before | (rzecz.) wcześniej; przedtem",
+      "sentence": "以前我住这里。 = I used to live here. || Kiedyś tu mieszkałem/mieszkałam."
     },
     {
       "hanzi": "以上",
       "pinyin": "yǐshàng",
-      "meaning": "(noun) above, more than",
-      "sentence": "参加比赛的学生年龄都在十岁以上。 = All the students in the competition are over ten years old."
+      "meaning": "(noun) above, more than | (rzecz.) powyżej; więcej niż",
+      "sentence": "十岁以上。 = Ten years old and above. || Powyżej dziesięciu lat."
     },
     {
       "hanzi": "以外",
       "pinyin": "yǐwài",
-      "meaning": "(noun) except, besides",
-      "sentence": "除了星期天以外，我每天都上班。 = I work every day except Sunday."
+      "meaning": "(noun) except, besides | (rzecz.) poza; oprócz",
+      "sentence": "除了他以外，我们都去。 = Except him, we all go. || Oprócz niego wszyscy idziemy."
     },
     {
       "hanzi": "以为",
       "pinyin": "yǐwéi",
-      "meaning": "(verb) to think, to believe",
-      "sentence": "他决定明天以为，今天先做好准备。 = He has decided to think tomorrow and is getting ready today."
+      "meaning": "(verb) to think, to believe | (czas.) myśleć; sądzić",
+      "sentence": "我以为你是老师。 = I thought you were a teacher. || Myślałem/myślałam, że jesteś nauczycielem."
     },
     {
       "hanzi": "以下",
       "pinyin": "yǐxià",
-      "meaning": "(noun) below, less than",
-      "sentence": "请把十元以下的零钱放在盒子里。 = Please put the change under ten yuan in the box."
+      "meaning": "(noun) below, less than | (rzecz.) poniżej; mniej niż",
+      "sentence": "十元以下。 = Under ten yuan. || Poniżej dziesięciu juanów."
     },
     {
       "hanzi": "音乐",
       "pinyin": "yīnyuè",
-      "meaning": "(noun) music",
-      "sentence": "我每天晚上听一会儿音乐。 = I listen to music for a while every evening."
+      "meaning": "(noun) music | (rzecz.) muzyka",
+      "sentence": "我听音乐。 = I listen to music. || Słucham muzyki."
     },
     {
       "hanzi": "银行",
       "pinyin": "yínháng",
-      "meaning": "(noun) bank",
-      "sentence": "下班以后我去银行取钱。 = I’m going to the bank to get some money after work.",
-      "etymology": "银 = silver, money; 行 = business establishment"
+      "meaning": "(noun) bank | (rzecz.) bank",
+      "sentence": "我去银行。 = I go to the bank. || Idę do banku.",
+      "etymology": "银 = silver, money; 行 = business establishment || 银 = srebro, pieniądze; 行 = instytucja"
     },
     {
       "hanzi": "银行卡",
       "pinyin": "yínhángkǎ",
-      "meaning": "(noun) bank card",
-      "sentence": "大家吃饭的时候都谈到了银行卡。 = Everyone talked about a bank card over a meal.",
-      "etymology": "银行 = bank; 卡 = card"
+      "meaning": "(noun) bank card | (rzecz.) karta bankowa",
+      "sentence": "这是我的银行卡。 = This is my bank card. || To moja karta bankowa.",
+      "etymology": "银行 = bank; 卡 = card || 银行 = bank; 卡 = karta"
     },
     {
       "hanzi": "饮料",
       "pinyin": "yǐnliào",
-      "meaning": "(noun) beverage",
-      "sentence": "早饭的时候，我常常喝饮料。 = I often drink beverage at breakfast.",
-      "etymology": "饮 = to drink; 料 = drink, liquid"
+      "meaning": "(noun) beverage | (rzecz.) napój",
+      "sentence": "我喝饮料。 = I drink a beverage. || Piję napój.",
+      "etymology": "饮 = to drink; 料 = drink, liquid || 饮 = pić; 料 = napój, płyn"
     },
     {
       "hanzi": "应该",
       "pinyin": "yīnggāi",
-      "meaning": "(verb) should, ought to",
-      "sentence": "你感冒了，应该多休息。 = You have a cold and should get more rest."
+      "meaning": "(verb) should, ought to | (czas.) powinien; należy",
+      "sentence": "你应该休息。 = You should rest. || Powinieneś/powinnaś odpocząć."
     },
     {
       "hanzi": "影响",
       "pinyin": "yǐngxiǎng",
-      "meaning": "(verb/noun) to affect; influence",
-      "sentence": "晚上睡得太晚会影响第二天的工作。 = Going to bed too late affects your work the next day."
+      "meaning": "(verb/noun) to affect; influence | (czas./rzecz.) wpływać; wpływ",
+      "sentence": "这会影响你。 = This will affect you. || To na ciebie wpłynie."
     },
     {
       "hanzi": "用",
       "pinyin": "yòng",
-      "meaning": "(verb) to use",
-      "sentence": "他决定明天用，今天先做好准备。 = He has decided to use tomorrow and is getting ready today."
+      "meaning": "(verb) to use | (czas.) używać",
+      "sentence": "我用电脑。 = I use a computer. || Używam komputera."
     },
     {
       "hanzi": "邮件",
       "pinyin": "yóujiàn",
-      "meaning": "(noun) mail",
-      "sentence": "我刚给老师发了一封邮件。 = I just sent the teacher an email.",
-      "etymology": "邮 = mail; 件 = item, piece"
+      "meaning": "(noun) mail | (rzecz.) poczta; e-mail",
+      "sentence": "我发邮件。 = I send an email. || Wysyłam e-mail.",
+      "etymology": "邮 = mail; 件 = item, piece || 邮 = poczta; 件 = sztuka, przedmiot"
     },
     {
       "hanzi": "邮箱",
       "pinyin": "yóuxiāng",
-      "meaning": "(noun) mailbox",
-      "sentence": "我把邮箱放在桌子上，出门时再拿。 = I put a mailbox on the table and take it when I leave.",
-      "etymology": "邮 = mail; 箱 = box"
+      "meaning": "(noun) mailbox | (rzecz.) skrzynka pocztowa; e-mail",
+      "sentence": "邮箱在门口。 = The mailbox is at the entrance. || Skrzynka e-mail jest przy wejściu.",
+      "etymology": "邮 = mail; 箱 = box || 邮 = poczta; 箱 = skrzynka"
     },
     {
       "hanzi": "游客",
       "pinyin": "yóukè",
-      "meaning": "(noun) tourist",
-      "sentence": "我们班有一位游客，大家都很喜欢他。 = There is a tourist in our class, and everyone likes him.",
-      "etymology": "游 = to travel; 客 = guest, visitor"
+      "meaning": "(noun) tourist | (rzecz.) turysta",
+      "sentence": "游客很多。 = There are many tourists. || Jest wielu turystów.",
+      "etymology": "游 = to travel; 客 = guest, visitor || 游 = podróżować; 客 = gość, odwiedzający"
     },
     {
       "hanzi": "游戏",
       "pinyin": "yóuxì",
-      "meaning": "(noun) game",
-      "sentence": "孩子们吃完饭以后一起玩游戏。 = The children play games together after dinner."
+      "meaning": "(noun) game | (rzecz.) gra",
+      "sentence": "孩子玩游戏。 = The child plays a game. || Dziecko gra w grę."
     },
     {
       "hanzi": "有关",
       "pinyin": "yǒuguān",
-      "meaning": "(verb/preposition) to have to do with; concerning",
-      "sentence": "这个故事和中国的历史有关。 = This story has to do with Chinese history.",
-      "etymology": "有关 = have to do with"
+      "meaning": "(verb/preposition) to have to do with; concerning | (czas./przyim.) mieć związek; dotyczący",
+      "sentence": "这和历史有关。 = This is related to history. || To ma związek z historią.",
+      "etymology": "有关 = have to do with || 有关 = mieć związek"
     },
     {
       "hanzi": "有名",
       "pinyin": "yǒumíng",
-      "meaning": "(adjective) famous",
-      "sentence": "这家饭店很有名，周末常常要排队。 = This restaurant is famous, and there is often a queue on weekends."
+      "meaning": "(adjective) famous | (przym.) znany; sławny",
+      "sentence": "这家店很有名。 = This shop is famous. || Ten sklep jest znany."
     },
     {
       "hanzi": "有用",
       "pinyin": "yǒuyòng",
-      "meaning": "(adjective) useful",
-      "sentence": "这本词典对学习汉语很有用。 = This dictionary is very useful for studying Chinese."
+      "meaning": "(adjective) useful | (przym.) przydatny; użyteczny",
+      "sentence": "这本书很有用。 = This book is useful. || Ta książka jest przydatna."
     },
     {
       "hanzi": "又",
       "pinyin": "yòu",
-      "meaning": "(adverb) again, also",
-      "sentence": "我们先把这件事说清楚，再用又造句。 = Let’s clarify this matter first, then make a sentence using again."
+      "meaning": "(adverb) again, also | (przysł.) znowu; także",
+      "sentence": "他又来了。 = He came again. || On znowu przyszedł."
     },
     {
       "hanzi": "羽毛球",
       "pinyin": "yǔmáoqiú",
-      "meaning": "(noun) badminton",
-      "sentence": "她每天晚上和朋友打羽毛球。 = She plays badminton with a friend every evening."
+      "meaning": "(noun) badminton | (rzecz.) badminton",
+      "sentence": "我打羽毛球。 = I play badminton. || Gram w badmintona."
     },
     {
       "hanzi": "雨衣",
       "pinyin": "yǔyī",
-      "meaning": "(noun) raincoat",
-      "sentence": "下雨了，出门别忘了穿雨衣。 = It’s raining; don’t forget to wear a raincoat when you go out."
+      "meaning": "(noun) raincoat | (rzecz.) płaszcz przeciwdeszczowy",
+      "sentence": "我穿雨衣。 = I wear a raincoat. || Noszę płaszcz przeciwdeszczowy."
     },
     {
       "hanzi": "语言",
       "pinyin": "yǔyán",
-      "meaning": "(noun) language",
-      "sentence": "学习一门新语言需要很多练习。 = Learning a new language takes a lot of practice.",
-      "etymology": "语 = language, speech; 言 = words, speech"
+      "meaning": "(noun) language | (rzecz.) język",
+      "sentence": "汉语是一种语言。 = Chinese is a language. || Chiński to język.",
+      "etymology": "语 = language, speech; 言 = words, speech || 语 = język, mowa; 言 = słowa, mowa"
     },
     {
       "hanzi": "遇到",
       "pinyin": "yùdào",
-      "meaning": "(verb) to encounter",
-      "sentence": "他决定明天遇到，今天先做好准备。 = He has decided to encounter tomorrow and is getting ready today."
+      "meaning": "(verb) to encounter | (czas.) spotykać; natrafiać",
+      "sentence": "我遇到他。 = I met him. || Spotkałem/spotkałam go."
     },
     {
       "hanzi": "遇见",
       "pinyin": "yùjiàn",
-      "meaning": "(verb) to meet",
-      "sentence": "他决定明天遇见，今天先做好准备。 = He has decided to meet tomorrow and is getting ready today."
+      "meaning": "(verb) to meet | (czas.) spotykać",
+      "sentence": "我遇见他。 = I met him. || Spotkałem/spotkałam go."
     },
     {
       "hanzi": "园",
       "pinyin": "yuán",
-      "meaning": "(noun) garden",
-      "sentence": "大家吃饭的时候都谈到了园。 = Everyone talked about a garden over a meal."
+      "meaning": "(noun) garden | (rzecz.) ogród; park",
+      "sentence": "公园很漂亮。 = The park is beautiful. || Park jest piękny."
     },
     {
       "hanzi": "员",
       "pinyin": "yuán",
-      "meaning": "(suffix) suffix for person with a certain job",
-      "sentence": "那位运动员正在公园里跑步。 = That athlete is running in the park."
+      "meaning": "(suffix) suffix for person with a certain job | (sufiks) przyrostek oznaczający osobę wykonującą zawód",
+      "sentence": "他是服务员。 = He is a waiter. || On jest kelnerem."
     },
     {
       "hanzi": "愿意",
       "pinyin": "yuànyì",
-      "meaning": "(verb) willing",
-      "sentence": "他决定明天愿意，今天先做好准备。 = He has decided to willing tomorrow and is getting ready today."
+      "meaning": "(verb) willing | (czas.) być gotowym; chcieć",
+      "sentence": "我愿意去。 = I am willing to go. || Chętnie pójdę."
     },
     {
       "hanzi": "月亮",
       "pinyin": "yuèliang",
-      "meaning": "(noun) moon",
-      "sentence": "大家吃饭的时候都谈到了月亮。 = Everyone talked about a moon over a meal."
+      "meaning": "(noun) moon | (rzecz.) księżyc",
+      "sentence": "月亮很亮。 = The moon is bright. || Księżyc jest jasny."
     },
     {
       "hanzi": "越",
       "pinyin": "yuè",
-      "meaning": "(adverb) more, increasingly",
-      "sentence": "天气越来越冷，大家都穿上了外套。 = The weather is getting colder and colder, so everyone put on a coat."
+      "meaning": "(adverb) more, increasingly | (przysł.) coraz bardziej",
+      "sentence": "天气越来越冷。 = The weather is getting colder. || Pogoda jest coraz zimniejsza."
     },
     {
       "hanzi": "运动会",
       "pinyin": "yùndònghuì",
-      "meaning": "(noun) sports meet",
-      "sentence": "大家吃饭的时候都谈到了运动会。 = Everyone talked about a sports meet over a meal."
+      "meaning": "(noun) sports meet | (rzecz.) zawody sportowe",
+      "sentence": "运动会开始了。 = The sports meet started. || Zawody sportowe się zaczęły."
     },
     {
       "hanzi": "运动员",
       "pinyin": "yùndòngyuán",
-      "meaning": "(noun) athlete",
-      "sentence": "我们班有一位运动员，大家都很喜欢他。 = There is a athlete in our class, and everyone likes him.",
-      "etymology": "运动 = sport, exercise; 员 = person, member"
+      "meaning": "(noun) athlete | (rzecz.) sportowiec",
+      "sentence": "他是运动员。 = He is an athlete. || On jest sportowcem.",
+      "etymology": "运动 = sport, exercise; 员 = person, member || 运动 = sport, ćwiczenie; 员 = osoba, członek"
     },
     {
       "hanzi": "咱们",
       "pinyin": "zánmen",
-      "meaning": "(pronoun) we",
-      "sentence": "咱们周末一起去公园吧。 = Let’s go to the park together this weekend."
+      "meaning": "(pronoun) we | (zaim.) my; my z tobą",
+      "sentence": "咱们走吧。 = Let’s go. || Chodźmy."
     },
     {
       "hanzi": "脏",
       "pinyin": "zāng",
-      "meaning": "(adjective) dirty",
-      "sentence": "孩子们在外面玩，衣服都弄脏了。 = The children played outside and got their clothes dirty."
+      "meaning": "(adjective) dirty | (przym.) brudny",
+      "sentence": "衣服脏了。 = The clothes are dirty. || Ubrania są brudne."
     },
     {
       "hanzi": "怎么办",
       "pinyin": "zěnmebàn",
-      "meaning": "(expression) what to do",
-      "sentence": "手机不见了，我们现在怎么办？ = The phone is missing; what should we do now?"
+      "meaning": "(expression) what to do | (wyrażenie) co robić",
+      "sentence": "怎么办？ = What should we do? || Co robić?"
     },
     {
       "hanzi": "怎样",
       "pinyin": "zěnyàng",
-      "meaning": "(pronoun) how",
-      "sentence": "你觉得这个办法怎样？ = What do you think of this solution?"
+      "meaning": "(pronoun) how | (zaim.) jak",
+      "sentence": "你怎样去？ = How do you go? || Jak jedziesz?"
     },
     {
       "hanzi": "张",
       "pinyin": "zhāng",
-      "meaning": "(verb/classifier) to open; measure word for flat objects",
-      "sentence": "墙上挂着一张全家人的照片。 = A photo of the whole family is hanging on the wall."
+      "meaning": "(verb/classifier) to open; measure word for flat objects | (czas./klasyf.) otwierać; klasyfikator przedmiotów płaskich",
+      "sentence": "一张纸。 = A piece of paper. || Kartka papieru."
     },
     {
       "hanzi": "着急",
       "pinyin": "zháojí",
-      "meaning": "(adjective) anxious",
-      "sentence": "听到这个消息以后，我觉得很着急。 = I felt anxious after hearing the news."
+      "meaning": "(adjective) anxious | (przym.) zdenerwowany; niecierpliwy",
+      "sentence": "我很着急。 = I am anxious. || Denerwuję się."
     },
     {
       "hanzi": "照",
       "pinyin": "zhào",
-      "meaning": "(verb) to shine, to photograph",
-      "sentence": "他决定明天照，今天先做好准备。 = He has decided to shine tomorrow and is getting ready today."
+      "meaning": "(verb) to shine, to photograph | (czas.) świecić; fotografować",
+      "sentence": "我照相。 = I take a photo. || Robię zdjęcie."
     },
     {
       "hanzi": "照顾",
       "pinyin": "zhàogù",
-      "meaning": "(verb) to take care of",
-      "sentence": "他决定明天照顾，今天先做好准备。 = He has decided to take care of tomorrow and is getting ready today."
+      "meaning": "(verb) to take care of | (czas.) opiekować się",
+      "sentence": "我照顾孩子。 = I take care of the child. || Opiekuję się dzieckiem."
     },
     {
       "hanzi": "照片",
       "pinyin": "zhàopiàn",
-      "meaning": "(noun) photo",
-      "sentence": "这张照片是我们去年在北京拍的。 = We took this photo in Beijing last year.",
-      "etymology": "照 = to photograph; 片 = picture, image"
+      "meaning": "(noun) photo | (rzecz.) zdjęcie",
+      "sentence": "这是照片。 = This is a photo. || To zdjęcie.",
+      "etymology": "照 = to photograph; 片 = picture, image || 照 = fotografować; 片 = obraz, zdjęcie"
     },
     {
       "hanzi": "照相",
       "pinyin": "zhàoxiàng",
-      "meaning": "(verb) to take a picture",
-      "sentence": "他决定明天照相，今天先做好准备。 = He has decided to take a picture tomorrow and is getting ready today."
+      "meaning": "(verb) to take a picture | (czas.) robić zdjęcie",
+      "sentence": "我照相。 = I take a photo. || Robię zdjęcie."
     },
     {
       "hanzi": "直到",
       "pinyin": "zhídào",
-      "meaning": "(verb) until",
-      "sentence": "他决定明天直到，今天先做好准备。 = He has decided to until tomorrow and is getting ready today."
+      "meaning": "(verb) until | (czas.) aż do",
+      "sentence": "我等到十点。 = I waited until ten. || Czekałem/czekałam do dziesiątej."
     },
     {
       "hanzi": "只能",
       "pinyin": "zhǐnéng",
-      "meaning": "(adverb) can only",
-      "sentence": "今天没有公共汽车了，我们只能坐出租车回家。 = There are no buses today, so we can only take a taxi home."
+      "meaning": "(adverb) can only | (przysł.) tylko; jedynie",
+      "sentence": "我只能走路。 = I can only walk. || Mogę tylko iść pieszo."
     },
     {
       "hanzi": "只是",
       "pinyin": "zhǐshì",
-      "meaning": "(adverb/conjunction) only, merely; but",
-      "sentence": "我只是想问一下火车几点到。 = I just wanted to ask what time the train arrives.",
-      "etymology": "只是 = only"
+      "meaning": "(adverb/conjunction) only, merely; but | (przysł./spój.) tylko; ale",
+      "sentence": "我只是看看。 = I am just looking. || Tylko patrzę.",
+      "etymology": "只是 = only || 只是 = tylko"
     },
     {
       "hanzi": "只要",
       "pinyin": "zhǐyào",
-      "meaning": "(conjunction) as long as",
-      "sentence": "只要每天练习，你的汉语就会进步。 = As long as you practice every day, your Chinese will improve.",
-      "etymology": "只要 = as long as"
+      "meaning": "(conjunction) as long as | (spój.) o ile; pod warunkiem że",
+      "sentence": "只要努力，就会成功。 = As long as you work hard, you will succeed. || Wystarczy, że będziesz się starać, a odniesiesz sukces.",
+      "etymology": "只要 = as long as || 只要 = o ile, pod warunkiem że"
     },
     {
       "hanzi": "只有",
       "pinyin": "zhǐyǒu",
-      "meaning": "(conjunction) only if",
-      "sentence": "只有坐早班车，我们才能按时到。 = Only by taking the early bus can we arrive on time.",
-      "etymology": "只有 = only if"
+      "meaning": "(conjunction) only if | (spój.) tylko jeśli; jedynie",
+      "sentence": "只有他能来。 = Only he can come. || Tylko on może przyjść.",
+      "etymology": "只有 = only if || 只有 = tylko jeśli"
     },
     {
       "hanzi": "纸",
       "pinyin": "zhǐ",
-      "meaning": "(noun) paper",
-      "sentence": "我把纸放在桌子上，出门时再拿。 = I put a paper on the table and take it when I leave."
+      "meaning": "(noun) paper | (rzecz.) papier",
+      "sentence": "纸在桌上。 = The paper is on the table. || Papier jest na stole."
     },
     {
       "hanzi": "中",
       "pinyin": "zhōng",
-      "meaning": "(noun) middle",
-      "sentence": "从这里一直往中走，就能看到车站。 = Walk toward middle from here and you’ll see the station."
+      "meaning": "(noun) middle | (rzecz.) środek",
+      "sentence": "中间有桌子。 = There is a table in the middle. || W środku jest stół."
     },
     {
       "hanzi": "中间",
       "pinyin": "zhōngjiān",
-      "meaning": "(noun) middle, between",
-      "sentence": "桌子中间放着一盘水果。 = A plate of fruit is in the middle of the table."
+      "meaning": "(noun) middle, between | (rzecz.) środek; między",
+      "sentence": "桌子在中间。 = The table is in the middle. || Stół jest w środku."
     },
     {
       "hanzi": "终于",
       "pinyin": "zhōngyú",
-      "meaning": "(adverb) finally",
-      "sentence": "等了一个小时，公共汽车终于来了。 = After waiting for an hour, the bus finally arrived."
+      "meaning": "(adverb) finally | (przysł.) w końcu; wreszcie",
+      "sentence": "他终于来了。 = He finally came. || W końcu przyszedł."
     },
     {
       "hanzi": "种",
       "pinyin": "zhǒng",
-      "meaning": "(classifier) measure word for kinds",
-      "sentence": "这种水果又甜又新鲜。 = This kind of fruit is both sweet and fresh."
+      "meaning": "(classifier) measure word for kinds | (klasyf.) rodzaj; gatunek",
+      "sentence": "一种水果。 = A kind of fruit. || Rodzaj owocu."
     },
     {
       "hanzi": "重要",
       "pinyin": "zhòngyào",
-      "meaning": "(adjective) important",
-      "sentence": "每天睡够觉对身体很重要。 = Getting enough sleep every day is important for your health."
+      "meaning": "(adjective) important | (przym.) ważny",
+      "sentence": "这很重要。 = This is important. || To jest ważne."
     },
     {
       "hanzi": "周末",
       "pinyin": "zhōumò",
-      "meaning": "(noun) weekend",
-      "sentence": "周末我们一家人常去公园散步。 = Our family often goes for a walk in the park on weekends."
+      "meaning": "(noun) weekend | (rzecz.) weekend",
+      "sentence": "周末我休息。 = I rest on weekends. || W weekend odpoczywam."
     },
     {
       "hanzi": "主要",
       "pinyin": "zhǔyào",
-      "meaning": "(adjective) main",
-      "sentence": "这次会议的主要问题是时间不够。 = The main problem at this meeting is that there isn’t enough time."
+      "meaning": "(adjective) main | (przym.) główny",
+      "sentence": "主要问题是什么？ = What is the main problem? || Jaki jest główny problem?"
     },
     {
       "hanzi": "住院",
       "pinyin": "zhùyuàn",
-      "meaning": "(verb) to be hospitalized",
-      "sentence": "他决定明天住院，今天先做好准备。 = He has decided to be hospitalized tomorrow and is getting ready today."
+      "meaning": "(verb) to be hospitalized | (czas.) być w szpitalu; leżeć w szpitalu",
+      "sentence": "他住院了。 = He is hospitalized. || On jest w szpitalu."
     },
     {
       "hanzi": "注意",
       "pinyin": "zhùyì",
-      "meaning": "(verb) to pay attention to",
-      "sentence": "他决定明天注意，今天先做好准备。 = He has decided to pay attention to tomorrow and is getting ready today."
+      "meaning": "(verb) to pay attention to | (czas.) zwracać uwagę",
+      "sentence": "请注意安全。 = Please pay attention to safety. || Proszę uważać na bezpieczeństwo."
     },
     {
       "hanzi": "子",
       "pinyin": "zi",
-      "meaning": "(suffix) noun suffix",
-      "sentence": "桌子旁边有一把椅子。 = There is a chair beside the table."
+      "meaning": "(suffix) noun suffix | (sufiks) przyrostek rzeczownikowy",
+      "sentence": "桌子。 = Table. || Stół."
     },
     {
       "hanzi": "自行车",
       "pinyin": "zìxíngchē",
-      "meaning": "(noun) bicycle",
-      "sentence": "我每天骑自行车去上班。 = I ride a bicycle to work every day."
+      "meaning": "(noun) bicycle | (rzecz.) rower",
+      "sentence": "我骑自行车。 = I ride a bicycle. || Jeżdżę na rowerze."
     },
     {
       "hanzi": "字典",
       "pinyin": "zìdiǎn",
-      "meaning": "(noun) dictionary",
-      "sentence": "这本字典是老师送给我的。 = The teacher gave me this dictionary.",
-      "etymology": "字 = written character; 典 = reference book"
+      "meaning": "(noun) dictionary | (rzecz.) słownik",
+      "sentence": "我用字典。 = I use a dictionary. || Używam słownika.",
+      "etymology": "字 = written character; 典 = reference book || 字 = znak pisma; 典 = dzieło referencyjne"
     },
     {
       "hanzi": "总",
       "pinyin": "zǒng",
-      "meaning": "(adverb/verb/adjective) always, invariably; (to sum up, to assemble; total, overall)",
-      "sentence": "他总把钥匙放在门边的小盒子里。 = He always puts his keys in the small box by the door."
+      "meaning": "(adverb/verb/adjective) always; to sum up; total | (przysł./czas./przym.) zawsze; podsumowywać; całkowity",
+      "sentence": "他总是很忙。 = He is always busy. || On jest zawsze zajęty."
     },
     {
       "hanzi": "总是",
       "pinyin": "zǒngshì",
-      "meaning": "(adverb) always",
-      "sentence": "我们先把这件事说清楚，再用总是造句。 = Let’s clarify this matter first, then make a sentence using always."
+      "meaning": "(adverb) always | (przysł.) zawsze",
+      "sentence": "他总是迟到。 = He is always late. || On zawsze się spóźnia."
     },
     {
       "hanzi": "嘴",
       "pinyin": "zuǐ",
-      "meaning": "(noun) mouth",
-      "sentence": "她吃完饭以后用水漱了漱嘴。 = She rinsed her mouth with water after eating."
+      "meaning": "(noun) mouth | (rzecz.) usta",
+      "sentence": "我的嘴疼。 = My mouth hurts. || Boli mnie usta."
     },
     {
       "hanzi": "最好",
       "pinyin": "zuìhǎo",
-      "meaning": "(adverb) best",
-      "sentence": "天气预报说要下雨，最好带把伞。 = The forecast says it will rain, so it’s best to take an umbrella."
+      "meaning": "(adverb) best | (przysł.) najlepiej",
+      "sentence": "你最好休息。 = You’d better rest. || Lepiej odpocznij."
     },
     {
       "hanzi": "最后",
       "pinyin": "zuìhòu",
-      "meaning": "(noun) last, final",
-      "sentence": "大家吃饭的时候都谈到了最后。 = Everyone talked about a last over a meal."
+      "meaning": "(noun) last, final | (rzecz.) koniec; ostatni",
+      "sentence": "最后他来了。 = Finally he came. || W końcu przyszedł."
     },
     {
       "hanzi": "最近",
       "pinyin": "zuìjìn",
-      "meaning": "(noun) recently",
-      "sentence": "我最近每天晚上都去公园散步。 = Recently, I’ve been going for a walk in the park every evening."
+      "meaning": "(noun) recently | (rzecz.) ostatnio",
+      "sentence": "最近我很忙。 = Recently I am busy. || Ostatnio jestem zajęty/zajęta."
     },
     {
       "hanzi": "作业",
       "pinyin": "zuòyè",
-      "meaning": "(noun) homework",
-      "sentence": "我吃完晚饭以后开始做作业。 = I start doing my homework after dinner.",
-      "etymology": "作 = to do; 业 = work, assignment"
+      "meaning": "(noun) homework | (rzecz.) zadanie domowe",
+      "sentence": "我做作业。 = I do homework. || Odrabiam zadanie.",
+      "etymology": "作 = to do; 业 = work, assignment || 作 = robić; 业 = praca, zadanie"
     },
     {
       "hanzi": "做客",
       "pinyin": "zuòkè",
-      "meaning": "(verb) to be a guest",
-      "sentence": "他决定明天做客，今天先做好准备。 = He has decided to be a guest tomorrow and is getting ready today."
+      "meaning": "(verb) to be a guest | (czas.) być gościem; odwiedzać",
+      "sentence": "我去他家做客。 = I visit his home as a guest. || Idę do niego w gości."
     }
   ]
 }

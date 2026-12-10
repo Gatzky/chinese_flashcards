@@ -1,5 +1,5 @@
 const STORAGE_KEY = "chinese-flashcards-v1";
-const DEFAULT_DECKS_VERSION = 11;
+const DEFAULT_DECKS_VERSION = 12;
 
 const cardEl = document.getElementById("card");
 const hanziEl = document.getElementById("hanzi");
@@ -150,7 +150,6 @@ let firebaseFirestoreApi = null;
 let signedInUser = null;
 let offlineStorageKey = null;
 let cloudSyncReady = false;
-let cloudWriteQueue = Promise.resolve();
 let cloudWriteRevision = 0;
 let cloudSyncPending = false;
 let authMode = "signin";
@@ -403,12 +402,10 @@ function saveStore() {
   const revision = ++cloudWriteRevision;
   const snapshot = JSON.parse(serialized);
   const { doc, serverTimestamp, setDoc } = firebaseFirestoreApi;
-  cloudWriteQueue = cloudWriteQueue
-    .catch(() => {})
-    .then(() => setDoc(doc(firebaseDb, "users", user.uid, "appData", "main"), {
-      store: snapshot,
-      updatedAt: serverTimestamp(),
-    }))
+  void setDoc(doc(firebaseDb, "users", user.uid, "appData", "main"), {
+    store: snapshot,
+    updatedAt: serverTimestamp(),
+  })
     .then(() => {
       if (signedInUser?.uid === user.uid && revision === cloudWriteRevision) {
         cloudSyncPending = false;
