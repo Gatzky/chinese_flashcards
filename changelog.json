@@ -1,5 +1,11 @@
 [
   {
+    "version": "0.2.2",
+    "changes": [
+      "Add the HSK 4 vocabulary deck to the default decks."
+    ]
+  },
+  {
     "version": "0.2.1",
     "changes": [
       "Keep offline study progress changes queued for sync when the connection returns.",

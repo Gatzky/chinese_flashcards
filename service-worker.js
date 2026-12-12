@@ -1,4 +1,4 @@
-const CACHE_NAME = "chinese-flashcards-shell-v0.2.1";
+const CACHE_NAME = "chinese-flashcards-shell-v0.2.2";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -9,6 +9,7 @@ const APP_SHELL = [
   "./data/hsk1.json",
   "./data/hsk2.json",
   "./data/hsk3.json",
+  "./data/hsk4.json",
   "./views/account.html",
   "./views/dialogs.html",
   "./views/manage-deck.html",

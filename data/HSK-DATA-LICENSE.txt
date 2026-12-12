@@ -20,6 +20,45 @@ https://mandarinbean.com/new-hsk-1-word-list/
 https://mandarinbean.com/new-hsk-2-word-list/
 https://mandarinbean.com/new-hsk-3-word-list/
 
+The HSK 4 vocabulary, pinyin, and parts of speech in hsk4.json are adapted
+from the Level 4 data in HSK Vocabulary Dataset by chinese-typing-practice.com,
+commit c24f2d32b6d03a39423eae871d3197df0df1edc8:
+https://github.com/marpalo/hsk-vocabulary-dataset/tree/c24f2d32b6d03a39423eae871d3197df0df1edc8
+Attribution: https://chinese-typing-practice.com/data/
+This material is licensed under CC BY 4.0:
+https://creativecommons.org/licenses/by/4.0/
+The list has been converted to the app's card schema and disambiguation digits
+have been removed from the source word labels.
+No HSK 4 content is copied from Mandarin Bean.
+
+The English definitions for 990 entries in hsk4.json are derived from
+CC-CEDICT definitions included in HSK Vocabulary Dataset. The Polish glosses
+are machine translations of selected definitions. Ten entries without a
+CC-CEDICT definition have independently written English and Polish glosses.
+The HSK 4 deck is licensed under CC BY-SA 4.0:
+https://creativecommons.org/licenses/by-sa/4.0/
+CC-CEDICT attribution: https://cc-cedict.org/
+The following is the source repository's CC-BY-licensed notice. References to
+data files and the cedict envelope describe the upstream files; this app deck
+contains only selected definitions adapted into card meanings:
+
+This dataset incorporates material derived from CC-CEDICT (https://cc-cedict.org),
+licensed CC BY-SA 4.0. The following field is a CC-CEDICT derivative:
+
+ - `full_definitions` in every `data/*.json` file (per-reading dictionary entries with all senses)
+
+Every data file also carries a `cedict` envelope key — keep it together with the
+file when redistributing.
+
+When you redistribute these files or derivatives of them, you must retain this
+notice, credit CC-CEDICT (https://cc-cedict.org), and keep the CC BY-SA 4.0
+license terms for the derived content: https://creativecommons.org/licenses/by-sa/4.0/
+
+Everything else in this repository is licensed CC BY 4.0 (see LICENSE).
+
+HSK 4 example sentences and character explanations are original additions
+prepared for this deck; they are present on 50 cards.
+
 Example sentences are adapted from individual Tatoeba contributors. Each
 sentenceSource field identifies the contributor, sentence, source URL, and
 license. Tatoeba sentence data is licensed under CC BY 2.0 FR:

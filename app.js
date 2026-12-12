@@ -47,6 +47,7 @@ async function loadHskDecks() {
     loadHskDeck("data/hsk1.json", "starter", "HSK 1"),
     loadHskDeck("data/hsk2.json", "hsk2", "HSK 2"),
     loadHskDeck("data/hsk3.json", "hsk3", "HSK 3"),
+    loadHskDeck("data/hsk4.json", "hsk4", "HSK 4"),
   ]);
 }
 

@@ -426,6 +426,8 @@ function exportActiveDeck() {
   const current = activeDeck();
   const data = {
     name: current.name,
+    ...(current.license ? { license: current.license } : {}),
+    ...(current.attribution ? { attribution: current.attribution } : {}),
     cards: current.cards.map(({ hanzi, pinyin, meaning, sentence, sentenceSource, etymology, etymologySource }) => ({
       hanzi,
       pinyin,
