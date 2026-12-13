@@ -301,7 +301,7 @@ function retryCloudSync() {
   if (cloudSyncReady) {
     if (cloudSyncPending) {
       setCloudSyncStatus("Back online. Syncing your decks...");
-      saveStore();
+      flushCloudSync();
     }
     return;
   }
@@ -322,6 +322,18 @@ window.addEventListener("focus", retryCloudSync);
 document.addEventListener("visibilitychange", () => {
   if (!document.hidden) retryCloudSync();
 });
+
+window.addEventListener("pagehide", () => {
+  flushCloudSync();
+});
+
+for (const activityEvent of ["click", "keydown", "touchstart"]) {
+  document.addEventListener(activityEvent, () => {
+    if (cloudSyncPending && cloudSyncReady && cloudSyncTimer) {
+      scheduleCloudSync();
+    }
+  }, { passive: true });
+}
 
 async function submitAccountForm(event) {
   event.preventDefault();

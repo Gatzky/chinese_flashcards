@@ -152,6 +152,8 @@ let offlineStorageKey = null;
 let cloudSyncReady = false;
 let cloudWriteRevision = 0;
 let cloudSyncPending = false;
+let cloudSyncTimer = null;
+const CLOUD_SYNC_IDLE_DELAY = 15000;
 let authMode = "signin";
 let authChangeId = 0;
 
@@ -396,12 +398,36 @@ function saveStore() {
   localStorage.setItem(storageKey, serialized);
   if (!signedInUser) return;
   cloudSyncPending = true;
+  scheduleCloudSync();
+}
+
+function scheduleCloudSync() {
+  if (!signedInUser) return;
+  cloudSyncPending = true;
+  if (cloudSyncTimer) window.clearTimeout(cloudSyncTimer);
   if (!cloudSyncReady || !firebaseDb || !firebaseFirestoreApi) return;
+  cloudSyncStatusEl.textContent = navigator.onLine
+    ? "Saved on this device. Syncing after 15 seconds of inactivity..."
+    : offlineSyncStatus();
+  cloudSyncTimer = window.setTimeout(flushCloudSync, CLOUD_SYNC_IDLE_DELAY);
+}
+
+function flushCloudSync() {
+  if (cloudSyncTimer) {
+    window.clearTimeout(cloudSyncTimer);
+    cloudSyncTimer = null;
+  }
+  if (!signedInUser || !cloudSyncReady || !firebaseDb || !firebaseFirestoreApi) return;
+  if (!navigator.onLine) {
+    cloudSyncPending = true;
+    return;
+  }
 
   const user = signedInUser;
   const revision = ++cloudWriteRevision;
-  const snapshot = JSON.parse(serialized);
+  const snapshot = JSON.parse(JSON.stringify(store));
   const { doc, serverTimestamp, setDoc } = firebaseFirestoreApi;
+  cloudSyncStatusEl.textContent = "Syncing your decks...";
   void setDoc(doc(firebaseDb, "users", user.uid, "appData", "main"), {
     store: snapshot,
     updatedAt: serverTimestamp(),

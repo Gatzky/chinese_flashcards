@@ -1,5 +1,11 @@
 [
   {
+    "version": "0.2.3",
+    "changes": [
+      "Sync cloud changes after 15 seconds of inactivity to avoid interrupting study."
+    ]
+  },
+  {
     "version": "0.2.2",
     "changes": [
       "Add the HSK 4 vocabulary deck to the default decks."
