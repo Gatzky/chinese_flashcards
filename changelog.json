@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.2.4",
+    "changes": [
+      "Switch study decks directly from the study screen.",
+      "Improve performance during longer study sessions."
+    ]
+  },
+  {
     "version": "0.2.3",
     "changes": [
       "Sync cloud changes after 15 seconds of inactivity to avoid interrupting study."

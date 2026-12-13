@@ -982,6 +982,12 @@ h2 {
   font-variant-numeric: tabular-nums;
 }
 
+.study-deck-picker {
+  width: min(100%, 300px);
+  margin: 12px auto 0;
+  text-align: left;
+}
+
 .stage {
   display: grid;
   grid-template-columns: 42px minmax(0, 1fr);

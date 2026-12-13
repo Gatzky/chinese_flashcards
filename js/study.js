@@ -76,13 +76,40 @@ function renderSessionSizeControls() {
   });
 }
 
+function renderStudyDeckPicker() {
+  studyDeckSelect.replaceChildren();
+  if (store.studyAllDecks && store.selectedDeckIds.length > 1) {
+    const selectedOption = document.createElement("option");
+    selectedOption.value = "";
+    selectedOption.textContent = `Selected decks (${store.selectedDeckIds.length})`;
+    selectedOption.disabled = true;
+    studyDeckSelect.appendChild(selectedOption);
+  }
+  store.decks.forEach((deckItem) => {
+    const option = document.createElement("option");
+    option.value = deckItem.id;
+    option.textContent = deckItem.name;
+    studyDeckSelect.appendChild(option);
+  });
+  studyDeckSelect.value = store.studyAllDecks ? "" : store.activeId;
+  studyDeckSelect.disabled = store.decks.length < 2;
+}
+
 function renderStats() {
   const cards = studyDeckCards();
-  statsPerfectEl.textContent = String(cards.filter((card) => card.mastery === 4).length);
-  statsKnownEl.textContent = String(cards.filter((card) => card.mastery === 3).length);
-  statsUnseenEl.textContent = String(cards.filter((card) => card.mastery === 0).length);
-  statsUnsureEl.textContent = String(cards.filter((card) => card.mastery === 2).length);
-  statsNoIdeaEl.textContent = String(cards.filter((card) => card.mastery === 1).length);
+  const counts = { perfect: 0, known: 0, unseen: 0, unsure: 0, noIdea: 0 };
+  cards.forEach((card) => {
+    if (card.mastery === 4) counts.perfect += 1;
+    else if (card.mastery === 3) counts.known += 1;
+    else if (card.mastery === 0) counts.unseen += 1;
+    else if (card.mastery === 2) counts.unsure += 1;
+    else if (card.mastery === 1) counts.noIdea += 1;
+  });
+  statsPerfectEl.textContent = String(counts.perfect);
+  statsKnownEl.textContent = String(counts.known);
+  statsUnseenEl.textContent = String(counts.unseen);
+  statsUnsureEl.textContent = String(counts.unsure);
+  statsNoIdeaEl.textContent = String(counts.noIdea);
 }
 
 function currentCard() {
@@ -172,7 +199,6 @@ function renderCard() {
   phase = 0;
   previousBtn.disabled = index === 0 || !deck.length;
   previousDetailsBtn.disabled = previousBtn.disabled;
-  renderStats();
   actionsEl.hidden = false;
   updateCardTools(null);
   detailsEl.hidden = true;
@@ -421,10 +447,12 @@ function recordRating(card, didKnow) {
 }
 
 function updateSessionAnswerCounts() {
-  knownAnswers = answerHistory.filter((item) => item.isKnown).length;
-  unknownAnswers = answerHistory.filter((item) => !item.isKnown).length;
-  const missedHanzi = new Set(answerHistory.filter((item) => !item.isKnown).map((item) => item.hanzi));
-  unknown = deck.filter((card) => missedHanzi.has(card.hanzi)).map(cloneStudyCard);
+  knownAnswers = 0;
+  unknownAnswers = 0;
+  answerHistory.forEach((item) => {
+    if (item.isKnown) knownAnswers += 1;
+    else unknownAnswers += 1;
+  });
 }
 
 function nextMastery(mastery, didKnow) {
@@ -457,6 +485,7 @@ function showCardDetails() {
   const card = currentCard();
   const hasDetails = Boolean(card.sentence || card.etymology);
   if (!hasDetails) {
+    noteEl.textContent = "Answer saved. Moving to the next card...";
     animateCardAdvance();
     return;
   }
@@ -464,7 +493,7 @@ function showCardDetails() {
   detailsEl.hidden = false;
   nextBtn.textContent = index + 1 === deck.length ? "Finish session" : "Next";
   nextBtn.disabled = cardEl.classList.contains("is-rating-flashing");
-  noteEl.textContent = "Review the extra details or continue.";
+  noteEl.textContent = `Answer saved. Review the details, then select "${nextBtn.textContent}".`;
 }
 
 function advanceCard() {
@@ -504,6 +533,7 @@ function removeCurrentCardFromDeck() {
   answerHistory = answerHistory.filter((item) => item.hanzi !== card.hanzi);
   updateSessionAnswerCounts();
   saveStore();
+  renderStats();
   renderDeckList();
 
   if (!deck.length) {
@@ -521,6 +551,10 @@ function showSummary() {
   appEl.classList.add("hidden");
   summaryEl.classList.remove("hidden");
   summaryEl.hidden = false;
+  const missedHanzi = new Set(
+    answerHistory.filter((item) => !item.isKnown).map((item) => item.hanzi),
+  );
+  unknown = deck.filter((card) => missedHanzi.has(card.hanzi)).map(cloneStudyCard);
   scoreEl.textContent = `Cards known: ${knownAnswers} of ${knownAnswers + unknownAnswers}.`;
   summaryPreviousBtn.disabled = index === 0;
   retryUnknownBtn.disabled = unknown.length === 0;
@@ -534,6 +568,7 @@ function startSession(cards) {
   knownAnswers = 0;
   unknownAnswers = 0;
   unknown = [];
+  renderStats();
   appEl.classList.remove("hidden");
   summaryEl.classList.add("hidden");
   summaryEl.hidden = true;
@@ -543,6 +578,7 @@ function startSession(cards) {
 }
 
 function startActiveDeck() {
+  renderStudyDeckPicker();
   renderSessionSizeControls();
   applyStudyMode();
   applyAutoPlaySetting();
@@ -574,6 +610,7 @@ function goToPreviousCard() {
 
   updateSessionAnswerCounts();
   saveStore();
+  renderStats();
   index = previousIndex;
   if (fromSummary) {
     appEl.classList.remove("hidden");

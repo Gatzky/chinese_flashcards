@@ -108,6 +108,9 @@ window.CHANGELOG.forEach((release) => {
 });
 
 cardEl.addEventListener("click", handleCardClick);
+studyDeckSelect.addEventListener("change", () => {
+  if (studyDeckSelect.value) selectDeck(studyDeckSelect.value);
+});
 speakBtn.addEventListener("click", () => speakCard(currentCard().hanzi));
 removeCurrentCardBtn.addEventListener("click", removeCurrentCardFromDeck);
 sentenceBtn.addEventListener("click", () => toggleCardTooltip(sentenceBtn));

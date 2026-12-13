@@ -13,6 +13,7 @@ const hanziBackPairTraditionalEl = document.getElementById("hanzi-back-tradition
 const pinyinEl = document.getElementById("pinyin");
 const meaningEl = document.getElementById("meaning");
 const progressEl = document.getElementById("progress");
+const studyDeckSelect = document.getElementById("study-deck-select");
 const knownBtn = document.getElementById("known-btn");
 const unknownBtn = document.getElementById("unknown-btn");
 const noteEl = document.getElementById("note");

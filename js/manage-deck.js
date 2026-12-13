@@ -102,18 +102,7 @@ function renderDeckList() {
     count.textContent = String(deckItem.cards.length);
 
     button.append(name, count);
-    button.addEventListener("click", () => {
-      resetWordForm();
-      wordsDialog.close();
-      deckOptionsDialog.close();
-      store.activeId = deckItem.id;
-      store.studyAllDecks = false;
-      store.selectedDeckIds = [];
-      selectingDecks = false;
-      saveStore();
-      setStatus("");
-      startActiveDeck();
-    });
+    button.addEventListener("click", () => selectDeck(deckItem.id));
     row.append(checkbox, button);
 
     const optionsButton = document.createElement("button");
@@ -135,6 +124,23 @@ function renderDeckList() {
   importTarget.value = store.activeId;
   renameDeckName.value = deckById(optionsDeckId).name;
   deleteDeckActionBtn.disabled = store.decks.length <= 1;
+  renderStudyDeckPicker();
+}
+
+function selectDeck(deckId) {
+  const deckItem = store.decks.find((item) => item.id === deckId);
+  if (!deckItem) return;
+  resetWordForm();
+  wordsDialog.close();
+  deckOptionsDialog.close();
+  store.activeId = deckItem.id;
+  store.studyAllDecks = false;
+  store.selectedDeckIds = [];
+  selectingDecks = false;
+  saveStore();
+  setStatus("");
+  renderDeckList();
+  startActiveDeck();
 }
 
 function openDeckOptions(deckId) {
