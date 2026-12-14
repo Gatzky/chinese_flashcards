@@ -96,15 +96,40 @@ function renderStudyDeckPicker() {
 }
 
 function renderStats() {
-  const cards = studyDeckCards();
   const counts = { perfect: 0, known: 0, unseen: 0, unsure: 0, noIdea: 0 };
-  cards.forEach((card) => {
-    if (card.mastery === 4) counts.perfect += 1;
-    else if (card.mastery === 3) counts.known += 1;
-    else if (card.mastery === 0) counts.unseen += 1;
-    else if (card.mastery === 2) counts.unsure += 1;
-    else if (card.mastery === 1) counts.noIdea += 1;
-  });
+  const addMastery = (mastery) => {
+    if (mastery === 4) counts.perfect += 1;
+    else if (mastery === 3) counts.known += 1;
+    else if (mastery === 0) counts.unseen += 1;
+    else if (mastery === 2) counts.unsure += 1;
+    else if (mastery === 1) counts.noIdea += 1;
+  };
+
+  if (!store.studyAllDecks) {
+    activeDeck().cards.forEach((card) => addMastery(card.mastery));
+  } else {
+    const selectedIds = new Set(store.selectedDeckIds);
+    const cardsByHanzi = new Map();
+    store.decks.forEach((deckItem) => {
+      if (!selectedIds.has(deckItem.id)) return;
+      deckItem.cards.forEach((card) => {
+        const existing = cardsByHanzi.get(card.hanzi);
+        if (!existing) {
+          cardsByHanzi.set(card.hanzi, {
+            masteryScore: card.masteryScore,
+            attempts: card.attempts,
+          });
+          return;
+        }
+        existing.masteryScore = Math.min(existing.masteryScore, card.masteryScore);
+        existing.attempts = Math.max(existing.attempts, card.attempts);
+      });
+    });
+    cardsByHanzi.forEach((card) => {
+      addMastery(masteryForScore(card.masteryScore, card.attempts));
+    });
+  }
+
   statsPerfectEl.textContent = String(counts.perfect);
   statsKnownEl.textContent = String(counts.known);
   statsUnseenEl.textContent = String(counts.unseen);
@@ -467,7 +492,8 @@ function answer(isKnown) {
   const card = currentCard();
   const rating = recordRating(card, isKnown);
   answerHistory.push({ hanzi: card.hanzi, isKnown, ...rating });
-  updateSessionAnswerCounts();
+  if (isKnown) knownAnswers += 1;
+  else unknownAnswers += 1;
   showRatingFeedback(isKnown);
   dismissRatingTutorial();
 

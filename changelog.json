@@ -1,5 +1,11 @@
 [
   {
+    "version": "0.2.5",
+    "changes": [
+      "Reduce unnecessary work when updating study statistics."
+    ]
+  },
+  {
     "version": "0.2.4",
     "changes": [
       "Switch study decks directly from the study screen.",
